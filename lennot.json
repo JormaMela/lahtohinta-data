@@ -1,0 +1,704 @@
+{
+ "paivitetty": "2026-12-29T15:10+02:00",
+ "lennot": [
+  {
+   "to": "Lontooseen",
+   "a": "HEL",
+   "t": "kaupunki",
+   "p": 36,
+   "s": "Suora lento",
+   "y": "Ryanair",
+   "k": "Pubeja, museoita ja musikaaleja. Lento saapuu Lontoon Stanstedin kentälle.",
+   "j": "29.12. klo 15.10",
+   "d": [
+    {
+     "v": "12.–24.2.",
+     "p": 36,
+     "l": "https://www.aviasales.com/search/HEL1202LON24021?t=FR18024756001802479800000190HELSTN18034557001803473100000170STNHEL_04af42aa7b5d7a91ffdf7ee67f420fa3_3157&search_date=27122026&expected_price_uuid=01a2b87c-228a-8040-a8db-f6f5e231f0af&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=feNNJERvtNQHI764nY-vhA&expected_price_source=share&expected_price_currency=eur&expected_price=36"
+    },
+    {
+     "v": "12.–20.2.",
+     "p": 39,
+     "l": "https://www.aviasales.com/search/HEL1202LON20021?t=FR18024756001802479800000190HELSTN18031383001803155700000170STNHEL_b89c7f5323abf664f1a03a3aa92bd364_3420&search_date=27122026&expected_price_uuid=01a2b87a-44cb-8040-2fb4-c48c36f45ccc&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=sX9CWDh0gK7MQcUNx348pQ&expected_price_source=share&expected_price_currency=eur&expected_price=39"
+    },
+    {
+     "v": "12.–21.2.",
+     "p": 44,
+     "l": "https://www.aviasales.com/search/HEL1202LON21021?t=FR18024756001802479800000190HELSTN18031941001803211500000170STNHEL_9448bd61348e82ee61900ea51ee1c1a8_3858&search_date=27122026&expected_price_uuid=01a2b87b-e333-8040-63cb-da348af921de&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=zFJLje2JYhkMi2Fe8BkzcA&expected_price_source=share&expected_price_currency=eur&expected_price=44"
+    },
+    {
+     "v": "11.–18.2.",
+     "p": 52,
+     "l": "https://www.aviasales.com/search/HEL1102LON18021?t=FR18023835001802387700000190HELSTN18029688001802986200000170STNHEL_63c2bfedd4f7539162be5cafe237c1f4_4560&search_date=27122026&expected_price_uuid=01a2b87c-92d9-8040-a28a-7607f0bcadac&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=fj3FBRViLalboTEX_G3lNw&expected_price_source=share&expected_price_currency=eur&expected_price=52"
+    }
+   ]
+  },
+  {
+   "to": "Varsovaan",
+   "a": "TLL",
+   "t": "kaupunki",
+   "p": 38,
+   "s": "Suora lento",
+   "y": "Wizz Air",
+   "k": "Jälleenrakennettu vanhakaupunki ja edullisia ravintoloita.",
+   "j": "29.12. klo 15.10",
+   "d": [
+    {
+     "v": "1.–7.2.",
+     "p": 38,
+     "l": "https://www.aviasales.com/search/TLL0102WAW07021?t=W618014751001801477500000100TLLWAW18019818001801991400000100WAWTLL_5f562492dd66a33a13784316864ba406_3354&search_date=27122026&expected_price_uuid=01a2b551-497c-8031-6dc5-ef52f1250204&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=wBZxlJY9V5CojSR0ZEqjnQ&expected_price_source=share&expected_price_currency=eur&expected_price=38"
+    },
+    {
+     "v": "25.–29.1.",
+     "p": 52,
+     "l": "https://www.aviasales.com/search/TLL2501WAW29011?t=W618008703001800872700000100TLLWAW18012042001801213800000100WAWTLL_f174030fcdc4fb90d11ae7a8f2005355_4504&search_date=27122026&expected_price_uuid=01a2b749-e9f8-8031-617f-435168092b29&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Q1B4ghV5nnCHwq1BZg9kog&expected_price_source=share&expected_price_currency=eur&expected_price=52"
+    },
+    {
+     "v": "15.–29.1.",
+     "p": 54,
+     "l": "https://www.aviasales.com/search/TLL1501WAW29011?t=W618000063001800008700000100TLLWAW18012042001801213800000100WAWTLL_6bf60073df8ea1cb3d1cd3008daf7ca8_4754&search_date=27122026&expected_price_uuid=01a2b7a2-9fcc-8031-68e0-ab60cbd4ef13&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=u3qyC5u16OA90KTDX662Jw&expected_price_source=share&expected_price_currency=eur&expected_price=54"
+    },
+    {
+     "v": "22.–24.1.",
+     "p": 56,
+     "l": "https://www.aviasales.com/search/TLL2201WAW24011?t=W618006111001800613500000100TLLWAW18007722001800781800000100WAWTLL_80fd78ea1f15db7303081bdbff579ad5_4881&search_date=27122026&expected_price_uuid=01a2b971-3523-8031-67e2-e6ec765e61f5&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=OX5ocE78QAiAwUbpTMLU2A&expected_price_source=share&expected_price_currency=eur&expected_price=56"
+    }
+   ]
+  },
+  {
+   "to": "Alicanteen",
+   "a": "HEL",
+   "t": "ranta",
+   "p": 124,
+   "s": "Suora lento",
+   "y": "Ryanair",
+   "k": "Hiekkarantaa, linnoitus ja Costa Blancan valoa.",
+   "j": "29.12. klo 15.10",
+   "d": [
+    {
+     "v": "25.2.–5.3.",
+     "p": 124,
+     "l": "https://www.aviasales.com/search/HEL2502ALC05031?t=FR18035853001803598500000280HELALC18042264001804245900000265ALCHEL_2ed9b7fa39485195faa853b5d18cfeb5_10880&search_date=26122026&expected_price_uuid=01a2b2a4-c803-8030-ebef-113989377111&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=L38ocdpANAgyCmUiQE73yA&expected_price_source=share&expected_price_currency=eur&expected_price=124"
+    }
+   ]
+  },
+  {
+   "to": "Antalyaan",
+   "a": "TLL",
+   "t": "ranta",
+   "p": 83,
+   "s": "Suora lento",
+   "y": "Pegasus",
+   "k": "Vanha satama, vesiputouksia ja Taurusvuorten maisemat.",
+   "j": "29.12. klo 15.10",
+   "d": [
+    {
+     "v": "13.–16.1.",
+     "p": 83,
+     "l": "https://www.aviasales.com/search/TLL1301AYT16011?t=PC17998470001799864400000230TLLAYT18000924001800103200000240AYTTLL_2d2ff2363858cf543ed6b2de7f74152a_7274&search_date=28122026&expected_price_uuid=01a2be6b-e954-8040-aec5-a1328afb027d&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=vZZv2Ek7H7BA66LLTsMX7g&expected_price_source=share&expected_price_currency=eur&expected_price=83"
+    },
+    {
+     "v": "9.–16.1.",
+     "p": 88,
+     "l": "https://www.aviasales.com/search/TLL0901AYT16011?t=PC17995011001799518500000230TLLAYT18000924001800103200000240AYTTLL_aae6dad30706f7cbda86155752f292dd_7702&search_date=27122026&expected_price_uuid=01a2b93b-11fe-8030-e08b-06587fed27cd&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=ZeihrY18ddLTfP1AJOoccA&expected_price_source=share&expected_price_currency=eur&expected_price=88"
+    },
+    {
+     "v": "6.–13.1.",
+     "p": 101,
+     "l": "https://www.aviasales.com/search/TLL0601AYT13011?t=PC17992422001799259600000230TLLAYT17998332001799844000000240AYTTLL_24243d6cab201f4ec8a40e2024595a8a_8874&search_date=27122026&expected_price_uuid=01a2b93a-c480-8030-69d5-2c5398b45e7c&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=5U9qfh5rYdVqD-3hOJYHQw&expected_price_source=share&expected_price_currency=eur&expected_price=101"
+    },
+    {
+     "v": "13.–20.1.",
+     "p": 112,
+     "l": "https://www.aviasales.com/search/TLL1301AYT20011?t=PC17998470001799864400000230TLLAYT18004380001800448800000240AYTTLL_0f77c389a76504c13d5227da3932a2d7_9755&search_date=28122026&expected_price_uuid=01a2bdd1-ff83-8030-6389-00cae10c2475&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=5U9qfh5rYdVqD-3hOJYHQw&expected_price_source=share&expected_price_currency=eur&expected_price=112"
+    }
+   ]
+  },
+  {
+   "to": "Varsovaan",
+   "a": "HEL",
+   "t": "kaupunki",
+   "p": 64,
+   "s": "Suora lento",
+   "y": "Ryanair",
+   "k": "Jälleenrakennettu vanhakaupunki ja edullisia ravintoloita. Lento saapuu Varsovan Modlinin kentälle.",
+   "j": "29.12. klo 15.10",
+   "d": [
+    {
+     "v": "22.–29.1.",
+     "p": 64,
+     "l": "https://www.aviasales.com/search/HEL2201WAW29011?t=FR18006279001800630900000110HELWMI18012210001801231200000110WMIHEL_2ead172c568264873cb4594070526213_5597&search_date=29122026&expected_price_uuid=01a2c120-e960-8030-ab96-0aaabef83d0f&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=oEE8mu3cjn60cGSrjCbHZg&expected_price_source=share&expected_price_currency=eur&expected_price=64"
+    }
+   ]
+  },
+  {
+   "to": "Gdańskiin",
+   "a": "TLL",
+   "t": "kaupunki",
+   "p": 30,
+   "s": "Suora lento",
+   "y": "Wizz Air",
+   "k": "Hansakaupungin värikkäitä taloja meren äärellä.",
+   "j": "29.12. klo 15.10",
+   "d": [
+    {
+     "v": "1.–8.3.",
+     "p": 30,
+     "l": "https://www.aviasales.com/search/TLL0103GDN08031?t=W618038934001803894900000085TLLGDN18044874001804496100000085GDNTLL_21bc9211096c580335c45b21586f7aa3_2640&search_date=28122026&expected_price_uuid=01a2bd38-56da-8040-662f-9ac7c5694cac&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=tRe5_Ce3_7oj27HEw4ddvQ&expected_price_source=share&expected_price_currency=eur&expected_price=30"
+    },
+    {
+     "v": "3.–10.2.",
+     "p": 33,
+     "l": "https://www.aviasales.com/search/TLL0302GDN10021?t=W618016470001801648500000085TLLGDN18022410001802249700000085GDNTLL_9c27a9476abb5529af1da1a02b618a02_2855&search_date=29122026&expected_price_uuid=01a2c0bf-b4b5-8031-222a-a85c955f3ca4&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=tRe5_Ce3_7oj27HEw4ddvQ&expected_price_source=share&expected_price_currency=eur&expected_price=33"
+    },
+    {
+     "v": "31.1.–3.2.",
+     "p": 37,
+     "l": "https://www.aviasales.com/search/TLL3101GDN03021?t=W618014217001801423200000085TLLGDN18016362001801644900000085GDNTLL_2df509da6665c86691127ba0a53a984e_3221&search_date=29122026&expected_price_uuid=01a2c0e6-68a1-8030-ee66-4f4ab1ce9437&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=rIrt3KU5KrmgrNpS2KjMng&expected_price_source=share&expected_price_currency=eur&expected_price=37"
+    },
+    {
+     "v": "17.–24.1.",
+     "p": 39,
+     "l": "https://www.aviasales.com/search/TLL1701GDN24011?t=W618002121001800213600000085TLLGDN18008061001800814800000085GDNTLL_cca5d4903990b24197c2ff84e46bded5_3421&search_date=27122026&expected_price_uuid=01a2b545-ac92-8030-e3cb-8715bad00500&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=hr62SbHhuVbnw3TKWi3HDg&expected_price_source=share&expected_price_currency=eur&expected_price=39"
+    }
+   ]
+  },
+  {
+   "to": "Tukholmaan",
+   "a": "HEL",
+   "t": "kaupunki",
+   "p": 65,
+   "s": "Suora lento",
+   "y": "Norwegian",
+   "k": "Saaristoa, designia ja kahviloita lyhyen lennon päässä.",
+   "j": "29.12. klo 15.10",
+   "d": [
+    {
+     "v": "18.–20.1.",
+     "p": 65,
+     "l": "https://www.aviasales.com/search/HEL1801STO20011?t=D818002640001800264000000060HELARN18004656001800472800000060ARNHEL_b7fd97806249ce64e56acb956e3e575e_5672&search_date=27122026&expected_price_uuid=01a2b7d6-50f6-8031-2e48-2d9fba266be8&static_fare_key=TY%7CP1_JW%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=XbWKZW0sJUvyFwiYsITNFQ&expected_price_source=share&expected_price_currency=eur&expected_price=65"
+    },
+    {
+     "v": "6.–10.1.",
+     "p": 69,
+     "l": "https://www.aviasales.com/search/HEL0601STO10011?t=D817992200001799220600000070HELARN17996172001799624400000060ARNHEL_ef4079952dd2797f2a93fa572dfb18cf_6066&search_date=27122026&expected_price_uuid=01a2b9be-6ddd-8031-6691-b08e57019dbf&static_fare_key=TY%7CP1_JW%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=1FI9ZsYI_LvOoYH0TnqXCg&expected_price_source=share&expected_price_currency=eur&expected_price=69"
+    }
+   ]
+  },
+  {
+   "to": "Tukholmaan",
+   "a": "TLL",
+   "t": "kaupunki",
+   "p": 49,
+   "s": "Suora lento",
+   "y": "Ryanair",
+   "k": "Saaristoa, designia ja kahviloita lyhyen lennon päässä.",
+   "j": "29.12. klo 15.10",
+   "d": [
+    {
+     "v": "1.–6.4.",
+     "p": 49,
+     "l": "https://www.aviasales.com/search/TLL0104STO06041?t=FR18065892001806589500000065TLLARN18070308001807038300000065ARNTLL_afd0b57c1700dd7261f465d375c04aaf_4252&search_date=27122026&expected_price_uuid=01a2b5af-0aed-8030-e79a-b77b07f9f362&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=GI4hXEMARB9IE-LgYArIrw&expected_price_source=share&expected_price_currency=eur&expected_price=49"
+    },
+    {
+     "v": "23.–25.1.",
+     "p": 50,
+     "l": "https://www.aviasales.com/search/TLL2301STO25011?t=FR18006930001800693300000065TLLARN18008928001800900300000065ARNTLL_cf51427a0a864d3237c2fbc572285a4d_4374&search_date=28122026&expected_price_uuid=01a2be72-1f53-8040-64d7-6239eb1cdcb0&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=a9JQG4ur9WBMKtNzWS6tTw&expected_price_source=share&expected_price_currency=eur&expected_price=50"
+    },
+    {
+     "v": "16.–18.1.",
+     "p": 62,
+     "l": "https://www.aviasales.com/search/TLL1601STO18011?t=FR18000882001800088500000065TLLARN18002880001800295500000065ARNTLL_572706a055fd800726dd5a6122903194_5412&search_date=28122026&expected_price_uuid=01a2bcaf-e918-8030-6d34-680d5f20c0ef&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=a9JQG4ur9WBMKtNzWS6tTw&expected_price_source=share&expected_price_currency=eur&expected_price=62"
+    }
+   ]
+  },
+  {
+   "to": "Souliin",
+   "a": "HEL",
+   "t": "kauko",
+   "p": 591,
+   "s": "1 vaihto",
+   "y": "China Southern",
+   "k": "Palatseja, iltatoreja ja korealaista grilliruokaa.",
+   "j": "29.12. klo 15.10",
+   "d": [
+    {
+     "v": "22.–27.4.",
+     "p": 591,
+     "l": "https://www.aviasales.com/search/HEL2204SEL27041?t=CZ18084261001808518200001175HELPKXICN18088179001808850900000910ICNPKXHEL_79b5d7bb000919ac49583f44448716de_51664&search_date=28122026&expected_price_uuid=01a2bbcf-c0be-8031-2c7b-5a6fd65c68fb&static_fare_key=TY%7CP0%7CH1%7CL1_1_23%7CCH1%7CR1%7CTBC1&itinerary_key=ypfZ4Xisl_2dnWb_am93yw&expected_price_source=share&expected_price_currency=eur&expected_price=591"
+    }
+   ]
+  },
+  {
+   "to": "Roomaan",
+   "a": "TLL",
+   "t": "kaupunki",
+   "p": 53,
+   "s": "Suora lento",
+   "y": "Wizz Air",
+   "k": "Antiikkia joka kulmalla ja pastaa joka aterialla.",
+   "j": "29.12. klo 15.10",
+   "d": [
+    {
+     "v": "10.–17.2.",
+     "p": 53,
+     "l": "https://www.aviasales.com/search/TLL1002ROM17021?t=W418022584001802267400000210TLLFCO18028446001802861100000215FCOTLL_a06a8eb45422eba056ae128949512c30_4670&search_date=29122026&expected_price_uuid=01a2bfb1-9e3c-8031-2b6c-d1d3971e3e64&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=LxZrvDnUMrR76GSUL6ER0g&expected_price_source=share&expected_price_currency=eur&expected_price=53"
+    },
+    {
+     "v": "18.–22.1.",
+     "p": 66,
+     "l": "https://www.aviasales.com/search/TLL1801ROM22011?t=W418002712001800280200000210TLLFCO18005982001800614700000215FCOTLL_85dd892b9a77fe7fa8ddea4ae7596b89_5799&search_date=29122026&expected_price_uuid=01a2bf71-ba72-8031-6a00-32edae433420&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=6hxil6Iu6W6ui5C28kWnsQ&expected_price_source=share&expected_price_currency=eur&expected_price=66"
+    },
+    {
+     "v": "20.–22.1.",
+     "p": 69,
+     "l": "https://www.aviasales.com/search/TLL2001ROM22011?t=W418004440001800453000000210TLLFCO18005982001800614700000215FCOTLL_d74db66eb51dc9cc8777461779a8a6e9_6005&search_date=27122026&expected_price_uuid=01a2b7a8-8dea-8040-acf8-851a9732780d&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=pd8L1stJqYFCSS3iUHyjCg&expected_price_source=share&expected_price_currency=eur&expected_price=69"
+    },
+    {
+     "v": "13.–15.1.",
+     "p": 70,
+     "l": "https://www.aviasales.com/search/TLL1301ROM15011?t=W417998392001799848200000210TLLFCO17999934001800009900000215FCOTLL_b0b87e6ea68ebe39510a880b14940492_6136&search_date=27122026&expected_price_uuid=01a2b7a9-865e-8040-2d60-ebd0ba77137c&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=pd8L1stJqYFCSS3iUHyjCg&expected_price_source=share&expected_price_currency=eur&expected_price=70"
+    }
+   ]
+  },
+  {
+   "to": "Riikaan",
+   "a": "HEL",
+   "t": "kaupunki",
+   "p": 91,
+   "s": "Suora lento",
+   "y": "airBaltic",
+   "k": "Jugendtaloja, kauppahalleja ja leppoisa vanhakaupunki.",
+   "j": "29.12. klo 15.10",
+   "d": [
+    {
+     "v": "17.–19.2.",
+     "p": 91,
+     "l": "https://www.aviasales.com/search/HEL1702RIX19021?t=BT18028776001802881200000060HELRIX18030444001803048000000060RIXHEL_fb670c921460ab44ca4f272aa36989f0_7967&search_date=26122026&expected_price_uuid=01a2b400-2040-8030-219e-990f979faef6&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=NiXkv0XDzbfMya1pcE3DBg&expected_price_source=share&expected_price_currency=eur&expected_price=91"
+    }
+   ]
+  },
+  {
+   "to": "Gdańskiin",
+   "a": "TKU",
+   "t": "kaupunki",
+   "p": 37,
+   "s": "Suora lento",
+   "y": "Wizz Air",
+   "k": "Hansakaupungin värikkäitä taloja meren äärellä.",
+   "j": "29.12. klo 15.10",
+   "d": [
+    {
+     "v": "16.–21.1.",
+     "p": 37,
+     "l": "https://www.aviasales.com/search/TKU1601GDN21011?t=W618000897001800091500000090TKUGDN18005130001800522300000095GDNTKU_8ccb7c09e187e3cc430939f8fb504c57_3262&search_date=29122026&expected_price_uuid=01a2c136-b3d0-8040-6a9e-8fd34aa50410&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=PI12haBqFjrb6zXzDUXL9Q&expected_price_source=share&expected_price_currency=eur&expected_price=37"
+    },
+    {
+     "v": "20.–29.3.",
+     "p": 42,
+     "l": "https://www.aviasales.com/search/TKU2003GDN29031?t=W618055848001805586600000090TKUGDN18063321001806341100000090GDNTKU_60b25433b7603756eaf605027b2c5eb3_3706&search_date=29122026&expected_price_uuid=01a2c1bf-6b2a-8031-2238-2ac3f154376e&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=1J_I9ZOqStb8iFAto2Hmog&expected_price_source=share&expected_price_currency=eur&expected_price=42"
+    },
+    {
+     "v": "3.–7.2.",
+     "p": 48,
+     "l": "https://www.aviasales.com/search/TKU0302GDN07021?t=W618016497001801651500000090TKUGDN18020094001802018700000095GDNTKU_c745e99d1cdf3d0ece5d34edddbfa83d_4179&search_date=29122026&expected_price_uuid=01a2c07e-b7d0-8031-645c-e93ddce60b38&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=GE_cJkBqHESEPou-0GZI9Q&expected_price_source=share&expected_price_currency=eur&expected_price=48"
+    },
+    {
+     "v": "31.1.–7.2.",
+     "p": 51,
+     "l": "https://www.aviasales.com/search/TKU3101GDN07021?t=W618014160001801417800000090TKUGDN18020094001802018700000095GDNTKU_70fc05a1cefecc438b10f7a0c49e075f_4495&search_date=29122026&expected_price_uuid=01a2c07f-26a1-8030-e13b-d33e0fb251e4&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=raqObCGB2axaPxE3gXpOuQ&expected_price_source=share&expected_price_currency=eur&expected_price=51"
+    }
+   ]
+  },
+  {
+   "to": "Singaporeen",
+   "a": "HEL",
+   "t": "kauko",
+   "p": 581,
+   "s": "1 vaihto",
+   "y": "Juneyao Air",
+   "k": "Ruokakojuja, puutarhoja ja pilvenpiirtäjiä.",
+   "j": "29.12. klo 15.10",
+   "d": [
+    {
+     "v": "19.4.–3.5.",
+     "p": 581,
+     "l": "https://www.aviasales.com/search/HEL1904SIN03051?t=HO18081528001808260200001490HELPVGSIN18093879001809439200001155SINPVGHEL_b7a8eb8763fe288ca5b11263276b80a7_50808&search_date=27122026&expected_price_uuid=01a2b634-3b73-8030-27e2-ec32ea2e27d9&static_fare_key=TY%7CP0%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=Ew867fwb1zDzqEpRY8mPDg&expected_price_source=share&expected_price_currency=eur&expected_price=581"
+    },
+    {
+     "v": "17.–27.5.",
+     "p": 599,
+     "l": "https://www.aviasales.com/search/HEL1705SIN27051?t=TK18105555001810629600000935HELISTSIN18114591001811548500001790SINISTHEL_4a220a38eada1c7ec2014810ecb5067d_52387&search_date=27122026&expected_price_uuid=01a2b79a-9f20-8030-6db8-17b6a73d7508&static_fare_key=TY%7CP1%7CH1%7CL1_1_20%7CCH0%7CR0%7CTBC1&itinerary_key=Kh9hy7XAJDNrLc2_EmJTFQ&expected_price_source=share&expected_price_currency=eur&expected_price=599"
+    }
+   ]
+  },
+  {
+   "to": "Vilnaan",
+   "a": "TLL",
+   "t": "kaupunki",
+   "p": 32,
+   "s": "Suora lento",
+   "y": "Wizz Air",
+   "k": "Barokkikirkkoja ja rento Užupisin taiteilijakortteli.",
+   "j": "29.12. klo 15.10",
+   "d": [
+    {
+     "v": "4.–8.2.",
+     "p": 32,
+     "l": "https://www.aviasales.com/search/TLL0402VNO08021?t=W618017484001801752900000075TLLVNO18020673001802072100000080VNOTLL_c2d15019d7ccccf6b6fbe826982c7bc0_2805&search_date=28122026&expected_price_uuid=01a2bd46-a788-8040-621c-4e545e416ec0&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=gOCjkBNQb5olMot7XozJHw&expected_price_source=share&expected_price_currency=eur&expected_price=32"
+    },
+    {
+     "v": "22.–24.3.",
+     "p": 34,
+     "l": "https://www.aviasales.com/search/TLL2203VNO24031?t=W618057030001805707500000075TLLVNO18058689001805873700000080VNOTLL_c6c0004d8b6468b98a05e757e60fdef4_2944&search_date=27122026&expected_price_uuid=01a2b87d-f50f-8030-e88e-340526f33b1b&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=rlUkNzERe7KV8PnvsA_UPg&expected_price_source=share&expected_price_currency=eur&expected_price=34"
+    },
+    {
+     "v": "16.–28.1.",
+     "p": 36,
+     "l": "https://www.aviasales.com/search/TLL1601VNO28011?t=W618001128001800117300000075TLLVNO18011367001801141500000080VNOTLL_09f7c959bf4a6188c54f4aaf769c5f0d_3177&search_date=28122026&expected_price_uuid=01a2be6b-6eb3-8040-a765-42ffeff538a9&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=bEyfvyMAt2oJzhwF5_pkUw&expected_price_source=share&expected_price_currency=eur&expected_price=36"
+    },
+    {
+     "v": "29.1.–1.2.",
+     "p": 37,
+     "l": "https://www.aviasales.com/search/TLL2901VNO01021?t=W618012102001801214700000075TLLVNO18014625001801467300000080VNOTLL_61ba4e2084f624a6fb8c2bfb65b9bf61_3244&search_date=26122026&expected_price_uuid=01a2b3cc-42d7-8030-e0f3-9b42c9914051&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=0GxoXERJx9ec3cBv678NJA&expected_price_source=share&expected_price_currency=eur&expected_price=37"
+    }
+   ]
+  },
+  {
+   "to": "Antalyaan",
+   "a": "HEL",
+   "t": "ranta",
+   "p": 147,
+   "s": "Suora lento",
+   "y": "Pegasus",
+   "k": "Vanha satama, vesiputouksia ja Taurusvuorten maisemat.",
+   "j": "29.12. klo 15.10",
+   "d": [
+    {
+     "v": "19.–23.1.",
+     "p": 147,
+     "l": "https://www.aviasales.com/search/HEL1901AYT23011?t=PC18003705001800388800000245HELAYT18007038001800715500000255AYTHEL_bf163040b3c732e264cb06c9279b27ca_12887&search_date=26122026&expected_price_uuid=01a2b44a-4399-8030-e7af-eac260176a74&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=NgtVcR1LdcsUGw5fBBB7sA&expected_price_source=share&expected_price_currency=eur&expected_price=147"
+    }
+   ]
+  },
+  {
+   "to": "Lontooseen",
+   "a": "TLL",
+   "t": "kaupunki",
+   "p": 49,
+   "s": "Suora lento",
+   "y": "Ryanair",
+   "k": "Pubeja, museoita ja musikaaleja. Lento saapuu Lontoon Stanstedin kentälle.",
+   "j": "29.12. klo 15.10",
+   "d": [
+    {
+     "v": "30.1.–1.2.",
+     "p": 49,
+     "l": "https://www.aviasales.com/search/TLL3001LON01021?t=FR18013497001801353300000180TLLSTN18014652001801482300000165STNTLL_4013a9cef86d086c73f9507e916a4bdf_4290&search_date=28122026&expected_price_uuid=01a2bd35-1085-8031-6ee1-80de603531c0&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=MX9Ana7Q7SX3b_P7Vys5hw&expected_price_source=share&expected_price_currency=eur&expected_price=49"
+    }
+   ]
+  },
+  {
+   "to": "Balille",
+   "a": "HEL",
+   "t": "kauko",
+   "p": 667,
+   "s": "1 vaihto",
+   "y": "Turkish Airlines",
+   "k": "Riisiterasseja, temppeleitä ja surffirantoja.",
+   "j": "29.12. klo 15.10",
+   "d": [
+    {
+     "v": "31.3.–12.4.",
+     "p": 667,
+     "l": "https://www.aviasales.com/search/HEL3103DPS12041?t=TK18065220001806608400001140HELISTDPS18075621001807614600001175DPSISTHEL_e23a8450064d4834453d52c4bc30e352_58422&search_date=29122026&expected_price_uuid=01a2c0e1-ac2e-8030-e740-eab52e77372a&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=pCtUga3xQaKKNuJJDCJjtw&expected_price_source=share&expected_price_currency=eur&expected_price=667"
+    },
+    {
+     "v": "26.1.–9.2.",
+     "p": 672,
+     "l": "https://www.aviasales.com/search/HEL2601DPS09021?t=KL18009876001801081200001200HELAMSDPS18022092001802265000001290DPSAMSHEL_32a646c5ad2e5980993de7774396025d_58852&search_date=26122026&expected_price_uuid=01a2b0f1-848a-8030-a785-443da9c181d0&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=HIhRTwlWfBjlyg0N90wBTg&expected_price_source=share&expected_price_currency=eur&expected_price=672"
+    },
+    {
+     "v": "27.4.–11.5.",
+     "p": 678,
+     "l": "https://www.aviasales.com/search/HEL2704DPS11051?t=HO18088440001808926200001070HELPVGDPS18100542001810130400001570DPSPVGHEL_d42c580629b26f77aaf54a0e0d9bfed8_59467&search_date=29122026&expected_price_uuid=01a2c0a1-79c6-8030-eacc-9e9ff70d5958&static_fare_key=TY%7CP0%7CH1%7CL1_1_20%7CCH0%7CR0%7CTBC1&itinerary_key=kxGVXx6uAhdTVJSHjCGL0w&expected_price_source=share&expected_price_currency=eur&expected_price=678"
+    }
+   ]
+  },
+  {
+   "to": "Barcelonaan",
+   "a": "TLL",
+   "t": "kaupunki",
+   "p": 82,
+   "s": "Suora lento",
+   "y": "Ryanair",
+   "k": "Gaudín taloja, tapaksia ja kaupunkiranta.",
+   "j": "29.12. klo 15.10",
+   "d": [
+    {
+     "v": "10.–13.1.",
+     "p": 82,
+     "l": "https://www.aviasales.com/search/TLL1001BCN13011?t=FR17996178001799628600000240TLLBCN17998542001799872200000240BCNTLL_88436873d53c4cc359b6f8f83f133479_7206&search_date=28122026&expected_price_uuid=01a2be20-a0d3-8030-24bc-e612162d0508&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=zODEfcWILdZE8y3Hejih7g&expected_price_source=share&expected_price_currency=eur&expected_price=82"
+    },
+    {
+     "v": "27.1.–3.2.",
+     "p": 83,
+     "l": "https://www.aviasales.com/search/TLL2701BCN03021?t=FR18010854001801096200000240TLLBCN18016686001801686600000240BCNTLL_3478e82a04da4e6c9197f600101dffa8_7287&search_date=28122026&expected_price_uuid=01a2bb92-1655-8030-a9a5-c2ff7b9a36a9&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=NBVB048kZqUEsZF1Fuuf-w&expected_price_source=share&expected_price_currency=eur&expected_price=83"
+    }
+   ]
+  },
+  {
+   "to": "Tokioon",
+   "a": "HEL",
+   "t": "kauko",
+   "p": 658,
+   "s": "1 vaihto",
+   "y": "China Southern",
+   "k": "Neonvaloja, temppeleitä ja ramenia yömyöhään.",
+   "j": "29.12. klo 15.10",
+   "d": [
+    {
+     "v": "6.–26.4.",
+     "p": 658,
+     "l": "https://www.aviasales.com/search/HEL0604TYO26041?t=CZ18070437001807192800002125HELPKXHND18087543001808850900001970HNDPKXHEL_8823b39e3874e9da8d6d91d60114246d_57618&search_date=26122026&expected_price_uuid=01a2b261-2c1e-8031-23d1-085dcff117e0&static_fare_key=TY%7CP1%7CH1%7CL1_2_0%7CCH1%7CR0%7CTBC1&itinerary_key=jPlcX7CubSNuzNVfOFZRzg&expected_price_source=share&expected_price_currency=eur&expected_price=658"
+    }
+   ]
+  },
+  {
+   "to": "Venetsiaan",
+   "a": "TLL",
+   "t": "kaupunki",
+   "p": 78,
+   "s": "Suora lento",
+   "y": "Wizz Air",
+   "k": "Kanaaleja, siltoja ja aamuja ilman ruuhkaa.",
+   "j": "29.12. klo 15.10",
+   "d": [
+    {
+     "v": "24.–28.1.",
+     "p": 78,
+     "l": "https://www.aviasales.com/search/TLL2401VCE28011?t=W418007863001800793800000185TLLVCE18011151001801129500000180VCETLL_6ce75da6bdd73337155cceb177d21aea_6856&search_date=28122026&expected_price_uuid=01a2be72-c593-8040-61d0-491b1920426b&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=kozSTOsXSUpNRK7nac4CnQ&expected_price_source=share&expected_price_currency=eur&expected_price=78"
+    }
+   ]
+  },
+  {
+   "to": "Brysseliin",
+   "a": "HEL",
+   "t": "kaupunki",
+   "p": 119,
+   "s": "Suora lento",
+   "y": "Ryanair",
+   "k": "Vohveleita, suklaata ja art nouveauta. Lento saapuu Brysselin Charleroin kentälle.",
+   "j": "29.12. klo 15.10",
+   "d": [
+    {
+     "v": "6.–8.2.",
+     "p": 119,
+     "l": "https://www.aviasales.com/search/HEL0602BRU08021?t=FR18019101001801917000000175HELCRL18020730001802086200000160CRLHEL_8a5182fe3e158fe36924bd4e66cc7bda_10478&search_date=28122026&expected_price_uuid=01a2bd46-7f13-8040-ab10-fb64780fee70&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=71lb5XDtla8UaD0hminxSA&expected_price_source=share&expected_price_currency=eur&expected_price=119"
+    }
+   ]
+  },
+  {
+   "to": "Krakovaan",
+   "a": "TLL",
+   "t": "kaupunki",
+   "p": 58,
+   "s": "Suora lento",
+   "y": "Wizz Air",
+   "k": "Keskiaikainen vanhakaupunki ja pierogeja pikkurahalla.",
+   "j": "29.12. klo 15.10",
+   "d": [
+    {
+     "v": "13.–16.2.",
+     "p": 58,
+     "l": "https://www.aviasales.com/search/TLL1302KRK16021?t=W618025350001802538900000125TLLKRK18027834001802794200000120KRKTLL_921f63c80299f12d98fe9fe496611fff_5102&search_date=29122026&expected_price_uuid=01a2c1b3-3e8f-8031-267b-661753a8e822&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=U8_2JmrWkoV2HNjBUKGTjQ&expected_price_source=share&expected_price_currency=eur&expected_price=58"
+    },
+    {
+     "v": "14.–17.1.",
+     "p": 62,
+     "l": "https://www.aviasales.com/search/TLL1401KRK17011?t=W617999667001799970600000125TLLKRK18001893001800200100000120KRKTLL_06e4c19dc80800016fdaf465130b31e6_5435&search_date=28122026&expected_price_uuid=01a2be75-126a-8040-283c-d03d03467423&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=672k4Hl2AujXJp83CHte4g&expected_price_source=share&expected_price_currency=eur&expected_price=62"
+    }
+   ]
+  },
+  {
+   "to": "Budapestiin",
+   "a": "TLL",
+   "t": "kaupunki",
+   "p": 52,
+   "s": "Suora lento",
+   "y": "Wizz Air",
+   "k": "Kylpylöitä, raunioravintoloita ja Tonavan maisemat.",
+   "j": "29.12. klo 15.10",
+   "d": [
+    {
+     "v": "14.–16.1.",
+     "p": 52,
+     "l": "https://www.aviasales.com/search/TLL1401BUD16011?t=W617999622001799967300000145TLLBUD18000795001800091800000145BUDTLL_6dd7d91463ce9fcdb741dc5682f4c61b_4549&search_date=28122026&expected_price_uuid=01a2bed3-7ceb-8030-6d06-68381ed1fd46&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=pbBmbfGGB2F1l0_aDkAyHg&expected_price_source=share&expected_price_currency=eur&expected_price=52"
+    },
+    {
+     "v": "12.–16.1.",
+     "p": 55,
+     "l": "https://www.aviasales.com/search/TLL1201BUD16011?t=W617997894001799794500000145TLLBUD18000795001800091800000145BUDTLL_299af4a04bf587dc77b4962866e6f7cb_4768&search_date=28122026&expected_price_uuid=01a2bdfe-e546-8030-e862-1289f5a5b602&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=p0_u7C3SU-PsKiaxuqXG0g&expected_price_source=share&expected_price_currency=eur&expected_price=55"
+    }
+   ]
+  },
+  {
+   "to": "Osloon",
+   "a": "TLL",
+   "t": "kaupunki",
+   "p": 80,
+   "s": "Suora lento",
+   "y": "Norwegian",
+   "k": "Vuono, saunat ja museot kävelymatkan päässä.",
+   "j": "29.12. klo 15.10",
+   "d": [
+    {
+     "v": "16.–19.4.",
+     "p": 80,
+     "l": "https://www.aviasales.com/search/TLL1604OSL19041?t=D818078777001807879500000090TLLOSL18081255001808134500000090OSLTLL_30ec9cc18681ce615c3c8dff20886e53_6984&search_date=26122026&expected_price_uuid=01a2b180-e636-8030-a1a0-9fb66a282950&static_fare_key=TY%7CP1_JW%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=k-HW2pGYCVUSk9-ELcMxOA&expected_price_source=share&expected_price_currency=eur&expected_price=80"
+    },
+    {
+     "v": "5.–8.3.",
+     "p": 89,
+     "l": "https://www.aviasales.com/search/TLL0503OSL08031?t=DY18042558001804257600000090TLLOSL18045210001804530000000090OSLTLL_6a71d05ebdf2c03b1b3e297f23a162d5_7781&search_date=27122026&expected_price_uuid=01a2b6fd-efd1-8030-2273-15dfecc955bc&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=IhTgFc7sEADXIjjPGsz2Fw&expected_price_source=share&expected_price_currency=eur&expected_price=89"
+    }
+   ]
+  },
+  {
+   "to": "Dubliniin",
+   "a": "TLL",
+   "t": "kaupunki",
+   "p": 96,
+   "s": "Suora lento",
+   "y": "Ryanair",
+   "k": "Livemusiikkia pubeissa ja rannikkoa lyhyen matkan päässä.",
+   "j": "29.12. klo 15.10",
+   "d": [
+    {
+     "v": "21.–24.1.",
+     "p": 96,
+     "l": "https://www.aviasales.com/search/TLL2101DUB24011?t=FR18005718001800576900000205TLLDUB18007773001800795600000185DUBTLL_d449765184b5b8e3e3f3bfa75c3d7941_8397&search_date=28122026&expected_price_uuid=01a2be76-36f8-8040-a98f-00591419812d&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Ym71y2FRdZ-9dw1h3NCTkw&expected_price_source=share&expected_price_currency=eur&expected_price=96"
+    }
+   ]
+  },
+  {
+   "to": "New Yorkiin",
+   "a": "TLL",
+   "t": "kauko",
+   "p": 463,
+   "s": "1 vaihto",
+   "y": "Finnair",
+   "k": "Museoita, puistoja ja kortteleita, jotka tunnistaa elokuvista.",
+   "j": "29.12. klo 15.10",
+   "d": [
+    {
+     "v": "27.4.–2.5.",
+     "p": 463,
+     "l": "https://www.aviasales.com/search/TLL2704NYC02051?t=AY18088125001808837100000830TLLHELJFK18092847001809347100000620JFKHELTLL_e10eccbbeb22753f5d90f0e8a4c51bfc_40569&search_date=26122026&expected_price_uuid=01a2b2a3-2e0f-8030-25fd-5d20698a4e39&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=bUQvaQJNEskcMiXP0BQpRQ&expected_price_source=share&expected_price_currency=eur&expected_price=463"
+    }
+   ]
+  },
+  {
+   "to": "Riikaan",
+   "a": "TMP",
+   "t": "kaupunki",
+   "p": 157,
+   "s": "1 vaihto",
+   "y": "Finnair",
+   "k": "Jugendtaloja, kauppahalleja ja leppoisa vanhakaupunki.",
+   "j": "29.12. klo 15.10",
+   "d": [
+    {
+     "v": "1.–2.5.",
+     "p": 157,
+     "l": "https://www.aviasales.com/search/TMP0105RIX02051?t=AY18091947001809205800000185TMPHELRIX18092682001809272100000065RIXTMP_7d20e2f5dea5c27c7f0e2b91d1618078_13806&search_date=29122026&expected_price_uuid=01a2c15e-d1e2-8031-2b32-e5811cb24e50&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=-DM6Eb6uqaOZEMPLJm5ZWA&expected_price_source=share&expected_price_currency=eur&expected_price=157"
+    }
+   ]
+  },
+  {
+   "to": "Pariisiin",
+   "a": "TMP",
+   "t": "kaupunki",
+   "p": 263,
+   "s": "1 vaihto",
+   "y": "airBaltic",
+   "k": "Leipomoita, bulevardeja ja museoita koko viikonlopuksi.",
+   "j": "29.12. klo 15.10",
+   "d": [
+    {
+     "v": "1.–5.3.",
+     "p": 263,
+     "l": "https://www.aviasales.com/search/TMP0103PAR05031?t=BT18038787001803926100000850TMPRIXCDG18042393001804258200000255CDGRIXTMP_4959eee4b5227ea8979beb34eeb93dca_22979&search_date=28122026&expected_price_uuid=01a2bbf1-2f93-8030-e9cf-da178e5b0de1&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=YJgLNl1exJ4hxCEM6392bg&expected_price_source=share&expected_price_currency=eur&expected_price=263"
+    }
+   ]
+  },
+  {
+   "to": "Dubaihin",
+   "a": "OUL",
+   "t": "kauko",
+   "p": 761,
+   "s": "1 vaihto",
+   "y": "Finnair",
+   "k": "Aavikkoa, rantoja ja maailman korkein rakennus.",
+   "j": "29.12. klo 15.10",
+   "d": [
+    {
+     "v": "5.–11.4.",
+     "p": 761,
+     "l": "https://www.aviasales.com/search/OUL0504DXB11041?t=EK18069222001806970800000750OULHELDXB18074331001807466100000610DXBHELOUL_9b157ec1a9e5e2ed058b7e061d744d24_66545&search_date=27122026&expected_price_uuid=01a2b6eb-4f75-8030-e88e-e6e2f53f0d39&static_fare_key=TY%7CP0%7CH1%7CL1_1_25%7CCH0%7CR0%7CTBC1&itinerary_key=wOA7HESLwmasY3AYYdc8og&expected_price_source=share&expected_price_currency=eur&expected_price=761"
+    }
+   ]
+  },
+  {
+   "to": "Helsinkiin",
+   "a": "RVN",
+   "t": "kaupunki",
+   "p": 156,
+   "s": "Suora lento",
+   "y": "Norwegian",
+   "k": "Merellinen pääkaupunki, saunoja ja designkortteleita.",
+   "j": "29.12. klo 15.10",
+   "d": [
+    {
+     "v": "24.–25.1.",
+     "p": 156,
+     "l": "https://www.aviasales.com/search/RVN2401HEL25011?t=D818007869001800791700000080RVNHEL18008640001800869100000085HELRVN_d42793f62f6778bdae1b0ac52261aa9b_13665&search_date=27122026&expected_price_uuid=01a2b97c-1565-8030-2be2-33276a271dc7&static_fare_key=TY%7CP1_JW%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=TBd77S3CK5eKQcj59y94lQ&expected_price_source=share&expected_price_currency=eur&expected_price=156"
+    }
+   ]
+  },
+  {
+   "to": "Osloon",
+   "a": "TMP",
+   "t": "kaupunki",
+   "p": 226,
+   "s": "1 vaihto",
+   "y": "airBaltic",
+   "k": "Vuono, saunat ja museot kävelymatkan päässä.",
+   "j": "29.12. klo 15.10",
+   "d": [
+    {
+     "v": "12.–15.3.",
+     "p": 226,
+     "l": "https://www.aviasales.com/search/TMP1203OSL15031?t=BT18048654001804880700000315TMPRIXOSL18051423001805158500000210OSLRIXTMP_709db90c0786a76e5a0b984c791a20c9_19727&search_date=27122026&expected_price_uuid=01a2b769-ac68-8031-65d5-51e6adf290f8&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Qhuo030rSV3O41feLSp-5w&expected_price_source=share&expected_price_currency=eur&expected_price=226"
+    }
+   ]
+  },
+  {
+   "to": "Vilnaan",
+   "a": "TMP",
+   "t": "kaupunki",
+   "p": 171,
+   "s": "1 vaihto",
+   "y": "airBaltic",
+   "k": "Barokkikirkkoja ja rento Užupisin taiteilijakortteli.",
+   "j": "29.12. klo 15.10",
+   "d": [
+    {
+     "v": "29.1.–7.2.",
+     "p": 171,
+     "l": "https://www.aviasales.com/search/TMP2901VNO07021?t=BT18012366001801256100000325TMPRIXVNO18020139001802048100000570VNORIXTMP_4e1fb84ed843c71d4afe8c6e4bdb2cac_15003&search_date=26122026&expected_price_uuid=01a2b281-9c50-8030-2f95-bb3df5eb13c0&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=e6yKvwHfPWyQx9U9m5BwWw&expected_price_source=share&expected_price_currency=eur&expected_price=171"
+    }
+   ]
+  }
+ ]
+}
