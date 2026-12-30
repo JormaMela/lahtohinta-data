@@ -20,7 +20,9 @@ TIEDOSTO = "lennot.json"
 # Lähtökenttä: (muoto "mistä", osoitteen alku sivustolla)
 KENTAT = {"HEL": ("Helsingistä", "helsinki"), "TLL": ("Tallinnasta", "tallinna"), "STO": ("Tukholmasta", "tukholma"),
           "TMP": ("Tampereelta", "tampere"), "TKU": ("Turusta", "turku"), "OUL": ("Oulusta", "oulu"),
-          "RVN": ("Rovaniemeltä", "rovaniemi")}
+          "RVN": ("Rovaniemeltä", "rovaniemi"),
+          "LLA": ("Luulajasta", "luulaja"), "UME": ("Uumajasta", "uumaja"), "SFT": ("Skellefteåsta", "skelleftea"),
+          "KRN": ("Kiirunasta", "kiiruna")}
 VAIN_KAUKO = {"STO"}  # näiltä kentiltä haetaan vain kaukolennot
 KUUKAUSIA = 6
 HINNAN_IKA = 5        # päivää: vanhempia hintoja ei julkaista
@@ -28,6 +30,8 @@ EUROOPAN_KATTO = 150  # euroa: Euroopan lennot Helsingistä ja Tallinnasta, vaik
 VAIHTO_TUNNIT = 12    # tuntia: Euroopan vaihdollisen lennon pisin kesto suuntaansa
 VAHINTAAN = 5         # jos matkoja löytyy vähemmän, vanha tiedosto jää voimaan
 PIENTEN_KATTO = 300   # euroa: Euroopan lennot pieniltä kentiltä
+RUOTSIN_KATTO = 230   # euroa: Euroopan lennot Pohjois-Ruotsista. Kalliimmalla sinne ei kannata lähteä.
+PIENTEN_IKA = 7       # päivää: pieniltä kentiltä hintoja löytyy harvemmin
 
 # Kohde: (muoto "mihin", tyyppi, hyvä hinta euroina, 1 = vain suorat lennot, esittely)
 # Hyvä hinta määrää järjestyksen listassa. Kaukolennoilla se on myös hintakatto.
@@ -128,7 +132,8 @@ def polku(koodi):
 
 
 # Näiltä kentiltä lentoja on vähän, joten kohteen omaa hintakattoa ei käytetä
-PIENET = {"TMP", "TKU", "OUL", "RVN"}
+POHJOIS_RUOTSI = {"LLA", "UME", "SFT", "KRN"}
+PIENET = {"TMP", "TKU", "OUL", "RVN"} | POHJOIS_RUOTSI
 HALPAYHTIOT = {"FR", "W6", "W4", "D8", "PC", "VL", "DY", "XQ"}
 YHTIOT = {"FR": "Ryanair", "W6": "Wizz Air", "W4": "Wizz Air", "D8": "Norwegian", "DY": "Norwegian", "PC": "Pegasus",
           "BT": "airBaltic", "TK": "Turkish Airlines", "KL": "KLM", "AF": "Air France", "LH": "Lufthansa", "SK": "SAS",
@@ -180,11 +185,13 @@ def kelpaa(r, kentta, tanaan):
     if r["kohde"] not in KOHTEET or r["kohde"] == kentta:
         return False
     _, tyyppi, katto, suora, _ = KOHTEET[r["kohde"]]
-    if (tanaan - r["loydetty"]).days > HINNAN_IKA or (r["meno"] - tanaan).days < 7 or max(r["vaihdot"]) > 1:
+    if (tanaan - r["loydetty"]).days > (PIENTEN_IKA if kentta in PIENET else HINNAN_IKA) or (r["meno"] - tanaan).days < 7 or max(r["vaihdot"]) > 1:
         return False
     # Hylkää reitit, joissa pitää vaihtaa lentokentältä toiselle kesken matkan
     if len(r["reitti"]) != 2 or any(len(x) != 3 * (v + 2) for x, v in zip(r["reitti"], r["vaihdot"])):
         return False
+    if kentta in POHJOIS_RUOTSI:
+        return 1 <= r["yot"] <= 21 and r["hinta"] <= (katto * 1.2 if tyyppi == "kauko" else RUOTSIN_KATTO)
     if kentta in PIENET:
         return 1 <= r["yot"] <= 21 and r["hinta"] <= (katto * 2 if tyyppi == "kauko" else PIENTEN_KATTO)
     if kentta in VAIN_KAUKO and tyyppi != "kauko":
