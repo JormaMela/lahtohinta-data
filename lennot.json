@@ -1,5 +1,5 @@
 {
- "paivitetty": "2026-12-30T13:52+02:00",
+ "paivitetty": "2026-12-30T13:57+02:00",
  "kentat": {
   "HEL": [
    "Helsingistä",
@@ -839,7 +839,7 @@
    "t": "kauko",
    "p": 525,
    "s": "1 vaihto",
-   "y": "MU",
+   "y": "China Eastern",
    "k": "Saarihyppelyä, rantoja ja thaimaalaista ruokaa.",
    "j": "30.12. klo 13.52",
    "d": [
@@ -1013,7 +1013,7 @@
    "t": "kauko",
    "p": 478,
    "s": "1 vaihto",
-   "y": "BA",
+   "y": "British Airways",
    "k": "Tyynenmeren rantoja, studioita ja palmujen reunustamia katuja.",
    "j": "30.12. klo 13.52",
    "d": [
@@ -1079,7 +1079,7 @@
    "t": "kauko",
    "p": 530,
    "s": "1 vaihto",
-   "y": "MU",
+   "y": "China Eastern",
    "k": "Katuruokaa, kultaisia temppeleitä ja lämpöä.",
    "j": "30.12. klo 13.52",
    "d": [
@@ -1145,7 +1145,7 @@
    "t": "kauko",
    "p": 448,
    "s": "1 vaihto",
-   "y": "BA",
+   "y": "British Airways",
    "k": "Arkkitehtuuria, bluesia ja Michiganjärven ranta.",
    "j": "30.12. klo 13.52",
    "d": [
@@ -1181,7 +1181,7 @@
    "t": "kauko",
    "p": 415,
    "s": "1 vaihto",
-   "y": "FI",
+   "y": "Icelandair",
    "k": "Museoita, puistoja ja kortteleita, jotka tunnistaa elokuvista.",
    "j": "30.12. klo 13.52",
    "d": [
@@ -1355,7 +1355,7 @@
    "t": "kauko",
    "p": 465,
    "s": "1 vaihto",
-   "y": "TP",
+   "y": "TAP",
    "k": "Art deco -taloja, rantaa ja lämpöä keskellä talvea.",
    "j": "30.12. klo 13.52",
    "d": [
@@ -1481,7 +1481,7 @@
    "t": "kauko",
    "p": 603,
    "s": "1 vaihto",
-   "y": "CA",
+   "y": "Air China",
    "k": "Neonvaloja, temppeleitä ja ramenia yömyöhään.",
    "j": "30.12. klo 13.52",
    "d": [
@@ -1517,7 +1517,7 @@
    "t": "kauko",
    "p": 547,
    "s": "1 vaihto",
-   "y": "CA",
+   "y": "Air China",
    "k": "Ruokakojuja, puutarhoja ja pilvenpiirtäjiä.",
    "j": "30.12. klo 13.52",
    "d": [
