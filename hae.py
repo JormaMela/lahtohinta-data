@@ -132,7 +132,12 @@ PIENET = {"TMP", "TKU", "OUL", "RVN"}
 HALPAYHTIOT = {"FR", "W6", "W4", "D8", "PC", "VL", "DY", "XQ"}
 YHTIOT = {"FR": "Ryanair", "W6": "Wizz Air", "W4": "Wizz Air", "D8": "Norwegian", "DY": "Norwegian", "PC": "Pegasus",
           "BT": "airBaltic", "TK": "Turkish Airlines", "KL": "KLM", "AF": "Air France", "LH": "Lufthansa", "SK": "SAS",
-          "CZ": "China Southern", "HO": "Juneyao Air", "AY": "Finnair", "N7": "Finnair", "QR": "Qatar Airways", "LO": "LOT"}
+          "CZ": "China Southern", "HO": "Juneyao Air", "AY": "Finnair", "N7": "Finnair", "QR": "Qatar Airways", "LO": "LOT",
+          "MU": "China Eastern", "CA": "Air China", "BA": "British Airways", "FI": "Icelandair", "TP": "TAP", "IB": "Iberia",
+          "DL": "Delta", "UA": "United", "AA": "American Airlines", "EK": "Emirates", "EY": "Etihad", "CX": "Cathay Pacific",
+          "SQ": "Singapore Airlines", "TG": "Thai Airways", "JU": "Air Serbia", "A3": "Aegean", "EW": "Eurowings",
+          "U2": "easyJet", "VY": "Vueling", "LX": "Swiss", "OS": "Austrian", "SN": "Brussels Airlines", "ET": "Ethiopian",
+          "RO": "TAROM", "AI": "Air India", "VS": "Virgin Atlantic"}
 KAUKANA = {"STN": "Lontoon Stanstedin", "CRL": "Brysselin Charleroin", "WMI": "Varsovan Modlinin", "BGY": "Milanon Bergamon"}
 LINKKI = re.compile(r"https://www\.aviasales\.com/search/[\w?=&%.\-]+")
 
