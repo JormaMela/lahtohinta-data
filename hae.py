@@ -9,6 +9,7 @@ import os
 import re
 import sys
 import time
+import unicodedata
 import urllib.error
 import urllib.parse
 import urllib.request
@@ -16,7 +17,11 @@ from zoneinfo import ZoneInfo
 
 API = os.environ.get("LENTO_API", "https://api.travelpayouts.com") + "/aviasales/v3/prices_for_dates"
 TIEDOSTO = "lennot.json"
-KENTAT = ["HEL", "TLL", "TMP", "TKU", "OUL", "RVN"]
+# Lähtökenttä: (muoto "mistä", osoitteen alku sivustolla)
+KENTAT = {"HEL": ("Helsingistä", "helsinki"), "TLL": ("Tallinnasta", "tallinna"), "STO": ("Tukholmasta", "tukholma"),
+          "TMP": ("Tampereelta", "tampere"), "TKU": ("Turusta", "turku"), "OUL": ("Oulusta", "oulu"),
+          "RVN": ("Rovaniemeltä", "rovaniemi")}
+VAIN_KAUKO = {"STO"}  # näiltä kentiltä haetaan vain kaukolennot
 KUUKAUSIA = 6
 HINNAN_IKA = 5        # päivää: vanhempia hintoja ei julkaista
 EUROOPAN_KATTO = 150  # euroa: Euroopan lennot Helsingistä ja Tallinnasta, vaikka kohteen hyvä hinta olisi alempi
@@ -90,6 +95,38 @@ KOHTEET.update({
 'SSH':('Sharm el-Sheikhiin','ranta',160,0,'Punaisenmeren koralliriuttoja ja talviaurinkoa.'),
 })
 
+KOHTEET.update({
+'LAX':('Los Angelesiin','kauko',560,0,'Tyynenmeren rantoja, studioita ja palmujen reunustamia katuja.'),
+'SFO':('San Franciscoon','kauko',600,0,'Jyrkkiä katuja, raitiovaunuja ja Golden Gate.'),
+'MIA':('Miamiin','kauko',530,0,'Art deco -taloja, rantaa ja lämpöä keskellä talvea.'),
+'CHI':('Chicagoon','kauko',520,0,'Arkkitehtuuria, bluesia ja Michiganjärven ranta.'),
+'YTO':('Torontoon','kauko',520,0,'Kaupunginosia joka makuun ja Niagaran putoukset lähellä.'),
+'MEX':('Mexico Cityyn','kauko',700,0,'Tacoja, muraaleja ja muinaisia pyramideja.'),
+'HKG':('Hongkongiin','kauko',600,0,'Pilvenpiirtäjiä, dim sumia ja vaelluspolkuja.'),
+'SHA':('Shanghaihin','kauko',580,0,'Futuristinen siluetti ja vanhoja kujia.'),
+'SGN':('Ho Chi Minh Cityyn','kauko',650,0,'Skoottereita, katukeittiöitä ja vahvaa kahvia.'),
+'KUL':('Kuala Lumpuriin','kauko',620,0,'Kaksoistornit, ruokakojuja ja sademetsää kaupungin laidalla.'),
+'DEL':('Delhiin','kauko',520,0,'Mogulien muistomerkkejä, basaareja ja mausteita.'),
+'CPT':('Kapkaupunkiin','kauko',750,0,'Pöytävuori, viinitiloja ja kahden valtameren maisemat.'),
+})
+
+# Kohteen osoite sivustolla. Jos kohde puuttuu tästä, osoite tehdään nimestä.
+POLUT = dict(p.split(":") for p in """
+LON:lontoo STO:tukholma WAW:varsova MIL:milano RIX:riika GDN:gdansk VIE:wien BRU:bryssel OSL:oslo ROM:rooma KRK:krakova
+BUD:budapest VNO:vilna VCE:venetsia DUB:dublin BCN:barcelona ALC:alicante AYT:antalya BKK:bangkok SIN:singapore SEL:soul
+DPS:bali HKT:phuket TYO:tokio NYC:new-york PAR:pariisi DXB:dubai HEL:helsinki BER:berliini PRG:praha CPH:koopenhamina
+HAM:hampuri MUC:munchen FRA:frankfurt CGN:koln DUS:dusseldorf AMS:amsterdam EDI:edinburgh SOF:sofia BUH:bukarest
+BEG:belgrad TIA:tirana MAD:madrid SVQ:sevilla LIS:lissabon ATH:ateena IST:istanbul PSA:pisa RAK:marrakech NCE:nizza
+AGP:malaga VLC:valencia MLA:malta LCA:larnaka TCI:teneriffa SSH:sharm-el-sheikh LAX:los-angeles SFO:san-francisco
+MIA:miami CHI:chicago YTO:toronto MEX:mexico HKG:hongkong SHA:shanghai SGN:ho-chi-minh KUL:kuala-lumpur DEL:delhi
+CPT:kapkaupunki""".split())
+
+
+def polku(koodi):
+    nimi = unicodedata.normalize("NFKD", KOHTEET[koodi][0].lower()).encode("ascii", "ignore").decode()
+    return POLUT.get(koodi) or re.sub(r"[^a-z]+", "-", nimi).strip("-")
+
+
 # Näiltä kentiltä lentoja on vähän, joten kohteen omaa hintakattoa ei käytetä
 PIENET = {"TMP", "TKU", "OUL", "RVN"}
 HALPAYHTIOT = {"FR", "W6", "W4", "D8", "PC", "VL", "DY", "XQ"}
@@ -144,7 +181,9 @@ def kelpaa(r, kentta, tanaan):
     if len(r["reitti"]) != 2 or any(len(x) != 3 * (v + 2) for x, v in zip(r["reitti"], r["vaihdot"])):
         return False
     if kentta in PIENET:
-        return 1 <= r["yot"] <= 21 and (tyyppi == "kauko" or r["hinta"] <= PIENTEN_KATTO)
+        return 1 <= r["yot"] <= 21 and r["hinta"] <= (katto * 2 if tyyppi == "kauko" else PIENTEN_KATTO)
+    if kentta in VAIN_KAUKO and tyyppi != "kauko":
+        return False
     if tyyppi == "kauko":
         return r["hinta"] <= katto and r["yhtio"] not in HALPAYHTIOT and 5 <= r["yot"] <= 28
     if r["hinta"] > max(katto, EUROOPAN_KATTO) or not 2 <= r["yot"] <= 14:
@@ -211,7 +250,10 @@ def main():
         tulos += hel[:1] + muut[:1]
         hel, muut = hel[1:], muut[1:]
     with open(TIEDOSTO, "w", encoding="utf-8") as f:
-        json.dump({"paivitetty": nyt.isoformat(timespec="minutes"), "lennot": tulos}, f, ensure_ascii=False, indent=1)
+        json.dump({"paivitetty": nyt.isoformat(timespec="minutes"),
+                   # Sivusto ja some-robotti lukevat kenttien ja kohteiden nimet, osoitteet ja hyvät hinnat tästä
+                   "kentat": KENTAT, "kohteet": {k[0]: [polku(c), k[2]] for c, k in KOHTEET.items()},
+                   "lennot": tulos}, f, ensure_ascii=False, indent=1)
     print(f"Valmis: {len(tulos)} matkaa.")
 
 
