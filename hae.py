@@ -24,11 +24,13 @@ KENTAT = {"HEL": ("Helsingistä", "helsinki"), "TLL": ("Tallinnasta", "tallinna"
           "LLA": ("Luulajasta", "luulaja"), "UME": ("Uumajasta", "uumaja"), "SFT": ("Skellefteåsta", "skelleftea"),
           "KRN": ("Kiirunasta", "kiiruna")}
 EI_KAUPUNKEJA = {"STO"}  # näiltä kentiltä haetaan vain kaukolennot ja rannat
-KUUKAUSIA = 6
+KUUKAUSIA = 9
 HINNAN_IKA = 5        # päivää: vanhempia hintoja ei julkaista
-EUROOPAN_KATTO = 150  # euroa: Euroopan lennot Helsingistä ja Tallinnasta, vaikka kohteen hyvä hinta olisi alempi
+EUROOPAN_KATTO = 150  # euroa: Euroopan kaupungit Helsingistä ja Tallinnasta, vaikka kohteen hyvä hinta olisi alempi
+RANTOJEN_KATTO = 230  # euroa: rantakohteet Helsingistä ja Tallinnasta. Rannalle ei pääse Suomesta kaupunkilomien hinnalla.
+KAUKORANTA = {"BKK", "HKT", "KBV", "USM", "DPS"}  # näille sallitaan neljänneksen kalliimpi hinta Helsingistä ja Tallinnasta
 VAIHTO_TUNNIT = 12    # tuntia: Euroopan vaihdollisen lennon pisin kesto suuntaansa
-KAUKARANNAT = {"LPA": 18, "TCI": 18, "ACE": 18, "FUE": 18, "FNC": 18}  # tuntia: sama raja kaukaisemmille saarille
+RANTA_TUNNIT = 18     # tuntia: sama raja rannoille
 VAHINTAAN = 5         # jos matkoja löytyy vähemmän, vanha tiedosto jää voimaan
 PIENTEN_KATTO = 300   # euroa: Euroopan lennot pieniltä kentiltä
 RUOTSIN_KATTO = 230   # euroa: Euroopan lennot Pohjois-Ruotsista. Kalliimmalla sinne ei kannata lähteä.
@@ -248,10 +250,10 @@ def kelpaa(r, kentta, tanaan):
     if kentta in EI_KAUPUNKEJA and (tyyppi == "kaupunki" or r["hinta"] > katto):
         return False
     if tyyppi == "kauko":
-        return r["hinta"] <= katto and r["yhtio"] not in HALPAYHTIOT and 5 <= r["yot"] <= 28
-    if r["hinta"] > max(katto, EUROOPAN_KATTO) or not 2 <= r["yot"] <= 14:
+        return r["hinta"] <= katto * (1.25 if r["kohde"] in KAUKORANTA and kentta not in EI_KAUPUNKEJA else 1) and r["yhtio"] not in HALPAYHTIOT and 5 <= r["yot"] <= 28
+    if r["hinta"] > max(katto, RANTOJEN_KATTO if tyyppi == "ranta" else EUROOPAN_KATTO) or not 2 <= r["yot"] <= (21 if tyyppi == "ranta" else 14):
         return False
-    return r["vaihdot"] == (0, 0) or (not suora and r["kesto"] <= KAUKARANNAT.get(r["kohde"], VAIHTO_TUNNIT))
+    return r["vaihdot"] == (0, 0) or (not suora and r["kesto"] <= (RANTA_TUNNIT if tyyppi == "ranta" else VAIHTO_TUNNIT))
 
 
 def ajankohdat(lennot):
