@@ -23,11 +23,12 @@ KENTAT = {"HEL": ("Helsingistä", "helsinki"), "TLL": ("Tallinnasta", "tallinna"
           "RVN": ("Rovaniemeltä", "rovaniemi"),
           "LLA": ("Luulajasta", "luulaja"), "UME": ("Uumajasta", "uumaja"), "SFT": ("Skellefteåsta", "skelleftea"),
           "KRN": ("Kiirunasta", "kiiruna")}
-VAIN_KAUKO = {"STO"}  # näiltä kentiltä haetaan vain kaukolennot
+EI_KAUPUNKEJA = {"STO"}  # näiltä kentiltä haetaan vain kaukolennot ja rannat
 KUUKAUSIA = 6
 HINNAN_IKA = 5        # päivää: vanhempia hintoja ei julkaista
 EUROOPAN_KATTO = 150  # euroa: Euroopan lennot Helsingistä ja Tallinnasta, vaikka kohteen hyvä hinta olisi alempi
 VAIHTO_TUNNIT = 12    # tuntia: Euroopan vaihdollisen lennon pisin kesto suuntaansa
+KAUKARANNAT = {"LPA": 18, "TCI": 18, "ACE": 18, "FUE": 18, "FNC": 18}  # tuntia: sama raja kaukaisemmille saarille
 VAHINTAAN = 5         # jos matkoja löytyy vähemmän, vanha tiedosto jää voimaan
 PIENTEN_KATTO = 300   # euroa: Euroopan lennot pieniltä kentiltä
 RUOTSIN_KATTO = 230   # euroa: Euroopan lennot Pohjois-Ruotsista. Kalliimmalla sinne ei kannata lähteä.
@@ -114,6 +115,25 @@ KOHTEET.update({
 'CPT':('Kapkaupunkiin','kauko',750,0,'Pöytävuori, viinitiloja ja kahden valtameren maisemat.'),
 })
 
+# Rantakohteet
+KOHTEET.update({
+'LPA':('Gran Canarialle','ranta',180,0,'Dyynejä, vuoristokyliä ja lämpöä keskellä talvea.'),
+'ACE':('Lanzarotelle','ranta',180,0,'Laavakenttiä, valkoisia kyliä ja tuulisia rantoja.'),
+'FUE':('Fuerteventuralle','ranta',180,0,'Pitkiä hiekkarantoja ja hyvät purjelautailutuulet.'),
+'PMI':('Mallorcalle','ranta',110,0,'Vuoria, poukamia ja Palman komea katedraali.'),
+'FAO':('Faroon','ranta',130,0,'Algarven kallioiset rannat ja grillattua kalaa.'),
+'FNC':('Madeiralle','ranta',190,0,'Kukkivia puutarhoja, levadareittejä ja jyrkkiä rinteitä.'),
+'HRG':('Hurghadaan','ranta',160,0,'Punaisenmeren riuttoja ja lämmintä myös talvella.'),
+'CHQ':('Kreetan Haniaan','ranta',150,0,'Venetsialainen satama, laguuneja ja tavernoja.'),
+'HER':('Kreetan Heraklioniin','ranta',150,0,'Knossoksen palatsi ja pohjoisrannikon hiekkarannat.'),
+'RHO':('Rodokselle','ranta',150,0,'Ritarien vanhakaupunki ja aurinkoinen itärannikko.'),
+'SPU':('Splitiin','ranta',130,0,'Roomalaisen keisarin palatsi ja lautat Adrianmeren saarille.'),
+'AGA':('Agadiriin','ranta',140,0,'Leveä hiekkaranta Atlantilla ja leuto talvi.'),
+'PFO':('Pafokseen','ranta',140,0,'Rantoja, mosaiikkeja ja Afroditen kallio.'),
+'KBV':('Krabille','kauko',680,0,'Kalkkikivikallioita, saariretkiä ja iltatoreja.'),
+'USM':('Koh Samuille','kauko',750,0,'Palmurantoja, vesiputouksia ja rento saaritunnelma.'),
+})
+
 # Kohteen osoite sivustolla. Jos kohde puuttuu tästä, osoite tehdään nimestä.
 POLUT = dict(p.split(":") for p in """
 LON:lontoo STO:tukholma WAW:varsova MIL:milano RIX:riika GDN:gdansk VIE:wien BRU:bryssel OSL:oslo ROM:rooma KRK:krakova
@@ -123,7 +143,8 @@ HAM:hampuri MUC:munchen FRA:frankfurt CGN:koln DUS:dusseldorf AMS:amsterdam EDI:
 BEG:belgrad TIA:tirana MAD:madrid SVQ:sevilla LIS:lissabon ATH:ateena IST:istanbul PSA:pisa RAK:marrakech NCE:nizza
 AGP:malaga VLC:valencia MLA:malta LCA:larnaka TCI:teneriffa SSH:sharm-el-sheikh LAX:los-angeles SFO:san-francisco
 MIA:miami CHI:chicago YTO:toronto MEX:mexico HKG:hongkong SHA:shanghai SGN:ho-chi-minh KUL:kuala-lumpur DEL:delhi
-CPT:kapkaupunki""".split())
+CPT:kapkaupunki LPA:gran-canaria ACE:lanzarote FUE:fuerteventura PMI:mallorca FAO:faro FNC:madeira HRG:hurghada
+CHQ:hania HER:heraklion RHO:rodos SPU:split AGA:agadir PFO:pafos KBV:krabi USM:koh-samui""".split())
 
 
 def polku(koodi):
@@ -191,16 +212,16 @@ def kelpaa(r, kentta, tanaan):
     if len(r["reitti"]) != 2 or any(len(x) != 3 * (v + 2) for x, v in zip(r["reitti"], r["vaihdot"])):
         return False
     if kentta in POHJOIS_RUOTSI:
-        return 1 <= r["yot"] <= 21 and r["hinta"] <= (katto * 1.2 if tyyppi == "kauko" else RUOTSIN_KATTO)
+        return 1 <= r["yot"] <= 21 and r["hinta"] <= (katto * 1.2 if tyyppi == "kauko" else RUOTSIN_KATTO + (30 if tyyppi == "ranta" else 0))
     if kentta in PIENET:
         return 1 <= r["yot"] <= 21 and r["hinta"] <= (katto * 2 if tyyppi == "kauko" else PIENTEN_KATTO)
-    if kentta in VAIN_KAUKO and tyyppi != "kauko":
+    if kentta in EI_KAUPUNKEJA and (tyyppi == "kaupunki" or r["hinta"] > katto):
         return False
     if tyyppi == "kauko":
         return r["hinta"] <= katto and r["yhtio"] not in HALPAYHTIOT and 5 <= r["yot"] <= 28
     if r["hinta"] > max(katto, EUROOPAN_KATTO) or not 2 <= r["yot"] <= 14:
         return False
-    return r["vaihdot"] == (0, 0) or (not suora and r["kesto"] <= VAIHTO_TUNNIT)
+    return r["vaihdot"] == (0, 0) or (not suora and r["kesto"] <= KAUKARANNAT.get(r["kohde"], VAIHTO_TUNNIT))
 
 
 def ajankohdat(lennot):
