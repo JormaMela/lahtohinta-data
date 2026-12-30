@@ -142,9 +142,9 @@ KAUKANA = {"STN": "Lontoon Stanstedin", "CRL": "Brysselin Charleroin", "WMI": "V
 LINKKI = re.compile(r"https://www\.aviasales\.com/search/[\w?=&%.\-]+")
 
 
-def hae(token, kentta, kuukausi):
+def hae(token, kentta, kuukausi, market="fi"):
     q = {"origin": kentta, "departure_at": kuukausi, "one_way": "false", "sorting": "price", "direct": "false",
-         "currency": "eur", "market": "fi", "limit": 1000, "page": 1}
+         "currency": "eur", "market": market, "limit": 1000, "page": 1}
     pyynto = urllib.request.Request(API + "?" + urllib.parse.urlencode(q), headers={"X-Access-Token": token})
     for yritys in range(3):
         try:
@@ -268,11 +268,12 @@ def kartoitus():
     nyt = dt.datetime.now(ZoneInfo("Europe/Helsinki"))
     tanaan = nyt.date()
     ulos = {"paivitetty": nyt.isoformat(timespec="minutes"), "k": {}}
-    for kentta in ("LLA", "UME", "SFT", "KRN", "KEM", "OUL", "RVN", "HEL"):
+    for avain in ("LLA:se", "UME:se", "SFT:se", "KRN:se", "LLA:de", "LLA:gb", "OUL:se", "RVN:gb", "RVN:de", "RVN:it", "STO:se", "HEL:fi"):
+        kentta, market = avain.split(":")
         b, n = {}, 0
         for i in range(KUUKAUSIA):
             k = tanaan.month - 1 + i
-            for d in hae(token, kentta, f"{tanaan.year + k // 12}-{k % 12 + 1:02d}"):
+            for d in hae(token, kentta, f"{tanaan.year + k // 12}-{k % 12 + 1:02d}", market):
                 n += 1
                 r = lento(d)
                 if not r or (r["meno"] - tanaan).days < 7 or max(r["vaihdot"]) > 1 or not 1 <= r["yot"] <= 28:
@@ -281,7 +282,7 @@ def kartoitus():
                 x = [r["hinta"], paivat(r["meno"], r["paluu"]), r["yhtio"], list(r["vaihdot"]), round(r["kesto"], 1), ika, r["reitti"], r["linkki"]]
                 b.setdefault(r["kohde"], []).append(x)
             time.sleep(0.3)
-        ulos["k"][kentta] = {"n": n, "b": {c: sorted(v, key=lambda x: x[0])[:6] for c, v in b.items()}}
+        ulos["k"][avain] = {"n": n, "b": {c: sorted(v, key=lambda x: x[0])[:6] for c, v in b.items()}}
     with open(TIEDOSTO, "w", encoding="utf-8") as f:
         json.dump(ulos, f, ensure_ascii=False)
 
