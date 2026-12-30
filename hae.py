@@ -147,6 +147,36 @@ CPT:kapkaupunki LPA:gran-canaria ACE:lanzarote FUE:fuerteventura PMI:mallorca FA
 CHQ:hania HER:heraklion RHO:rodos SPU:split AGA:agadir PFO:pafos KBV:krabi USM:koh-samui""".split())
 
 
+# Hotellihaku: paikka ja maa, joilla Hotels.com löytää oikean kohteen
+HOTELLIHAKU = dict(p.strip().split(":") for p in """
+LON:Lontoo, Iso-Britannia; STO:Tukholma, Ruotsi; WAW:Varsova, Puola; MIL:Milano, Italia; RIX:Riika, Latvia; GDN:Gdansk, Puola
+VIE:Wien, Itävalta; BRU:Bryssel, Belgia; OSL:Oslo, Norja; ROM:Rooma, Italia; KRK:Krakova, Puola; BUD:Budapest, Unkari
+VNO:Vilna, Liettua; VCE:Venetsia, Italia; DUB:Dublin, Irlanti; BCN:Barcelona, Espanja; ALC:Alicante, Espanja; AYT:Antalya, Turkki
+BKK:Bangkok, Thaimaa; SIN:Singapore; SEL:Soul, Etelä-Korea; DPS:Bali, Indonesia; HKT:Phuket, Thaimaa; TYO:Tokio, Japani
+NYC:New York, Yhdysvallat; PAR:Pariisi, Ranska; DXB:Dubai, Arabiemiirikunnat; HEL:Helsinki, Suomi; BER:Berliini, Saksa
+PRG:Praha, Tšekki; CPH:Kööpenhamina, Tanska; HAM:Hampuri, Saksa; MUC:München, Saksa; FRA:Frankfurt, Saksa; CGN:Köln, Saksa
+DUS:Düsseldorf, Saksa; AMS:Amsterdam, Alankomaat; EDI:Edinburgh, Iso-Britannia; SOF:Sofia, Bulgaria; BUH:Bukarest, Romania
+BEG:Belgrad, Serbia; TIA:Tirana, Albania; MAD:Madrid, Espanja; SVQ:Sevilla, Espanja; LIS:Lissabon, Portugali; ATH:Ateena, Kreikka
+IST:Istanbul, Turkki; PSA:Pisa, Italia; RAK:Marrakech, Marokko; NCE:Nizza, Ranska; AGP:Malaga, Espanja; VLC:Valencia, Espanja
+MLA:Malta; LCA:Larnaka, Kypros; TCI:Teneriffa, Espanja; SSH:Sharm el-Sheikh, Egypti; LAX:Los Angeles, Kalifornia, Yhdysvallat
+SFO:San Francisco, Kalifornia, Yhdysvallat; MIA:Miami, Florida, Yhdysvallat; CHI:Chicago, Illinois, Yhdysvallat
+YTO:Toronto, Ontario, Kanada; MEX:Mexico City, Meksiko; HKG:Hongkong; SHA:Shanghai, Kiina; SGN:Ho Chi Minh City, Vietnam
+KUL:Kuala Lumpur, Malesia; DEL:New Delhi, Intia; CPT:Kapkaupunki, Etelä-Afrikka; LPA:Gran Canaria, Espanja; ACE:Lanzarote, Espanja
+FUE:Fuerteventura, Espanja; PMI:Mallorca, Espanja; FAO:Faro, Portugali; FNC:Madeira, Portugali; HRG:Hurghada, Egypti
+CHQ:Hania, Kreikka; HER:Heraklion, Kreikka; RHO:Rodos, Kreikka; SPU:Split, Kroatia; AGA:Agadir, Marokko; PFO:Pafos, Kypros
+KBV:Krabi, Thaimaa; USM:Koh Samui, Thaimaa""".strip().replace("\n", ";").split(";"))
+
+
+def yot(reitti):
+    """Hotelliyöt lennon aikojen mukaan: tulopäivä on lennon saapumispäivä, lähtöpäivä paluulennon lähtöpäivä.
+    Linkin kellonajat ovat paikallista aikaa. Kun kone saapuu ennen aamukuutta, huone tarvitaan jo edelliselle yölle."""
+    ajat = [[dt.datetime.fromtimestamp(int(x), dt.timezone.utc) for x in m] for m in re.findall(r"(\d{10})(\d{10})\d{6}[A-Z]{6,}", reitti)]
+    if len(ajat) != 2:
+        return None
+    tulo, lahto = (ajat[0][1] - dt.timedelta(hours=6)).date(), ajat[1][0].date()
+    return [tulo.isoformat(), lahto.isoformat()] if ajat[0][0] < ajat[0][1] + dt.timedelta(hours=14) and tulo < lahto else None
+
+
 def polku(koodi):
     nimi = unicodedata.normalize("NFKD", KOHTEET[koodi][0].lower()).encode("ascii", "ignore").decode()
     return POLUT.get(koodi) or re.sub(r"[^a-z]+", "-", nimi).strip("-")
@@ -199,7 +229,7 @@ def lento(d):
             "yhtio": d.get("airline", ""), "vaihdot": (d.get("transfers", 0), d.get("return_transfers", 0)),
             "reitti": re.findall(r"[A-Z]{6,}", reitti[1]), "linkki": linkki,
             "kesto": max((int(k) for k in re.findall(r"\d{20}(\d{6})[A-Z]{6,}", reitti[1])), default=9999) / 60,
-            "loydetty": dt.date(int(paiva[3]), int(paiva[2]), int(paiva[1]))}
+            "yopyminen": yot(reitti[1]), "loydetty": dt.date(int(paiva[3]), int(paiva[2]), int(paiva[1]))}
 
 
 def kelpaa(r, kentta, tanaan):
@@ -271,7 +301,7 @@ def main():
                 "k": esittely + (f" Lento saapuu {kaukana} kentälle." if kaukana else ""),
                 # Julkaisuaika säilyy, kunnes hinta muuttuu
                 "j": vanhat.get((kentta, to, paras["hinta"]), f"{nyt.day}.{nyt.month}. klo {nyt:%H.%M}"),
-                "d": [{"v": paivat(r["meno"], r["paluu"]), "p": r["hinta"], "l": r["linkki"],
+                "d": [{"v": paivat(r["meno"], r["paluu"]), "p": r["hinta"], "l": r["linkki"], "h": r["yopyminen"],
                        "s": "Suora lento" if r["vaihdot"] == (0, 0) else "1 vaihto"} for r in l]}))
 
     if len(matkat) < VAHINTAAN:
@@ -284,8 +314,8 @@ def main():
         hel, muut = hel[1:], muut[1:]
     with open(TIEDOSTO, "w", encoding="utf-8") as f:
         json.dump({"paivitetty": nyt.isoformat(timespec="minutes"),
-                   # Sivusto ja some-robotti lukevat kenttien ja kohteiden nimet, osoitteet ja hyvät hinnat tästä
-                   "kentat": KENTAT, "kohteet": {k[0]: [polku(c), k[2]] for c, k in KOHTEET.items()},
+                   # Sivusto ja some-robotti lukevat kenttien ja kohteiden nimet, osoitteet, hyvät hinnat ja hotellihaut tästä
+                   "kentat": KENTAT, "kohteet": {k[0]: [polku(c), k[2], HOTELLIHAKU[c]] for c, k in KOHTEET.items()},
                    "lennot": tulos}, f, ensure_ascii=False, indent=1)
     print(f"Valmis: {len(tulos)} matkaa.")
 
