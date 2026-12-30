@@ -163,7 +163,7 @@ YHTIOT = {"FR": "Ryanair", "W6": "Wizz Air", "W4": "Wizz Air", "D8": "Norwegian"
           "DL": "Delta", "UA": "United", "AA": "American Airlines", "EK": "Emirates", "EY": "Etihad", "CX": "Cathay Pacific",
           "SQ": "Singapore Airlines", "TG": "Thai Airways", "JU": "Air Serbia", "A3": "Aegean", "EW": "Eurowings",
           "U2": "easyJet", "VY": "Vueling", "LX": "Swiss", "OS": "Austrian", "SN": "Brussels Airlines", "ET": "Ethiopian",
-          "RO": "TAROM", "AI": "Air India", "VS": "Virgin Atlantic"}
+          "RO": "TAROM", "VF": "AJet", "AI": "Air India", "VS": "Virgin Atlantic"}
 KAUKANA = {"STN": "Lontoon Stanstedin", "CRL": "Brysselin Charleroin", "WMI": "Varsovan Modlinin", "BGY": "Milanon Bergamon"}
 LINKKI = re.compile(r"https://www\.aviasales\.com/search/[\w?=&%.\-]+")
 
