@@ -262,5 +262,29 @@ def main():
     print(f"Valmis: {len(tulos)} matkaa.")
 
 
+
+def kartoitus():
+    token = os.environ.get("TRAVELPAYOUTS_TOKEN", "").strip()
+    nyt = dt.datetime.now(ZoneInfo("Europe/Helsinki"))
+    tanaan = nyt.date()
+    ulos = {"paivitetty": nyt.isoformat(timespec="minutes"), "k": {}}
+    for kentta in ("LLA", "UME", "SFT", "KRN", "KEM", "OUL", "RVN", "HEL"):
+        b, n = {}, 0
+        for i in range(KUUKAUSIA):
+            k = tanaan.month - 1 + i
+            for d in hae(token, kentta, f"{tanaan.year + k // 12}-{k % 12 + 1:02d}"):
+                n += 1
+                r = lento(d)
+                if not r or (r["meno"] - tanaan).days < 7 or max(r["vaihdot"]) > 1 or not 1 <= r["yot"] <= 28:
+                    continue
+                ika = (tanaan - r["loydetty"]).days
+                x = [r["hinta"], paivat(r["meno"], r["paluu"]), r["yhtio"], list(r["vaihdot"]), round(r["kesto"], 1), ika, r["reitti"], r["linkki"]]
+                b.setdefault(r["kohde"], []).append(x)
+            time.sleep(0.3)
+        ulos["k"][kentta] = {"n": n, "b": {c: sorted(v, key=lambda x: x[0])[:6] for c, v in b.items()}}
+    with open(TIEDOSTO, "w", encoding="utf-8") as f:
+        json.dump(ulos, f, ensure_ascii=False)
+
+
 if __name__ == "__main__":
-    main()
+    kartoitus()
