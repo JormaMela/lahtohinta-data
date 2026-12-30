@@ -18,31 +18,33 @@ API = os.environ.get("LENTO_API", "https://api.travelpayouts.com") + "/aviasales
 TIEDOSTO = "lennot.json"
 KENTAT = ["HEL", "TLL", "TMP", "TKU", "OUL", "RVN"]
 KUUKAUSIA = 6
-HINNAN_IKA = 3        # päivää: vanhempia hintoja ei julkaista
+HINNAN_IKA = 5        # päivää: vanhempia hintoja ei julkaista
+EUROOPAN_KATTO = 150  # euroa: Euroopan lennot Helsingistä ja Tallinnasta, vaikka kohteen hyvä hinta olisi alempi
+VAIHTO_TUNNIT = 12    # tuntia: Euroopan vaihdollisen lennon pisin kesto suuntaansa
 VAHINTAAN = 5         # jos matkoja löytyy vähemmän, vanha tiedosto jää voimaan
 PIENTEN_KATTO = 300   # euroa: Euroopan lennot pieniltä kentiltä
 
-# Kohde: (muoto "mihin", tyyppi, hintakatto euroina, 1 = vain suorat lennot, esittely)
-# Muokkaa hintakattoja ja lisää kohteita tähän.
+# Kohde: (muoto "mihin", tyyppi, hyvä hinta euroina, 1 = vain suorat lennot, esittely)
+# Hyvä hinta määrää järjestyksen listassa. Kaukolennoilla se on myös hintakatto.
 KOHTEET = {
-'LON':('Lontooseen','kaupunki',60,1,'Pubeja, museoita ja musikaaleja.'),
+'LON':('Lontooseen','kaupunki',60,0,'Pubeja, museoita ja musikaaleja.'),
 'STO':('Tukholmaan','kaupunki',70,1,'Saaristoa, designia ja kahviloita lyhyen lennon päässä.'),
-'WAW':('Varsovaan','kaupunki',70,1,'Jälleenrakennettu vanhakaupunki ja edullisia ravintoloita.'),
-'MIL':('Milanoon','kaupunki',80,1,'Muotia, aperitivoja ja mahtava tuomiokirkko.'),
+'WAW':('Varsovaan','kaupunki',70,0,'Jälleenrakennettu vanhakaupunki ja edullisia ravintoloita.'),
+'MIL':('Milanoon','kaupunki',80,0,'Muotia, aperitivoja ja mahtava tuomiokirkko.'),
 'RIX':('Riikaan','kaupunki',95,1,'Jugendtaloja, kauppahalleja ja leppoisa vanhakaupunki.'),
-'GDN':('Gdańskiin','kaupunki',50,1,'Hansakaupungin värikkäitä taloja meren äärellä.'),
-'VIE':('Wieniin','kaupunki',120,1,'Kahvilakulttuuria, palatseja ja klassista musiikkia.'),
-'BRU':('Brysseliin','kaupunki',120,1,'Vohveleita, suklaata ja art nouveauta.'),
-'OSL':('Osloon','kaupunki',90,1,'Vuono, saunat ja museot kävelymatkan päässä.'),
-'ROM':('Roomaan','kaupunki',75,1,'Antiikkia joka kulmalla ja pastaa joka aterialla.'),
-'KRK':('Krakovaan','kaupunki',70,1,'Keskiaikainen vanhakaupunki ja pierogeja pikkurahalla.'),
-'BUD':('Budapestiin','kaupunki',60,1,'Kylpylöitä, raunioravintoloita ja Tonavan maisemat.'),
-'VNO':('Vilnaan','kaupunki',40,1,'Barokkikirkkoja ja rento Užupisin taiteilijakortteli.'),
-'VCE':('Venetsiaan','kaupunki',95,1,'Kanaaleja, siltoja ja aamuja ilman ruuhkaa.'),
-'DUB':('Dubliniin','kaupunki',100,1,'Livemusiikkia pubeissa ja rannikkoa lyhyen matkan päässä.'),
-'BCN':('Barcelonaan','kaupunki',100,1,'Gaudín taloja, tapaksia ja kaupunkiranta.'),
-'ALC':('Alicanteen','ranta',145,1,'Hiekkarantaa, linnoitus ja Costa Blancan valoa.'),
-'AYT':('Antalyaan','ranta',150,1,'Vanha satama, vesiputouksia ja Taurusvuorten maisemat.'),
+'GDN':('Gdańskiin','kaupunki',50,0,'Hansakaupungin värikkäitä taloja meren äärellä.'),
+'VIE':('Wieniin','kaupunki',120,0,'Kahvilakulttuuria, palatseja ja klassista musiikkia.'),
+'BRU':('Brysseliin','kaupunki',120,0,'Vohveleita, suklaata ja art nouveauta.'),
+'OSL':('Osloon','kaupunki',90,0,'Vuono, saunat ja museot kävelymatkan päässä.'),
+'ROM':('Roomaan','kaupunki',75,0,'Antiikkia joka kulmalla ja pastaa joka aterialla.'),
+'KRK':('Krakovaan','kaupunki',70,0,'Keskiaikainen vanhakaupunki ja pierogeja pikkurahalla.'),
+'BUD':('Budapestiin','kaupunki',60,0,'Kylpylöitä, raunioravintoloita ja Tonavan maisemat.'),
+'VNO':('Vilnaan','kaupunki',40,0,'Barokkikirkkoja ja rento Užupisin taiteilijakortteli.'),
+'VCE':('Venetsiaan','kaupunki',95,0,'Kanaaleja, siltoja ja aamuja ilman ruuhkaa.'),
+'DUB':('Dubliniin','kaupunki',100,0,'Livemusiikkia pubeissa ja rannikkoa lyhyen matkan päässä.'),
+'BCN':('Barcelonaan','kaupunki',100,0,'Gaudín taloja, tapaksia ja kaupunkiranta.'),
+'ALC':('Alicanteen','ranta',145,0,'Hiekkarantaa, linnoitus ja Costa Blancan valoa.'),
+'AYT':('Antalyaan','ranta',150,0,'Vanha satama, vesiputouksia ja Taurusvuorten maisemat.'),
 'BKK':('Bangkokiin','kauko',620,0,'Katuruokaa, kultaisia temppeleitä ja lämpöä.'),
 'SIN':('Singaporeen','kauko',600,0,'Ruokakojuja, puutarhoja ja pilvenpiirtäjiä.'),
 'SEL':('Souliin','kauko',620,0,'Palatseja, iltatoreja ja korealaista grilliruokaa.'),
@@ -52,9 +54,40 @@ KOHTEET = {
 'NYC':('New Yorkiin','kauko',480,0,'Museoita, puistoja ja kortteleita, jotka tunnistaa elokuvista.'),
 }
 KOHTEET.update({
-'PAR':('Pariisiin','kaupunki',150,1,'Leipomoita, bulevardeja ja museoita koko viikonlopuksi.'),
+'PAR':('Pariisiin','kaupunki',150,0,'Leipomoita, bulevardeja ja museoita koko viikonlopuksi.'),
 'DXB':('Dubaihin','kauko',400,0,'Aavikkoa, rantoja ja maailman korkein rakennus.'),
 'HEL':('Helsinkiin','kaupunki',80,1,'Merellinen pääkaupunki, saunoja ja designkortteleita.'),
+})
+
+KOHTEET.update({
+'BER':('Berliiniin','kaupunki',90,0,'Galleriat, kirpputorit ja yöelämä, joka jatkuu aamuun.'),
+'PRG':('Prahaan','kaupunki',90,0,'Kaarlensilta, linna ja tuoppi tšekkiläistä olutta.'),
+'CPH':('Kööpenhaminaan','kaupunki',70,0,'Pyöräkaupunki, kanavia ja herkkuja joka korttelissa.'),
+'HAM':('Hampuriin','kaupunki',90,0,'Satamakaupunki, tiilikortteleita ja musiikkia.'),
+'MUC':('Müncheniin','kaupunki',110,0,'Oluttupia, puistoja ja Alpit päiväretken päässä.'),
+'FRA':('Frankfurtiin','kaupunki',100,0,'Pilvenpiirtäjiä, museoita ja omenaviiniä.'),
+'CGN':('Kölniin','kaupunki',90,0,'Valtava tuomiokirkko ja iltakävely Reinin rannalla.'),
+'DUS':('Düsseldorfiin','kaupunki',100,0,'Rantakatuja, ostoksia ja taidemuseoita.'),
+'AMS':('Amsterdamiin','kaupunki',110,0,'Kanavia, museoita ja kapeita kauppiastaloja.'),
+'EDI':('Edinburghiin','kaupunki',120,0,'Linna kalliolla, mukulakivikatuja ja viskiä.'),
+'SOF':('Sofiaan','kaupunki',90,0,'Vuoristo kaupungin laidalla ja edullisia ravintoloita.'),
+'BUH':('Bukarestiin','kaupunki',100,0,'Belle époque -taloja, puistoja ja jättimäinen parlamenttitalo.'),
+'BEG':('Belgradiin','kaupunki',110,0,'Linnoitus kahden joen kohdassa ja eloisia iltoja.'),
+'TIA':('Tiranaan','kaupunki',100,0,'Värikkäitä taloja, kahviloita ja vuoret vieressä.'),
+'MAD':('Madridiin','kaupunki',120,0,'Tapasbaareja, Prado ja pitkiä iltoja.'),
+'SVQ':('Sevillaan','kaupunki',130,0,'Flamencoa, appelsiinipuita ja maurilainen palatsi.'),
+'LIS':('Lissaboniin','kaupunki',130,0,'Keltaisia ratikoita, näköalapaikkoja ja kermaleivoksia.'),
+'ATH':('Ateenaan','kaupunki',120,0,'Akropolis, tavernoja ja lautat saarille.'),
+'IST':('Istanbuliin','kaupunki',120,0,'Basaareja, moskeijoita ja lauttoja kahden maanosan välillä.'),
+'PSA':('Pisaan','kaupunki',110,0,'Kalteva torni ja nopea juna Firenzeen.'),
+'RAK':('Marrakechiin','kaupunki',140,0,'Medinan kujia, mausteita ja vuoret taustalla.'),
+'NCE':('Nizzaan','ranta',130,0,'Rantabulevardi, vanhakaupunki ja Rivieran kylät.'),
+'AGP':('Malagaan','ranta',120,0,'Aurinkorannikkoa, tapaksia ja Picasson kotikaupunki.'),
+'VLC':('Valenciaan','ranta',120,0,'Kaupunkiranta, paellaa ja tieteen kaupunki.'),
+'MLA':('Maltalle','ranta',110,0,'Muurien ympäröimä Valletta ja kirkkaita uimapaikkoja.'),
+'LCA':('Larnacaan','ranta',130,0,'Kyproksen rantoja ja rento rantakatu.'),
+'TCI':('Teneriffalle','ranta',160,0,'Teiden tulivuori, vaellusreittejä ja rantoja läpi talven.'),
+'SSH':('Sharm el-Sheikhiin','ranta',160,0,'Punaisenmeren koralliriuttoja ja talviaurinkoa.'),
 })
 
 # Näiltä kentiltä lentoja on vähän, joten kohteen omaa hintakattoa ei käytetä
@@ -89,6 +122,7 @@ def hae(token, kentta, kuukausi):
 def lento(d):
     linkki = "https://www.aviasales.com" + d.get("link", "")
     paiva = re.search(r"search_date=(\d\d)(\d\d)(\d{4})", linkki)
+    # Reitti: lähtöaika, saapumisaika, kesto minuutteina ja kentät kumpaankin suuntaan
     reitti = re.search(r"\?t=[A-Z0-9]{2}([0-9A-Z]+)_", linkki)
     if not (paiva and reitti and d.get("return_at") and LINKKI.fullmatch(linkki)):
         return None
@@ -96,6 +130,7 @@ def lento(d):
     return {"kohde": d["destination"], "hinta": round(d["price"]), "meno": meno, "paluu": paluu, "yot": (paluu - meno).days,
             "yhtio": d.get("airline", ""), "vaihdot": (d.get("transfers", 0), d.get("return_transfers", 0)),
             "reitti": re.findall(r"[A-Z]{6,}", reitti[1]), "linkki": linkki,
+            "kesto": max((int(k) for k in re.findall(r"\d{20}(\d{6})[A-Z]{6,}", reitti[1])), default=9999) / 60,
             "loydetty": dt.date(int(paiva[3]), int(paiva[2]), int(paiva[1]))}
 
 
@@ -110,11 +145,18 @@ def kelpaa(r, kentta, tanaan):
         return False
     if kentta in PIENET:
         return 1 <= r["yot"] <= 21 and (tyyppi == "kauko" or r["hinta"] <= PIENTEN_KATTO)
-    if r["hinta"] > katto:
+    if tyyppi == "kauko":
+        return r["hinta"] <= katto and r["yhtio"] not in HALPAYHTIOT and 5 <= r["yot"] <= 28
+    if r["hinta"] > max(katto, EUROOPAN_KATTO) or not 2 <= r["yot"] <= 14:
         return False
-    if suora:
-        return r["vaihdot"] == (0, 0) and 2 <= r["yot"] <= 14
-    return r["yhtio"] not in HALPAYHTIOT and 5 <= r["yot"] <= 28
+    return r["vaihdot"] == (0, 0) or (not suora and r["kesto"] <= VAIHTO_TUNNIT)
+
+
+def ajankohdat(lennot):
+    """Neljä halvinta ajankohtaa ja lisäksi kaksi halvinta suoraa, jos ne eivät ole jo mukana."""
+    l = sorted(lennot, key=lambda r: r["hinta"])
+    suorat = [r for r in l if r["vaihdot"] == (0, 0)][:2]
+    return l[:4] + [r for r in suorat if r not in l[:4]]
 
 
 def paivat(a, b):
@@ -146,7 +188,7 @@ def main():
                         ryhmat[r["kohde"]][aika] = r
             time.sleep(0.3)
         for kohde, lennot in ryhmat.items():
-            l = sorted(lennot.values(), key=lambda r: r["hinta"])[:4]
+            l = ajankohdat(lennot.values())
             to, tyyppi, katto, _, esittely = KOHTEET[kohde]
             paras = l[0]
             kaukana = KAUKANA.get(paras["reitti"][0][-3:])
@@ -157,7 +199,8 @@ def main():
                 "k": esittely + (f" Lento saapuu {kaukana} kentälle." if kaukana else ""),
                 # Julkaisuaika säilyy, kunnes hinta muuttuu
                 "j": vanhat.get((kentta, to, paras["hinta"]), f"{nyt.day}.{nyt.month}. klo {nyt:%H.%M}"),
-                "d": [{"v": paivat(r["meno"], r["paluu"]), "p": r["hinta"], "l": r["linkki"]} for r in l]}))
+                "d": [{"v": paivat(r["meno"], r["paluu"]), "p": r["hinta"], "l": r["linkki"],
+                       "s": "Suora lento" if r["vaihdot"] == (0, 0) else "1 vaihto"} for r in l]}))
 
     if len(matkat) < VAHINTAAN:
         sys.exit(f"Matkoja löytyi vain {len(matkat)}. Vanha lista jää voimaan.")
