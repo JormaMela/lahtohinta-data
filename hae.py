@@ -25,16 +25,16 @@ KENTAT = {"HEL": ("Helsingistä", "helsinki"), "TLL": ("Tallinnasta", "tallinna"
           "KRN": ("Kiirunasta", "kiiruna")}
 EI_KAUPUNKEJA = {"STO"}  # näiltä kentiltä haetaan vain kaukolennot ja rannat
 KUUKAUSIA = 9
-HINNAN_IKA = 5        # päivää: vanhempia hintoja ei julkaista
-EUROOPAN_KATTO = 150  # euroa: Euroopan kaupungit Helsingistä ja Tallinnasta, vaikka kohteen hyvä hinta olisi alempi
-RANTOJEN_KATTO = 230  # euroa: rantakohteet Helsingistä ja Tallinnasta. Rannalle ei pääse Suomesta kaupunkilomien hinnalla.
+HINNAN_IKA = 10       # päivää: vanhempia hintoja ei julkaista
+EUROOPAN_KATTO = 200  # euroa: Euroopan kaupungit Helsingistä ja Tallinnasta, vaikka kohteen hyvä hinta olisi alempi
+RANTOJEN_KATTO = 260  # euroa: rantakohteet Helsingistä ja Tallinnasta. Rannalle ei pääse Suomesta kaupunkilomien hinnalla.
+KAUKOJEN_VARA = 1.1   # kaukolennon hinta saa ylittää hyvän hinnan tämän verran Helsingistä ja Tallinnasta
 KAUKORANTA = {"BKK", "HKT", "KBV", "USM", "DPS"}  # näille sallitaan neljänneksen kalliimpi hinta Helsingistä ja Tallinnasta
 VAIHTO_TUNNIT = 12    # tuntia: Euroopan vaihdollisen lennon pisin kesto suuntaansa
 RANTA_TUNNIT = 18     # tuntia: sama raja rannoille
 VAHINTAAN = 5         # jos matkoja löytyy vähemmän, vanha tiedosto jää voimaan
 PIENTEN_KATTO = 300   # euroa: Euroopan lennot pieniltä kentiltä
 RUOTSIN_KATTO = 230   # euroa: Euroopan lennot Pohjois-Ruotsista. Kalliimmalla sinne ei kannata lähteä.
-PIENTEN_IKA = 7       # päivää: pieniltä kentiltä hintoja löytyy harvemmin
 
 # Kohde: (muoto "mihin", tyyppi, hyvä hinta euroina, 1 = vain suorat lennot, esittely)
 # Hyvä hinta määrää järjestyksen listassa. Kaukolennoilla se on myös hintakatto.
@@ -238,7 +238,7 @@ def kelpaa(r, kentta, tanaan):
     if r["kohde"] not in KOHTEET or r["kohde"] == kentta:
         return False
     _, tyyppi, katto, suora, _ = KOHTEET[r["kohde"]]
-    if (tanaan - r["loydetty"]).days > (PIENTEN_IKA if kentta in PIENET else HINNAN_IKA) or (r["meno"] - tanaan).days < 7 or max(r["vaihdot"]) > 1:
+    if (tanaan - r["loydetty"]).days > (HINNAN_IKA) or (r["meno"] - tanaan).days < 7 or max(r["vaihdot"]) > 1:
         return False
     # Hylkää reitit, joissa pitää vaihtaa lentokentältä toiselle kesken matkan
     if len(r["reitti"]) != 2 or any(len(x) != 3 * (v + 2) for x, v in zip(r["reitti"], r["vaihdot"])):
@@ -250,7 +250,7 @@ def kelpaa(r, kentta, tanaan):
     if kentta in EI_KAUPUNKEJA and (tyyppi == "kaupunki" or r["hinta"] > katto):
         return False
     if tyyppi == "kauko":
-        return r["hinta"] <= katto * (1.25 if r["kohde"] in KAUKORANTA and kentta not in EI_KAUPUNKEJA else 1) and r["yhtio"] not in HALPAYHTIOT and 5 <= r["yot"] <= 28
+        return r["hinta"] <= katto * (1 if kentta in EI_KAUPUNKEJA else 1.25 if r["kohde"] in KAUKORANTA else KAUKOJEN_VARA) and r["yhtio"] not in HALPAYHTIOT and 5 <= r["yot"] <= 28
     if r["hinta"] > max(katto, RANTOJEN_KATTO if tyyppi == "ranta" else EUROOPAN_KATTO) or not 2 <= r["yot"] <= (21 if tyyppi == "ranta" else 14):
         return False
     return r["vaihdot"] == (0, 0) or (not suora and r["kesto"] <= (RANTA_TUNNIT if tyyppi == "ranta" else VAIHTO_TUNNIT))
@@ -288,7 +288,9 @@ def main():
                 r = lento(d)
                 if r and kelpaa(r, kentta, tanaan):
                     aika = (r["meno"], r["paluu"])
-                    if aika not in ryhmat[r["kohde"]] or r["hinta"] < ryhmat[r["kohde"]][aika]["hinta"]:
+                    vanha = ryhmat[r["kohde"]].get(aika)
+                    # Samoille päiville tuorein hinta voittaa, ja saman päivän hinnoista halvin
+                    if not vanha or (r["loydetty"], -r["hinta"]) > (vanha["loydetty"], -vanha["hinta"]):
                         ryhmat[r["kohde"]][aika] = r
             time.sleep(0.3)
         for kohde, lennot in ryhmat.items():
