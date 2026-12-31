@@ -1,5 +1,5 @@
 {
- "paivitetty": "2026-12-31T14:37+02:00",
+ "paivitetty": "2026-12-31T15:23+02:00",
  "kentat": {
   "HEL": [
    "Helsingistä",
@@ -1228,8 +1228,8 @@
     },
     {
      "v": "10.–17.3.",
-     "p": 701,
-     "l": "https://www.aviasales.com/search/HEL1003DPS17031?t=KL18047028001804796400001200HELAMSDPS18053196001805375400001290DPSAMSHEL_e45cff839dadbe5f0fefeceea6af5954_61740&search_date=31122026&expected_price_uuid=01a2c9ef-52df-8031-62a3-4292de6a5d30&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Y0emuFIUCpVTz0NnysvYWg&expected_price_source=share&expected_price_currency=eur&expected_price=701",
+     "p": 702,
+     "l": "https://www.aviasales.com/search/HEL1003DPS17031?t=KL18047028001804796400001200HELAMSDPS18053196001805375400001290DPSAMSHEL_e45cff839dadbe5f0fefeceea6af5954_61740&search_date=31122026&expected_price_uuid=01a2c9ef-52df-8031-62a3-4292de6a5d30&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Y0emuFIUCpVTz0NnysvYWg&expected_price_source=share&expected_price_currency=eur&expected_price=702",
      "h": [
       "2027-03-11",
       "2027-03-17"
@@ -1914,8 +1914,8 @@
     },
     {
      "v": "1.–4.4.",
-     "p": 122,
-     "l": "https://www.aviasales.com/search/HEL0104OSL04041?t=DY18065877001806589500000090HELOSL18068472001806855900000085OSLHEL_8328a5e895999cfdc0411a6d2abf51fe_10778&search_date=31122026&expected_price_uuid=01a2ca50-baf0-8031-6e52-443bb6ca0733&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=3m7lHXx6vtKH1YJ0f8AgcQ&expected_price_source=share&expected_price_currency=eur&expected_price=122",
+     "p": 123,
+     "l": "https://www.aviasales.com/search/HEL0104OSL04041?t=DY18065877001806589500000090HELOSL18068472001806855900000085OSLHEL_8328a5e895999cfdc0411a6d2abf51fe_10778&search_date=31122026&expected_price_uuid=01a2ca50-baf0-8031-6e52-443bb6ca0733&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=3m7lHXx6vtKH1YJ0f8AgcQ&expected_price_source=share&expected_price_currency=eur&expected_price=123",
      "h": [
       "2027-04-01",
       "2027-04-04"

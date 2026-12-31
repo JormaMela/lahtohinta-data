@@ -1,5 +1,5 @@
 {
-"paivitetty": "2026-12-31T12:38+00:00",
+"paivitetty": "2026-12-31T13:24+00:00",
 "paketit": [
 {
 "to": "Lontoo",
@@ -117,7 +117,7 @@
 "v": "2027-01-27",
 "y": 3,
 "r": "ei aterioita",
-"s": "lento vaihdolla",
+"s": "",
 "h": "31.12.",
 "l": "https://do.sembo.fi/t/t?a=1970764011&as=2147549337&t=2&tk=1&cupa_sku=sembo%3Afi%3Aadtraction%3Adestination%3A439122&fid=3420&epi=paketti-senales&url=https://www.sembo.fi/matkakohde/italian-alps-senales-italia?airport=HEL&affiliate-id=70303"
 },
@@ -141,7 +141,7 @@
 "v": "2027-05-08",
 "y": 3,
 "r": "ei aterioita",
-"s": "lento vaihdolla",
+"s": "",
 "h": "31.12.",
 "l": "https://do.sembo.fi/t/t?a=1970764011&as=2147549337&t=2&tk=1&cupa_sku=sembo%3Afi%3Aadtraction%3Adestination%3A349768&fid=3420&epi=paketti-porec&url=https://www.sembo.fi/matkakohde/porec-kroatia?airport=HEL&affiliate-id=70303"
 },
