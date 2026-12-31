@@ -1,0 +1,17 @@
+name: Hae paketit
+on:
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency:
+  group: hae-lennot
+jobs:
+  hae:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - run: python3 paketit.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: nayte
+          path: nayte.json
