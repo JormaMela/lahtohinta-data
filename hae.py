@@ -136,6 +136,40 @@ KOHTEET.update({
 'USM':('Koh Samuille','kauko',750,0,'Palmurantoja, vesiputouksia ja rento saaritunnelma.'),
 })
 
+KOHTEET.update({
+'NAP':('Napoliin','kaupunki',120,0,'Pizzaa, vilkkaita kujia ja Vesuvius taustalla.'),
+'BTS':('Bratislavaan','kaupunki',110,0,'Linna Tonavan yllä ja pieni, helposti käveltävä vanhakaupunki.'),
+'PRN':('Pristinaan','kaupunki',120,0,'Kahvilakulttuuria ja edullisia ravintoloita Kosovon pääkaupungissa.'),
+'GLA':('Glasgow’hun','kaupunki',120,0,'Livemusiikkia, taidemuseoita ja Ylämaat lähellä.'),
+'PLQ':('Palangaan','ranta',120,0,'Dyynejä, mäntymetsää ja pitkä laituri Itämeren rannalla.'),
+'BOD':('Bordeaux’hon','kaupunki',150,0,'Viinitiloja, vaaleita kivitaloja ja Garonnen rantakatu.'),
+'TBS':('Tbilisiin','kaupunki',210,0,'Rikkikylpylöitä, puuparvekkeita ja georgialaista ruokaa.'),
+'ZRH':('Zürichiin','kaupunki',150,0,'Järvi, vanhakaupunki ja Alpit junamatkan päässä.'),
+'KUN':('Kaunasiin','kaupunki',70,0,'Modernismin arkkitehtuuria, linna ja kahden joen kohtauspaikka.'),
+'LUX':('Luxemburgiin','kaupunki',150,0,'Linnoituksia, syviä jokilaaksoja ja vanhakaupunki.'),
+'DBV':('Dubrovnikiin','ranta',160,0,'Muurien ympäröimä vanhakaupunki ja kirkas Adrianmeri.'),
+'PMO':('Palermoon','ranta',140,0,'Katuruokaa, normannipalatseja ja Mondellon hiekkaranta.'),
+'GVA':('Geneveen','kaupunki',160,0,'Järven suihkulähde, Alppien maisemat ja hiihtokeskukset lähellä.'),
+'SZG':('Salzburgiin','kaupunki',160,0,'Mozartin kotikaupunki, linna ja Alppien rinteet lähellä.'),
+'REK':('Reykjavikiin','kaupunki',200,0,'Kuumia lähteitä, vesiputouksia ja talvella revontulia.'),
+'SJJ':('Sarajevoon','kaupunki',150,0,'Ottomaanien basaari, kahviloita ja vuoret ympärillä.'),
+'EVN':('Jerevaniin','kaupunki',220,0,'Vaaleanpunaista kiveä, konjakkia ja näkymä Araratille.'),
+'TUN':('Tunisiin','kaupunki',210,0,'Medina, Karthagon rauniot ja sinivalkoinen Sidi Bou Said.'),
+'CAI':('Kairoon','kaupunki',230,0,'Gizan pyramidit, basaareja ja Niilin rannat.'),
+'GOT':('Göteborgiin','kaupunki',80,0,'Saaristoa, mereneläviä ja leppoisia kahvilakortteleita.'),
+'STR':('Stuttgartiin','kaupunki',120,0,'Automuseoita ja viinirinteitä keskellä kaupunkia.'),
+'AAL':('Aalborgiin','kaupunki',130,0,'Vuonon ranta, akvaviittia ja Jyllannin hiekkarannat lähellä.'),
+'BAK':('Bakuun','kaupunki',220,0,'Kaspianmeren rantabulevardi, vanhakaupunki ja Liekkitornit.'),
+'AUH':('Abu Dhabiin','kauko',360,0,'Valtava valkoinen moskeija, rantoja ja Louvre Abu Dhabi.'),
+'DOH':('Dohaan','kauko',400,0,'Pilvenpiirtäjiä, basaari ja islamilaisen taiteen museo.'),
+'MCT':('Masqatiin','kauko',400,0,'Valkoisia taloja, vuoria ja rauhallisia rantoja.'),
+'OSA':('Osakaan','kauko',750,0,'Katukeittiöitä, neonvaloja ja Kioto junamatkan päässä.'),
+'BJS':('Pekingiin','kauko',600,0,'Kielletty kaupunki, vanhat kujat ja Kiinan muuri.'),
+'NBO':('Nairobiin','kauko',620,0,'Safareita ja kansallispuisto aivan kaupungin laidalla.'),
+'BUE':('Buenos Airesiin','kauko',800,0,'Tangoa, pihviravintoloita ja leveitä bulevardeja.'),
+'WAS':('Washingtoniin','kauko',500,0,'Ilmaisia museoita, muistomerkkejä ja Valkoinen talo.'),
+})
+
 # Kohteen osoite sivustolla. Jos kohde puuttuu tästä, osoite tehdään nimestä.
 POLUT = dict(p.split(":") for p in """
 LON:lontoo STO:tukholma WAW:varsova MIL:milano RIX:riika GDN:gdansk VIE:wien BRU:bryssel OSL:oslo ROM:rooma KRK:krakova
@@ -146,7 +180,8 @@ BEG:belgrad TIA:tirana MAD:madrid SVQ:sevilla LIS:lissabon ATH:ateena IST:istanb
 AGP:malaga VLC:valencia MLA:malta LCA:larnaka TCI:teneriffa SSH:sharm-el-sheikh LAX:los-angeles SFO:san-francisco
 MIA:miami CHI:chicago YTO:toronto MEX:mexico HKG:hongkong SHA:shanghai SGN:ho-chi-minh KUL:kuala-lumpur DEL:delhi
 CPT:kapkaupunki LPA:gran-canaria ACE:lanzarote FUE:fuerteventura PMI:mallorca FAO:faro FNC:madeira HRG:hurghada
-CHQ:hania HER:heraklion RHO:rodos SPU:split AGA:agadir PFO:pafos KBV:krabi USM:koh-samui""".split())
+CHQ:hania HER:heraklion RHO:rodos SPU:split AGA:agadir PFO:pafos KBV:krabi USM:koh-samui
+NAP:napoli BTS:bratislava PRN:pristina GLA:glasgow PLQ:palanga BOD:bordeaux TBS:tbilisi ZRH:zurich KUN:kaunas LUX:luxemburg DBV:dubrovnik PMO:palermo GVA:geneve SZG:salzburg REK:reykjavik SJJ:sarajevo EVN:jerevan TUN:tunis CAI:kairo GOT:goteborg STR:stuttgart AAL:alborg BAK:baku AUH:abu-dhabi DOH:doha MCT:masqat OSA:osaka BJS:peking NBO:nairobi BUE:buenos-aires WAS:washington""".split())
 
 
 # Hotellihaku: paikka ja maa, joilla Hotels.com löytää oikean kohteen
@@ -166,7 +201,38 @@ YTO:Toronto, Ontario, Kanada; MEX:Mexico City, Meksiko; HKG:Hongkong; SHA:Shangh
 KUL:Kuala Lumpur, Malesia; DEL:New Delhi, Intia; CPT:Kapkaupunki, Etelä-Afrikka; LPA:Gran Canaria, Espanja; ACE:Lanzarote, Espanja
 FUE:Fuerteventura, Espanja; PMI:Mallorca, Espanja; FAO:Faro, Portugali; FNC:Madeira, Portugali; HRG:Hurghada, Egypti
 CHQ:Hania, Kreikka; HER:Heraklion, Kreikka; RHO:Rodos, Kreikka; SPU:Split, Kroatia; AGA:Agadir, Marokko; PFO:Pafos, Kypros
-KBV:Krabi, Thaimaa; USM:Koh Samui, Thaimaa""".strip().replace("\n", ";").split(";"))
+KBV:Krabi, Thaimaa; USM:Koh Samui, Thaimaa
+NAP:Napoli, Italia
+BTS:Bratislava, Slovakia
+PRN:Pristina, Kosovo
+GLA:Glasgow, Iso-Britannia
+PLQ:Palanga, Liettua
+BOD:Bordeaux, Ranska
+TBS:Tbilisi, Georgia
+ZRH:Zürich, Sveitsi
+KUN:Kaunas, Liettua
+LUX:Luxemburg
+DBV:Dubrovnik, Kroatia
+PMO:Palermo, Italia
+GVA:Geneve, Sveitsi
+SZG:Salzburg, Itävalta
+REK:Reykjavik, Islanti
+SJJ:Sarajevo, Bosnia ja Hertsegovina
+EVN:Jerevan, Armenia
+TUN:Tunis, Tunisia
+CAI:Kairo, Egypti
+GOT:Göteborg, Ruotsi
+STR:Stuttgart, Saksa
+AAL:Aalborg, Tanska
+BAK:Baku, Azerbaidžan
+AUH:Abu Dhabi, Arabiemiirikunnat
+DOH:Doha, Qatar
+MCT:Masqat, Oman
+OSA:Osaka, Japani
+BJS:Peking, Kiina
+NBO:Nairobi, Kenia
+BUE:Buenos Aires, Argentiina
+WAS:Washington, D.C., Yhdysvallat""".strip().replace("\n", ";").split(";"))
 
 
 def yot(reitti):
