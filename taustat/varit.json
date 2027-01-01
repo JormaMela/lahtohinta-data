@@ -1,0 +1,458 @@
+{
+"lontoo": [
+"#f9a26c",
+"#3a1420"
+],
+"tukholma": [
+"#f9a26c",
+"#3a1420"
+],
+"varsova": [
+"#8fd3ea",
+"#0d2f38"
+],
+"milano": [
+"#ffc9b0",
+"#3a1d2b"
+],
+"riika": [
+"#9cc9e8",
+"#10314a"
+],
+"gdansk": [
+"#8fd3ea",
+"#0d2f38"
+],
+"wien": [
+"#8fd3ea",
+"#0d2f38"
+],
+"bryssel": [
+"#f9a26c",
+"#3a1420"
+],
+"oslo": [
+"#9cc9e8",
+"#10314a"
+],
+"rooma": [
+"#f7c57e",
+"#4a2110"
+],
+"krakova": [
+"#ffc9b0",
+"#3a1d2b"
+],
+"budapest": [
+"#2c3f74",
+"#ffffff"
+],
+"vilna": [
+"#ffc9b0",
+"#3a1d2b"
+],
+"venetsia": [
+"#f9a26c",
+"#3a1420"
+],
+"dublin": [
+"#8fd3ea",
+"#0d2f38"
+],
+"barcelona": [
+"#f9a26c",
+"#3a1420"
+],
+"alicante": [
+"#f9a26c",
+"#3a1420"
+],
+"antalya": [
+"#5fd0cf",
+"#073b3f"
+],
+"bangkok": [
+"#2c3f74",
+"#ffffff"
+],
+"singapore": [
+"#0b1f3a",
+"#ffffff"
+],
+"soul": [
+"#ffc9b0",
+"#3a1d2b"
+],
+"bali": [
+"#ffc9b0",
+"#3a1d2b"
+],
+"phuket": [
+"#5fd0cf",
+"#073b3f"
+],
+"tokio": [
+"#2c3f74",
+"#ffffff"
+],
+"new-york": [
+"#2c3f74",
+"#ffffff"
+],
+"pariisi": [
+"#ffc9b0",
+"#3a1d2b"
+],
+"dubai": [
+"#f7c57e",
+"#4a2110"
+],
+"helsinki": [
+"#8fd3ea",
+"#0d2f38"
+],
+"berliini": [
+"#8fd3ea",
+"#0d2f38"
+],
+"praha": [
+"#f9a26c",
+"#3a1420"
+],
+"koopenhamina": [
+"#ffc9b0",
+"#3a1d2b"
+],
+"hampuri": [
+"#2c3f74",
+"#ffffff"
+],
+"munchen": [
+"#8fd3ea",
+"#0d2f38"
+],
+"frankfurt": [
+"#2c3f74",
+"#ffffff"
+],
+"koln": [
+"#2c3f74",
+"#ffffff"
+],
+"dusseldorf": [
+"#f9a26c",
+"#3a1420"
+],
+"amsterdam": [
+"#8fd3ea",
+"#0d2f38"
+],
+"edinburgh": [
+"#2c3f74",
+"#ffffff"
+],
+"sofia": [
+"#ffc9b0",
+"#3a1d2b"
+],
+"bukarest": [
+"#f9a26c",
+"#3a1420"
+],
+"belgrad": [
+"#2c3f74",
+"#ffffff"
+],
+"tirana": [
+"#8fd3ea",
+"#0d2f38"
+],
+"madrid": [
+"#f7c57e",
+"#4a2110"
+],
+"sevilla": [
+"#f7c57e",
+"#4a2110"
+],
+"lissabon": [
+"#ffc9b0",
+"#3a1d2b"
+],
+"ateena": [
+"#f9a26c",
+"#3a1420"
+],
+"istanbul": [
+"#2c3f74",
+"#ffffff"
+],
+"pisa": [
+"#8fd3ea",
+"#0d2f38"
+],
+"marrakech": [
+"#f7c57e",
+"#4a2110"
+],
+"nizza": [
+"#5fd0cf",
+"#073b3f"
+],
+"malaga": [
+"#5fd0cf",
+"#073b3f"
+],
+"valencia": [
+"#8fd3ea",
+"#0d2f38"
+],
+"malta": [
+"#5fd0cf",
+"#073b3f"
+],
+"larnaka": [
+"#5fd0cf",
+"#073b3f"
+],
+"teneriffa": [
+"#f9a26c",
+"#3a1420"
+],
+"sharm-el-sheikh": [
+"#f7c57e",
+"#4a2110"
+],
+"los-angeles": [
+"#f9a26c",
+"#3a1420"
+],
+"san-francisco": [
+"#ffc9b0",
+"#3a1d2b"
+],
+"miami": [
+"#ffc9b0",
+"#3a1d2b"
+],
+"chicago": [
+"#f9a26c",
+"#3a1420"
+],
+"toronto": [
+"#8fd3ea",
+"#0d2f38"
+],
+"mexico": [
+"#f7c57e",
+"#4a2110"
+],
+"hongkong": [
+"#0b1f3a",
+"#ffffff"
+],
+"shanghai": [
+"#2c3f74",
+"#ffffff"
+],
+"ho-chi-minh": [
+"#f9a26c",
+"#3a1420"
+],
+"kuala-lumpur": [
+"#0b1f3a",
+"#ffffff"
+],
+"delhi": [
+"#ffc9b0",
+"#3a1d2b"
+],
+"kapkaupunki": [
+"#8fd3ea",
+"#0d2f38"
+],
+"gran-canaria": [
+"#f7c57e",
+"#4a2110"
+],
+"lanzarote": [
+"#f7c57e",
+"#4a2110"
+],
+"fuerteventura": [
+"#5fd0cf",
+"#073b3f"
+],
+"mallorca": [
+"#5fd0cf",
+"#073b3f"
+],
+"faro": [
+"#f9a26c",
+"#3a1420"
+],
+"madeira": [
+"#ffc9b0",
+"#3a1d2b"
+],
+"hurghada": [
+"#f7c57e",
+"#4a2110"
+],
+"hania": [
+"#f9a26c",
+"#3a1420"
+],
+"heraklion": [
+"#f7c57e",
+"#4a2110"
+],
+"rodos": [
+"#8fd3ea",
+"#0d2f38"
+],
+"split": [
+"#ffc9b0",
+"#3a1d2b"
+],
+"agadir": [
+"#f7c57e",
+"#4a2110"
+],
+"pafos": [
+"#5fd0cf",
+"#073b3f"
+],
+"krabi": [
+"#f9a26c",
+"#3a1420"
+],
+"koh-samui": [
+"#5fd0cf",
+"#073b3f"
+],
+"napoli": [
+"#f9a26c",
+"#3a1420"
+],
+"bratislava": [
+"#ffc9b0",
+"#3a1d2b"
+],
+"pristina": [
+"#f7c57e",
+"#4a2110"
+],
+"glasgow": [
+"#2c3f74",
+"#ffffff"
+],
+"palanga": [
+"#8fd3ea",
+"#0d2f38"
+],
+"bordeaux": [
+"#f7c57e",
+"#4a2110"
+],
+"tbilisi": [
+"#f9a26c",
+"#3a1420"
+],
+"zurich": [
+"#8fd3ea",
+"#0d2f38"
+],
+"kaunas": [
+"#ffc9b0",
+"#3a1d2b"
+],
+"luxemburg": [
+"#f9a26c",
+"#3a1420"
+],
+"dubrovnik": [
+"#5fd0cf",
+"#073b3f"
+],
+"palermo": [
+"#5fd0cf",
+"#073b3f"
+],
+"geneve": [
+"#ffc9b0",
+"#3a1d2b"
+],
+"salzburg": [
+"#9cc9e8",
+"#10314a"
+],
+"reykjavik": [
+"#0b1f3a",
+"#ffffff"
+],
+"sarajevo": [
+"#2c3f74",
+"#ffffff"
+],
+"jerevan": [
+"#ffc9b0",
+"#3a1d2b"
+],
+"tunis": [
+"#8fd3ea",
+"#0d2f38"
+],
+"kairo": [
+"#f7c57e",
+"#4a2110"
+],
+"goteborg": [
+"#8fd3ea",
+"#0d2f38"
+],
+"stuttgart": [
+"#8fd3ea",
+"#0d2f38"
+],
+"alborg": [
+"#9cc9e8",
+"#10314a"
+],
+"baku": [
+"#0b1f3a",
+"#ffffff"
+],
+"abu-dhabi": [
+"#ffc9b0",
+"#3a1d2b"
+],
+"doha": [
+"#2c3f74",
+"#ffffff"
+],
+"masqat": [
+"#f7c57e",
+"#4a2110"
+],
+"osaka": [
+"#0b1f3a",
+"#ffffff"
+],
+"peking": [
+"#f9a26c",
+"#3a1420"
+],
+"nairobi": [
+"#f7c57e",
+"#4a2110"
+],
+"buenos-aires": [
+"#5fd0cf",
+"#073b3f"
+],
+"washington": [
+"#8fd3ea",
+"#0d2f38"
+]
+}

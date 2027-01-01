@@ -19,6 +19,19 @@ jobs:
         if: always()
         continue-on-error: true
         run: python3 paketit.py
+      - name: Piirrä some-kuvat
+        if: always()
+        continue-on-error: true
+        # Kuvat menevät omaan haaraansa, jossa on aina vain uusin versio. Näin varasto ei kasva.
+        run: |
+          pip install --quiet "pillow>=11,<14"
+          python3 kuvat.py
+          cd some
+          git init -q -b kuvat
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add . && git commit -q -m "Some-kuvat"
+          git push -q --force "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" kuvat
       - name: Tallenna lista
         run: |
           git config user.name "github-actions[bot]"
