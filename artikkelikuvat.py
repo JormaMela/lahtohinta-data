@@ -15,3 +15,4 @@ H = "Lentojen meno-paluuhinnat yhdelle, 1.1.2027"
 piirra("lennot-bangkok-pattaya", "bangkok", ["Mistä halvimmalla", "Bangkokiin?"], [("Helsingistä", "2.–16. marraskuuta", "615 €"), ("Tukholmasta", "samat päivät", "645 €"), ("Tallinnasta", "samat päivät", "693 €")], H)
 piirra("lennot-new-york-miami", "miami", ["Miamiin halvemmalla", "naapurimaasta"], [("Tukholmasta", "6.–20. huhtikuuta", "483 €"), ("Tallinnasta", "samat päivät", "538 €"), ("Helsingistä", "samat päivät", "716 €")], H)
 piirra("kaukolennot-pohjoisesta", "new-york", ["Pohjoisesta", "New Yorkiin"], [("Luulajasta", "14.–21. huhtikuuta", "569 €"), ("Rovaniemeltä", "samat päivät, erilliset liput", "848 €"), ("Oulusta", "samat päivät", "880 €")], H)
+piirra("lennot-italiaan", "rooma", ["Mistä halvimmalla", "Roomaan?"], [("Tukholmasta", "8.–15. toukokuuta, suora", "182 €"), ("Tallinnasta", "samat päivät, erilliset liput", "220 €"), ("Helsingistä", "samat päivät, suora", "280 €")], H)
