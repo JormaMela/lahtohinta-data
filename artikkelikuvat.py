@@ -13,5 +13,5 @@ def piirra(nimi, kohde, otsikko, rivit, alaviite):
     k.t(M, y + 34, alaviite, "teksti", 30, W - 2 * M, anchor="ls"); k.k.save(f"artikkelit/{nimi}.jpg", quality=90, optimize=True)
 H = "Lentojen meno-paluuhinnat yhdelle, 1.1.2027"
 piirra("lennot-bangkok-pattaya", "bangkok", ["Mistä halvimmalla", "Bangkokiin?"], [("Helsingistä", "2.–16. marraskuuta", "615 €"), ("Tukholmasta", "samat päivät", "645 €"), ("Tallinnasta", "samat päivät", "693 €")], H)
-piirra("lennot-new-york-miami", "new-york", ["New Yorkiin halvemmalla", "naapurimaasta"], [("Tukholmasta", "14.–21. huhtikuuta", "432 €"), ("Tallinnasta", "samat päivät", "460 €"), ("Helsingistä", "samat päivät", "616 €")], H)
+piirra("lennot-new-york-miami", "miami", ["Miamiin halvemmalla", "naapurimaasta"], [("Tukholmasta", "6.–20. huhtikuuta", "483 €"), ("Tallinnasta", "samat päivät", "538 €"), ("Helsingistä", "samat päivät", "716 €")], H)
 piirra("kaukolennot-pohjoisesta", "new-york", ["Pohjoisesta", "New Yorkiin"], [("Luulajasta", "14.–21. huhtikuuta", "569 €"), ("Rovaniemeltä", "samat päivät, erilliset liput", "848 €"), ("Oulusta", "samat päivät", "880 €")], H)
