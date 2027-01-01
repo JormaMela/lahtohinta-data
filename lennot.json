@@ -1,5 +1,5 @@
 {
- "paivitetty": "2027-01-01T19:03+02:00",
+ "paivitetty": "2027-01-01T22:58+02:00",
  "kentat": {
   "HEL": [
    "Helsingistä",
@@ -925,18 +925,18 @@
    "to": "Souliin",
    "a": "HEL",
    "t": "kauko",
-   "p": 591,
+   "p": 586,
    "s": "1 vaihto",
    "y": "China Southern",
    "k": "Palatseja, iltatoreja ja korealaista grilliruokaa.",
-   "j": "1.1. klo 19.03",
+   "j": "1.1. klo 22.58",
    "d": [
     {
      "v": "22.–27.4.",
-     "p": 591,
-     "l": "https://www.aviasales.com/search/HEL2204SEL27041?t=CZ18084261001808518200001175HELPKXICN18088179001808850900000910ICNPKXHEL_79b5d7bb000919ac49583f44448716de_52323&search_date=01012027&expected_price_uuid=01a2d1ae-8841-8040-69b5-64fe37321401&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH1%7CR1%7CTBC1&itinerary_key=ypfZ4Xisl_2dnWb_am93yw&expected_price_source=share&expected_price_currency=eur&expected_price=591",
+     "p": 586,
+     "l": "https://www.aviasales.com/search/HEL2204SEL27041?t=CZ18084261001808569500002030HELPKXGMP18088179001808850900000910ICNPKXHEL_e7a959b708f2add51f9b4f64b1dd963b_51850&search_date=01012027&expected_price_uuid=01a2d2f4-ef7a-8040-203e-476b528ae6f7&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH1%7CR1%7CTBC1&itinerary_key=wUiL6zTePyqSt7tiq83n0A&expected_price_source=share&expected_price_currency=eur&expected_price=586",
      "h": [
-      "2027-04-23",
+      "2027-04-24",
       "2027-04-27"
      ],
      "s": "1 vaihto"
@@ -1058,80 +1058,6 @@
    ]
   },
   {
-   "to": "Milanoon",
-   "a": "TLL",
-   "t": "kaupunki",
-   "p": 43,
-   "s": "Suora lento",
-   "y": "Ryanair",
-   "k": "Muotia, aperitivoja ja mahtava tuomiokirkko.",
-   "j": "31.12. klo 22.50",
-   "d": [
-    {
-     "v": "8.–22.2.",
-     "p": 43,
-     "l": "https://www.aviasales.com/search/TLL0802MIL22021?t=FR18020874001802095200000190TLLMXP18032808001803295500000185MXPTLL_3f2f3862edbb1c501c34341090e45056_3726&search_date=31122026&expected_price_uuid=01a2cb93-b408-8030-a4d5-2d773bfeba5e&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=2J4-Jte1QGWUPlh2MQpIqA&expected_price_source=share&expected_price_currency=eur&expected_price=43",
-     "h": [
-      "2027-02-08",
-      "2027-02-22"
-     ],
-     "s": "Suora lento"
-    },
-    {
-     "v": "20.–22.2.",
-     "p": 76,
-     "l": "https://www.aviasales.com/search/TLL2002MIL22021?t=FR18031368001803162000000480TLLVNOBGY18032808001803295500000185MXPTLL_d197d19b0d9a52bb21a5791405bd74eb_6675&search_date=25122026&expected_price_uuid=01a2aef7-c021-8040-6d26-28fa42443548&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=YKi3-BEknfVgqs8ucOutPg&expected_price_source=share&expected_price_currency=eur&expected_price=76",
-     "h": [
-      "2027-02-20",
-      "2027-02-22"
-     ],
-     "s": "1 vaihto"
-    },
-    {
-     "v": "9.–11.1.",
-     "p": 82,
-     "l": "https://www.aviasales.com/search/TLL0901MIL11011?t=FR17994948001799502600000190TLLMXP17996520001799666700000185MXPTLL_9c88d91869e58e4f7364faff0dddd6df_7197&search_date=31122026&expected_price_uuid=01a2cb5e-bb8c-8030-2eb6-482dac52a304&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=ZDAQGvmDaUHV8RSEr33PXg&expected_price_source=share&expected_price_currency=eur&expected_price=82",
-     "h": [
-      "2027-01-09",
-      "2027-01-11"
-     ],
-     "s": "Suora lento"
-    },
-    {
-     "v": "18.–25.1.",
-     "p": 89,
-     "l": "https://www.aviasales.com/search/TLL1801MIL25011?t=FR18002655001800304200000705TLLWAWMXP18008616001800876300000185MXPTLL_f0f90b09ea968956657eb0111943c773_7911&search_date=31122026&expected_price_uuid=01a2ce37-467a-8030-2eae-b78c938a35d8&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=sbqcsSG9fa5eteXiwN5v0w&expected_price_source=share&expected_price_currency=eur&expected_price=89",
-     "h": [
-      "2027-01-18",
-      "2027-01-25"
-     ],
-     "s": "1 vaihto"
-    }
-   ]
-  },
-  {
-   "to": "Gran Canarialle",
-   "a": "HEL",
-   "t": "ranta",
-   "p": 176,
-   "s": "1 vaihto",
-   "y": "Ryanair",
-   "k": "Dyynejä, vuoristokyliä ja lämpöä keskellä talvea.",
-   "j": "31.12. klo 22.50",
-   "d": [
-    {
-     "v": "2.–12.3.",
-     "p": 176,
-     "l": "https://www.aviasales.com/search/HEL0203LPA12031?t=FR18040230001804071000000920HELSTNLPA18048804001804936200000810LPASTNHEL_e6a3b12278052786b7f86621d57f0996_15465&search_date=31122026&expected_price_uuid=01a2cc1e-8deb-8030-6406-bd5be5c1c747&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=rLWkrdA46ib7uvqOv9fATQ&expected_price_source=share&expected_price_currency=eur&expected_price=176",
-     "h": [
-      "2027-03-03",
-      "2027-03-12"
-     ],
-     "s": "1 vaihto"
-    }
-   ]
-  },
-  {
    "to": "Gdańskiin",
    "a": "TLL",
    "t": "kaupunki",
@@ -1178,6 +1104,80 @@
      "h": [
       "2027-01-31",
       "2027-02-03"
+     ],
+     "s": "Suora lento"
+    }
+   ]
+  },
+  {
+   "to": "Gran Canarialle",
+   "a": "HEL",
+   "t": "ranta",
+   "p": 176,
+   "s": "1 vaihto",
+   "y": "Ryanair",
+   "k": "Dyynejä, vuoristokyliä ja lämpöä keskellä talvea.",
+   "j": "31.12. klo 22.50",
+   "d": [
+    {
+     "v": "2.–12.3.",
+     "p": 176,
+     "l": "https://www.aviasales.com/search/HEL0203LPA12031?t=FR18040230001804071000000920HELSTNLPA18048804001804936200000810LPASTNHEL_e6a3b12278052786b7f86621d57f0996_15465&search_date=31122026&expected_price_uuid=01a2cc1e-8deb-8030-6406-bd5be5c1c747&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=rLWkrdA46ib7uvqOv9fATQ&expected_price_source=share&expected_price_currency=eur&expected_price=176",
+     "h": [
+      "2027-03-03",
+      "2027-03-12"
+     ],
+     "s": "1 vaihto"
+    }
+   ]
+  },
+  {
+   "to": "Malagaan",
+   "a": "STO",
+   "t": "ranta",
+   "p": 70,
+   "s": "Suora lento",
+   "y": "Ryanair",
+   "k": "Aurinkorannikkoa, tapaksia ja Picasson kotikaupunki.",
+   "j": "1.1. klo 22.58",
+   "d": [
+    {
+     "v": "23.1.–6.2.",
+     "p": 70,
+     "l": "https://www.aviasales.com/search/STO2301AGP06021?t=FR18007017001800717900000270ARNAGP18018942001801909800000260AGPARN_274349e2e501dc903bc18fe5283c2368_6159&search_date=28122026&expected_price_uuid=01a2bae7-e72e-8040-6954-3ab87f0bc431&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=9bV_RKT-Up0DhWWvQ0SdCQ&expected_price_source=share&expected_price_currency=eur&expected_price=70",
+     "h": [
+      "2027-01-23",
+      "2027-02-06"
+     ],
+     "s": "Suora lento"
+    },
+    {
+     "v": "6.–19.2.",
+     "p": 75,
+     "l": "https://www.aviasales.com/search/STO0602AGP19021?t=FR18019422001801958340000269ARNAGP18030453001803060900000260AGPARN_96c7677c534fbb11993dc2f8d1b19bb2_6534&search_date=25122026&expected_price_uuid=01a2afa5-361f-8040-28db-bd972f43f469&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=pUed4U6RVr27GQXUo1_8Rw&expected_price_source=share&expected_price_currency=eur&expected_price=75",
+     "h": [
+      "2027-02-06",
+      "2027-02-19"
+     ],
+     "s": "Suora lento"
+    },
+    {
+     "v": "14.–18.3.",
+     "p": 75,
+     "l": "https://www.aviasales.com/search/STO1403AGP18031?t=FR18050559001805072100000270ARNAGP18053502001805365800000260AGPARN_c7a048f0580f1c41c264ad2f157d1ff9_6597&search_date=25122026&expected_price_uuid=01a2af49-a524-8040-2c51-df11b0ca22b9&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=3Co7aF1ZstPMKRBlYK4Z3g&expected_price_source=share&expected_price_currency=eur&expected_price=75",
+     "h": [
+      "2027-03-14",
+      "2027-03-18"
+     ],
+     "s": "Suora lento"
+    },
+    {
+     "v": "13.–18.2.",
+     "p": 78,
+     "l": "https://www.aviasales.com/search/STO1302AGP18021?t=FR18025470001802563140000269ARNAGP18029310001802946600000260AGPARN_5f6e47f81f6fe6cb65ed8aca0156a005_6827&search_date=25122026&expected_price_uuid=01a2afa4-aa55-8040-2149-f7eda8ebdace&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=-sXJ8rQ82BxFGnQVvDmYNA&expected_price_source=share&expected_price_currency=eur&expected_price=78",
+     "h": [
+      "2027-02-13",
+      "2027-02-18"
      ],
      "s": "Suora lento"
     }
@@ -1236,54 +1236,54 @@
    ]
   },
   {
-   "to": "Antalyaan",
+   "to": "Milanoon",
    "a": "TLL",
-   "t": "ranta",
-   "p": 90,
+   "t": "kaupunki",
+   "p": 47,
    "s": "Suora lento",
-   "y": "Pegasus",
-   "k": "Vanha satama, vesiputouksia ja Taurusvuorten maisemat.",
-   "j": "31.12. klo 03.26",
+   "y": "Ryanair",
+   "k": "Muotia, aperitivoja ja mahtava tuomiokirkko.",
+   "j": "1.1. klo 22.58",
    "d": [
     {
-     "v": "13.–16.1.",
-     "p": 90,
-     "l": "https://www.aviasales.com/search/TLL1301AYT16011?t=PC17998470001799864400000230TLLAYT18000924001800103200000240AYTTLL_2d2ff2363858cf543ed6b2de7f74152a_7812&search_date=29122026&expected_price_uuid=01a2c2dd-bde2-8040-632d-7f460bdd9caf&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=vZZv2Ek7H7BA66LLTsMX7g&expected_price_source=share&expected_price_currency=eur&expected_price=90",
+     "v": "8.–22.2.",
+     "p": 47,
+     "l": "https://www.aviasales.com/search/TLL0802MIL22021?t=FR18020874001802095200000190TLLMXP18032808001803295500000185MXPTLL_3f2f3862edbb1c501c34341090e45056_4153&search_date=01012027&expected_price_uuid=01a2d297-a51c-8030-ac0e-afdbbaa8f634&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=2J4-Jte1QGWUPlh2MQpIqA&expected_price_source=share&expected_price_currency=eur&expected_price=47",
      "h": [
-      "2027-01-13",
-      "2027-01-16"
+      "2027-02-08",
+      "2027-02-22"
      ],
      "s": "Suora lento"
     },
     {
-     "v": "9.–16.1.",
-     "p": 92,
-     "l": "https://www.aviasales.com/search/TLL0901AYT16011?t=XQ17995059001799524200000245TLLAYT18000924001800103200000240AYTTLL_4571a77b5d2a3f4952c72892639235e5_8083&search_date=31122026&expected_price_uuid=01a2cb93-1a1f-8030-aac9-0506f52f0a6c&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=47e40nRsFVNtR1I6zz0OQw&expected_price_source=share&expected_price_currency=eur&expected_price=92",
+     "v": "20.–22.2.",
+     "p": 76,
+     "l": "https://www.aviasales.com/search/TLL2002MIL22021?t=FR18031368001803162000000480TLLVNOBGY18032808001803295500000185MXPTLL_d197d19b0d9a52bb21a5791405bd74eb_6675&search_date=25122026&expected_price_uuid=01a2aef7-c021-8040-6d26-28fa42443548&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=YKi3-BEknfVgqs8ucOutPg&expected_price_source=share&expected_price_currency=eur&expected_price=76",
+     "h": [
+      "2027-02-20",
+      "2027-02-22"
+     ],
+     "s": "1 vaihto"
+    },
+    {
+     "v": "9.–11.1.",
+     "p": 82,
+     "l": "https://www.aviasales.com/search/TLL0901MIL11011?t=FR17994948001799502600000190TLLMXP17996520001799666700000185MXPTLL_9c88d91869e58e4f7364faff0dddd6df_7197&search_date=31122026&expected_price_uuid=01a2cb5e-bb8c-8030-2eb6-482dac52a304&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=ZDAQGvmDaUHV8RSEr33PXg&expected_price_source=share&expected_price_currency=eur&expected_price=82",
      "h": [
       "2027-01-09",
-      "2027-01-16"
+      "2027-01-11"
      ],
      "s": "Suora lento"
     },
     {
-     "v": "13.–20.1.",
-     "p": 115,
-     "l": "https://www.aviasales.com/search/TLL1301AYT20011?t=PC17998470001799864400000230TLLAYT18004380001800448800000240AYTTLL_0f77c389a76504c13d5227da3932a2d7_10175&search_date=31122026&expected_price_uuid=01a2ce2a-8b75-8040-a9b9-cb5bf989c5ae&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=5U9qfh5rYdVqD-3hOJYHQw&expected_price_source=share&expected_price_currency=eur&expected_price=115",
+     "v": "18.–25.1.",
+     "p": 89,
+     "l": "https://www.aviasales.com/search/TLL1801MIL25011?t=FR18002655001800304200000705TLLWAWMXP18008616001800876300000185MXPTLL_f0f90b09ea968956657eb0111943c773_7911&search_date=31122026&expected_price_uuid=01a2ce37-467a-8030-2eae-b78c938a35d8&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=sbqcsSG9fa5eteXiwN5v0w&expected_price_source=share&expected_price_currency=eur&expected_price=89",
      "h": [
-      "2027-01-13",
-      "2027-01-20"
+      "2027-01-18",
+      "2027-01-25"
      ],
-     "s": "Suora lento"
-    },
-    {
-     "v": "17.–24.2.",
-     "p": 136,
-     "l": "https://www.aviasales.com/search/TLL1702AYT24021?t=PC18028710001802888400000230TLLAYT18034620001803472800000240AYTTLL_b0d6f8aee61e2f40750ebd0b89ddf9e7_12067&search_date=01012027&expected_price_uuid=01a2d050-7d70-8031-2554-0ee32e07fa18&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=5U9qfh5rYdVqD-3hOJYHQw&expected_price_source=share&expected_price_currency=eur&expected_price=136",
-     "h": [
-      "2027-02-17",
-      "2027-02-24"
-     ],
-     "s": "Suora lento"
+     "s": "1 vaihto"
     }
    ]
   },
@@ -1314,110 +1314,6 @@
      "h": [
       "2027-07-12",
       "2027-07-24"
-     ],
-     "s": "1 vaihto"
-    }
-   ]
-  },
-  {
-   "to": "Malagaan",
-   "a": "STO",
-   "t": "ranta",
-   "p": 75,
-   "s": "Suora lento",
-   "y": "Ryanair",
-   "k": "Aurinkorannikkoa, tapaksia ja Picasson kotikaupunki.",
-   "j": "1.1. klo 15.22",
-   "d": [
-    {
-     "v": "6.–19.2.",
-     "p": 75,
-     "l": "https://www.aviasales.com/search/STO0602AGP19021?t=FR18019422001801958340000269ARNAGP18030453001803060900000260AGPARN_96c7677c534fbb11993dc2f8d1b19bb2_6534&search_date=25122026&expected_price_uuid=01a2afa5-361f-8040-28db-bd972f43f469&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=pUed4U6RVr27GQXUo1_8Rw&expected_price_source=share&expected_price_currency=eur&expected_price=75",
-     "h": [
-      "2027-02-06",
-      "2027-02-19"
-     ],
-     "s": "Suora lento"
-    },
-    {
-     "v": "14.–18.3.",
-     "p": 75,
-     "l": "https://www.aviasales.com/search/STO1403AGP18031?t=FR18050559001805072100000270ARNAGP18053502001805365800000260AGPARN_c7a048f0580f1c41c264ad2f157d1ff9_6597&search_date=25122026&expected_price_uuid=01a2af49-a524-8040-2c51-df11b0ca22b9&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=3Co7aF1ZstPMKRBlYK4Z3g&expected_price_source=share&expected_price_currency=eur&expected_price=75",
-     "h": [
-      "2027-03-14",
-      "2027-03-18"
-     ],
-     "s": "Suora lento"
-    },
-    {
-     "v": "13.–18.2.",
-     "p": 78,
-     "l": "https://www.aviasales.com/search/STO1302AGP18021?t=FR18025470001802563140000269ARNAGP18029310001802946600000260AGPARN_5f6e47f81f6fe6cb65ed8aca0156a005_6827&search_date=25122026&expected_price_uuid=01a2afa4-aa55-8040-2149-f7eda8ebdace&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=-sXJ8rQ82BxFGnQVvDmYNA&expected_price_source=share&expected_price_currency=eur&expected_price=78",
-     "h": [
-      "2027-02-13",
-      "2027-02-18"
-     ],
-     "s": "Suora lento"
-    },
-    {
-     "v": "24.1.–6.2.",
-     "p": 82,
-     "l": "https://www.aviasales.com/search/STO2401AGP06021?t=FR18007980001800814200000270ARNAGP18018942001801909800000260AGPARN_3c27eb8aa030f38ad42048e2bb330245_7289&search_date=01012027&expected_price_uuid=01a2d171-9e78-8031-6bba-225810145fa9&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=TVKEBDy1KN15G_qCpaRfHw&expected_price_source=share&expected_price_currency=eur&expected_price=82",
-     "h": [
-      "2027-01-24",
-      "2027-02-06"
-     ],
-     "s": "Suora lento"
-    }
-   ]
-  },
-  {
-   "to": "Balille",
-   "a": "HEL",
-   "t": "kauko",
-   "p": 669,
-   "s": "1 vaihto",
-   "y": "Juneyao Air",
-   "k": "Riisiterasseja, temppeleitä ja surffirantoja.",
-   "j": "1.1. klo 00.16",
-   "d": [
-    {
-     "v": "10.–16.5.",
-     "p": 669,
-     "l": "https://www.aviasales.com/search/HEL1005DPS16051?t=HO18099672001810049400001070HELPVGDPS18104862001810562400001570DPSPVGHEL_82eec2937e75f48bc56e614f2b1eadf5_59149&search_date=31122026&expected_price_uuid=01a2cce8-e44a-8030-ee80-9cbb4db74c4a&static_fare_key=TY%7CP0%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=zqNMU-SAmtAVFWib3ocyJQ&expected_price_source=share&expected_price_currency=eur&expected_price=669",
-     "h": [
-      "2027-05-11",
-      "2027-05-16"
-     ],
-     "s": "1 vaihto"
-    },
-    {
-     "v": "12.–18.5.",
-     "p": 669,
-     "l": "https://www.aviasales.com/search/HEL1205DPS18051?t=HO18101415001810222200001045HELPVGDPS18106590001810735200001570DPSPVGHEL_351c54d4ca4ceb16331580d5de469f46_59155&search_date=31122026&expected_price_uuid=01a2cce9-2b8b-8030-2582-f6ae2ce2c479&static_fare_key=TY%7CP0%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=UnhF4N2KWNi9P_wxTLzgqA&expected_price_source=share&expected_price_currency=eur&expected_price=669",
-     "h": [
-      "2027-05-13",
-      "2027-05-18"
-     ],
-     "s": "1 vaihto"
-    },
-    {
-     "v": "17.–23.5.",
-     "p": 669,
-     "l": "https://www.aviasales.com/search/HEL1705DPS23051?t=HO18105720001810654200001070HELPVGDPS18110910001811167200001570DPSPVGHEL_8a0138b2260e2e8a617bb79255e3b59f_59158&search_date=31122026&expected_price_uuid=01a2cc96-9265-8030-e87f-aea48b745b61&static_fare_key=TY%7CP0%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=zqNMU-SAmtAVFWib3ocyJQ&expected_price_source=share&expected_price_currency=eur&expected_price=669",
-     "h": [
-      "2027-05-18",
-      "2027-05-23"
-     ],
-     "s": "1 vaihto"
-    },
-    {
-     "v": "27.4.–11.5.",
-     "p": 674,
-     "l": "https://www.aviasales.com/search/HEL2704DPS11051?t=HO18088440001808926200001070HELPVGDPS18100542001810130400001570DPSPVGHEL_d42c580629b26f77aaf54a0e0d9bfed8_59636&search_date=01012027&expected_price_uuid=01a2d100-caae-8030-6c45-3b930f8cd5ea&static_fare_key=TY%7CP0%7CH1%7CL1_1_20%7CCH0%7CR0%7CTBC1&itinerary_key=kxGVXx6uAhdTVJSHjCGL0w&expected_price_source=share&expected_price_currency=eur&expected_price=674",
-     "h": [
-      "2027-04-28",
-      "2027-05-11"
      ],
      "s": "1 vaihto"
     }
@@ -1476,32 +1372,52 @@
    ]
   },
   {
-   "to": "Hongkongiin",
+   "to": "Balille",
    "a": "HEL",
    "t": "kauko",
-   "p": 599,
+   "p": 669,
    "s": "1 vaihto",
-   "y": "China Southern",
-   "k": "Pilvenpiirtäjiä, dim sumia ja vaelluspolkuja.",
-   "j": "1.1. klo 19.03",
+   "y": "Juneyao Air",
+   "k": "Riisiterasseja, temppeleitä ja surffirantoja.",
+   "j": "1.1. klo 00.16",
    "d": [
     {
-     "v": "10.–18.1.",
-     "p": 599,
-     "l": "https://www.aviasales.com/search/HEL1001HKG18011?t=CZ17996097001799708400001285HELPKXHKG18002811001800380100002010HKGPKXHEL_b11d39a0f793377c2cc814f0aa73fe73_53015&search_date=01012027&expected_price_uuid=01a2d1f1-e659-8030-e6e1-f398f30d712f&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH1%7CR1%7CTBC1&itinerary_key=dEUu-FG84pkjw8dtC8TyZg&expected_price_source=share&expected_price_currency=eur&expected_price=599",
+     "v": "10.–16.5.",
+     "p": 669,
+     "l": "https://www.aviasales.com/search/HEL1005DPS16051?t=HO18099672001810049400001070HELPVGDPS18104862001810562400001570DPSPVGHEL_82eec2937e75f48bc56e614f2b1eadf5_59149&search_date=31122026&expected_price_uuid=01a2cce8-e44a-8030-ee80-9cbb4db74c4a&static_fare_key=TY%7CP0%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=zqNMU-SAmtAVFWib3ocyJQ&expected_price_source=share&expected_price_currency=eur&expected_price=669",
      "h": [
-      "2027-01-11",
-      "2027-01-18"
+      "2027-05-11",
+      "2027-05-16"
      ],
      "s": "1 vaihto"
     },
     {
-     "v": "5.–21.3.",
-     "p": 613,
-     "l": "https://www.aviasales.com/search/HEL0503HKG21031?t=HO18042648001804361700001255HELPVGHKG18056613001805720100001340HKGPVGHEL_6de1dbda1c04cb2e2129d167728bf9e6_53708&search_date=26122026&expected_price_uuid=01a2b4a9-6071-8030-63ff-9323015ddaaf&static_fare_key=TY%7CP0%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=gwel96AoYPGoAPS6L7NMAQ&expected_price_source=share&expected_price_currency=eur&expected_price=613",
+     "v": "12.–18.5.",
+     "p": 669,
+     "l": "https://www.aviasales.com/search/HEL1205DPS18051?t=HO18101415001810222200001045HELPVGDPS18106590001810735200001570DPSPVGHEL_351c54d4ca4ceb16331580d5de469f46_59155&search_date=31122026&expected_price_uuid=01a2cce9-2b8b-8030-2582-f6ae2ce2c479&static_fare_key=TY%7CP0%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=UnhF4N2KWNi9P_wxTLzgqA&expected_price_source=share&expected_price_currency=eur&expected_price=669",
      "h": [
-      "2027-03-06",
-      "2027-03-21"
+      "2027-05-13",
+      "2027-05-18"
+     ],
+     "s": "1 vaihto"
+    },
+    {
+     "v": "17.–23.5.",
+     "p": 669,
+     "l": "https://www.aviasales.com/search/HEL1705DPS23051?t=HO18105720001810654200001070HELPVGDPS18110910001811167200001570DPSPVGHEL_8a0138b2260e2e8a617bb79255e3b59f_59158&search_date=31122026&expected_price_uuid=01a2cc96-9265-8030-e87f-aea48b745b61&static_fare_key=TY%7CP0%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=zqNMU-SAmtAVFWib3ocyJQ&expected_price_source=share&expected_price_currency=eur&expected_price=669",
+     "h": [
+      "2027-05-18",
+      "2027-05-23"
+     ],
+     "s": "1 vaihto"
+    },
+    {
+     "v": "27.4.–11.5.",
+     "p": 674,
+     "l": "https://www.aviasales.com/search/HEL2704DPS11051?t=HO18088440001808926200001070HELPVGDPS18100542001810130400001570DPSPVGHEL_d42c580629b26f77aaf54a0e0d9bfed8_59636&search_date=01012027&expected_price_uuid=01a2d100-caae-8030-6c45-3b930f8cd5ea&static_fare_key=TY%7CP0%7CH1%7CL1_1_20%7CCH0%7CR0%7CTBC1&itinerary_key=kxGVXx6uAhdTVJSHjCGL0w&expected_price_source=share&expected_price_currency=eur&expected_price=674",
+     "h": [
+      "2027-04-28",
+      "2027-05-11"
      ],
      "s": "1 vaihto"
     }
@@ -1560,32 +1476,32 @@
    ]
   },
   {
-   "to": "Singaporeen",
+   "to": "Hongkongiin",
    "a": "HEL",
    "t": "kauko",
    "p": 599,
    "s": "1 vaihto",
-   "y": "Turkish Airlines",
-   "k": "Ruokakojuja, puutarhoja ja pilvenpiirtäjiä.",
-   "j": "31.12. klo 11.09",
+   "y": "China Southern",
+   "k": "Pilvenpiirtäjiä, dim sumia ja vaelluspolkuja.",
+   "j": "1.1. klo 19.03",
    "d": [
     {
-     "v": "17.–27.5.",
+     "v": "10.–18.1.",
      "p": 599,
-     "l": "https://www.aviasales.com/search/HEL1705SIN27051?t=TK18105555001810629600000935HELISTSIN18114591001811548500001790SINISTHEL_4a220a38eada1c7ec2014810ecb5067d_52387&search_date=27122026&expected_price_uuid=01a2b79a-9f20-8030-6db8-17b6a73d7508&static_fare_key=TY%7CP1%7CH1%7CL1_1_20%7CCH0%7CR0%7CTBC1&itinerary_key=Kh9hy7XAJDNrLc2_EmJTFQ&expected_price_source=share&expected_price_currency=eur&expected_price=599",
+     "l": "https://www.aviasales.com/search/HEL1001HKG18011?t=CZ17996097001799708400001285HELPKXHKG18002811001800380100002010HKGPKXHEL_b11d39a0f793377c2cc814f0aa73fe73_53015&search_date=01012027&expected_price_uuid=01a2d1f1-e659-8030-e6e1-f398f30d712f&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH1%7CR1%7CTBC1&itinerary_key=dEUu-FG84pkjw8dtC8TyZg&expected_price_source=share&expected_price_currency=eur&expected_price=599",
      "h": [
-      "2027-05-18",
-      "2027-05-27"
+      "2027-01-11",
+      "2027-01-18"
      ],
      "s": "1 vaihto"
     },
     {
-     "v": "26.1.–6.2.",
-     "p": 651,
-     "l": "https://www.aviasales.com/search/HEL2601SIN06021?t=TK18009645001801044000000965HELISTSIN18018885001801937400001175SINISTHEL_e8454c4f45bc4cc3bfbcb9968cecb728_56939&search_date=28122026&expected_price_uuid=01a2be71-f7b5-8030-a54c-d9a707a0310f&static_fare_key=TY%7CP1%7CH1%7CL1_1_20%7CCH0%7CR0%7CTBC1&itinerary_key=duIs7aiTqsQV4qdW6cYGWA&expected_price_source=share&expected_price_currency=eur&expected_price=651",
+     "v": "5.–21.3.",
+     "p": 613,
+     "l": "https://www.aviasales.com/search/HEL0503HKG21031?t=HO18042648001804361700001255HELPVGHKG18056613001805720100001340HKGPVGHEL_6de1dbda1c04cb2e2129d167728bf9e6_53708&search_date=26122026&expected_price_uuid=01a2b4a9-6071-8030-63ff-9323015ddaaf&static_fare_key=TY%7CP0%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=gwel96AoYPGoAPS6L7NMAQ&expected_price_source=share&expected_price_currency=eur&expected_price=613",
      "h": [
-      "2027-01-27",
-      "2027-02-06"
+      "2027-03-06",
+      "2027-03-21"
      ],
      "s": "1 vaihto"
     }
@@ -1644,52 +1560,32 @@
    ]
   },
   {
-   "to": "Brysseliin",
+   "to": "Singaporeen",
    "a": "HEL",
-   "t": "kaupunki",
-   "p": 121,
-   "s": "Suora lento",
-   "y": "Ryanair",
-   "k": "Vohveleita, suklaata ja art nouveauta. Lento saapuu Brysselin Charleroin kentälle.",
-   "j": "30.12. klo 13.50",
+   "t": "kauko",
+   "p": 599,
+   "s": "1 vaihto",
+   "y": "Turkish Airlines",
+   "k": "Ruokakojuja, puutarhoja ja pilvenpiirtäjiä.",
+   "j": "31.12. klo 11.09",
    "d": [
     {
-     "v": "6.–8.2.",
-     "p": 121,
-     "l": "https://www.aviasales.com/search/HEL0602BRU08021?t=FR18019101001801917000000175HELCRL18020730001802086200000160CRLHEL_8a5182fe3e158fe36924bd4e66cc7bda_10544&search_date=29122026&expected_price_uuid=01a2c3eb-0367-8040-a38b-19ac74b3451d&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=71lb5XDtla8UaD0hminxSA&expected_price_source=share&expected_price_currency=eur&expected_price=121",
+     "v": "17.–27.5.",
+     "p": 599,
+     "l": "https://www.aviasales.com/search/HEL1705SIN27051?t=TK18105555001810629600000935HELISTSIN18114591001811548500001790SINISTHEL_4a220a38eada1c7ec2014810ecb5067d_52387&search_date=27122026&expected_price_uuid=01a2b79a-9f20-8030-6db8-17b6a73d7508&static_fare_key=TY%7CP1%7CH1%7CL1_1_20%7CCH0%7CR0%7CTBC1&itinerary_key=Kh9hy7XAJDNrLc2_EmJTFQ&expected_price_source=share&expected_price_currency=eur&expected_price=599",
      "h": [
-      "2027-02-06",
-      "2027-02-08"
-     ],
-     "s": "Suora lento"
-    },
-    {
-     "v": "26.2.–1.3.",
-     "p": 127,
-     "l": "https://www.aviasales.com/search/HEL2602BRU01031?t=FR18036264001803643500000345HELARNCRL18038874001803900600000160CRLHEL_fc6ef0de74fbebda7b8fddc2cce1f0a1_11243&search_date=31122026&expected_price_uuid=01a2cd17-b6a8-8031-2e20-ef6eda0b4028&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=WXNToXcT5PxAh_ehsmzXlg&expected_price_source=share&expected_price_currency=eur&expected_price=127",
-     "h": [
-      "2027-02-26",
-      "2027-03-01"
+      "2027-05-18",
+      "2027-05-27"
      ],
      "s": "1 vaihto"
     },
     {
-     "v": "9.–12.4.",
-     "p": 191,
-     "l": "https://www.aviasales.com/search/HEL0904BRU12041?t=FR18072843001807295100000240HELRIXBRU18075321001807545300000160CRLHEL_bea6384093073ce5e2bb186c0a670e51_16935&search_date=01012027&expected_price_uuid=01a2d0bd-e2f2-8030-ec22-b88d20229577&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=f5POWEv21Vhrd9RZbX-ujw&expected_price_source=share&expected_price_currency=eur&expected_price=191",
+     "v": "26.1.–6.2.",
+     "p": 651,
+     "l": "https://www.aviasales.com/search/HEL2601SIN06021?t=TK18009645001801044000000965HELISTSIN18018885001801937400001175SINISTHEL_e8454c4f45bc4cc3bfbcb9968cecb728_56939&search_date=28122026&expected_price_uuid=01a2be71-f7b5-8030-a54c-d9a707a0310f&static_fare_key=TY%7CP1%7CH1%7CL1_1_20%7CCH0%7CR0%7CTBC1&itinerary_key=duIs7aiTqsQV4qdW6cYGWA&expected_price_source=share&expected_price_currency=eur&expected_price=651",
      "h": [
-      "2027-04-09",
-      "2027-04-12"
-     ],
-     "s": "1 vaihto"
-    },
-    {
-     "v": "10.–12.4.",
-     "p": 192,
-     "l": "https://www.aviasales.com/search/HEL1004BRU12041?t=FR18073350001807347300000265HELRIXBRU18075321001807545300000160CRLHEL_4536de26a2f3778f8f66d358468045ac_16970&search_date=30122026&expected_price_uuid=01a2c7e9-5dc9-8031-60b1-271954a7b251&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=D2KKf_4JQo2oPji_racnHw&expected_price_source=share&expected_price_currency=eur&expected_price=192",
-     "h": [
-      "2027-04-10",
-      "2027-04-12"
+      "2027-01-27",
+      "2027-02-06"
      ],
      "s": "1 vaihto"
     }
@@ -1748,32 +1644,52 @@
    ]
   },
   {
-   "to": "Washingtoniin",
+   "to": "Brysseliin",
    "a": "HEL",
-   "t": "kauko",
-   "p": 518,
-   "s": "1 vaihto",
-   "y": "Icelandair",
-   "k": "Ilmaisia museoita, muistomerkkejä ja Valkoinen talo.",
-   "j": "1.1. klo 00.16",
+   "t": "kaupunki",
+   "p": 121,
+   "s": "Suora lento",
+   "y": "Ryanair",
+   "k": "Vohveleita, suklaata ja art nouveauta. Lento saapuu Brysselin Charleroin kentälle.",
+   "j": "30.12. klo 13.50",
    "d": [
     {
-     "v": "11.–26.2.",
-     "p": 518,
-     "l": "https://www.aviasales.com/search/HEL1102WAS26021?t=FI18023544001802370600000690HELKEFIAD18036708001803733200000620IADKEFHEL_ab7d45c2969fa5fc5a8ffa2c1df2e613_45115&search_date=29122026&expected_price_uuid=01a2c399-aac7-8031-2037-3f684aed7609&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=7hPbkupyWWDp3lh0QvlXXg&expected_price_source=share&expected_price_currency=eur&expected_price=518",
+     "v": "6.–8.2.",
+     "p": 121,
+     "l": "https://www.aviasales.com/search/HEL0602BRU08021?t=FR18019101001801917000000175HELCRL18020730001802086200000160CRLHEL_8a5182fe3e158fe36924bd4e66cc7bda_10544&search_date=29122026&expected_price_uuid=01a2c3eb-0367-8040-a38b-19ac74b3451d&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=71lb5XDtla8UaD0hminxSA&expected_price_source=share&expected_price_currency=eur&expected_price=121",
      "h": [
-      "2027-02-11",
-      "2027-02-26"
+      "2027-02-06",
+      "2027-02-08"
+     ],
+     "s": "Suora lento"
+    },
+    {
+     "v": "26.2.–1.3.",
+     "p": 127,
+     "l": "https://www.aviasales.com/search/HEL2602BRU01031?t=FR18036264001803643500000345HELARNCRL18038874001803900600000160CRLHEL_fc6ef0de74fbebda7b8fddc2cce1f0a1_11243&search_date=31122026&expected_price_uuid=01a2cd17-b6a8-8031-2e20-ef6eda0b4028&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=WXNToXcT5PxAh_ehsmzXlg&expected_price_source=share&expected_price_currency=eur&expected_price=127",
+     "h": [
+      "2027-02-26",
+      "2027-03-01"
      ],
      "s": "1 vaihto"
     },
     {
-     "v": "24.1.–21.2.",
-     "p": 534,
-     "l": "https://www.aviasales.com/search/HEL2401WAS21021?t=FI18007992001800815400000690HELKEFIAD18032388001803301200000620IADKEFHEL_81ba78edebfb9512f4c2f2f062acd500_46729&search_date=26122026&expected_price_uuid=01a2b3fd-8941-8030-608c-f8f96f3e2b63&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=B6eA8c7xd3_CAvzUEuGQgA&expected_price_source=share&expected_price_currency=eur&expected_price=534",
+     "v": "9.–12.4.",
+     "p": 191,
+     "l": "https://www.aviasales.com/search/HEL0904BRU12041?t=FR18072843001807295100000240HELRIXBRU18075321001807545300000160CRLHEL_bea6384093073ce5e2bb186c0a670e51_16935&search_date=01012027&expected_price_uuid=01a2d0bd-e2f2-8030-ec22-b88d20229577&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=f5POWEv21Vhrd9RZbX-ujw&expected_price_source=share&expected_price_currency=eur&expected_price=191",
      "h": [
-      "2027-01-24",
-      "2027-02-21"
+      "2027-04-09",
+      "2027-04-12"
+     ],
+     "s": "1 vaihto"
+    },
+    {
+     "v": "10.–12.4.",
+     "p": 192,
+     "l": "https://www.aviasales.com/search/HEL1004BRU12041?t=FR18073350001807347300000265HELRIXBRU18075321001807545300000160CRLHEL_4536de26a2f3778f8f66d358468045ac_16970&search_date=30122026&expected_price_uuid=01a2c7e9-5dc9-8031-60b1-271954a7b251&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=D2KKf_4JQo2oPji_racnHw&expected_price_source=share&expected_price_currency=eur&expected_price=192",
+     "h": [
+      "2027-04-10",
+      "2027-04-12"
      ],
      "s": "1 vaihto"
     }
@@ -1832,106 +1748,136 @@
    ]
   },
   {
-   "to": "Wieniin",
+   "to": "Milanoon",
    "a": "HEL",
    "t": "kaupunki",
-   "p": 125,
+   "p": 81,
    "s": "Suora lento",
    "y": "Ryanair",
-   "k": "Kahvilakulttuuria, palatseja ja klassista musiikkia.",
-   "j": "1.1. klo 19.03",
+   "k": "Muotia, aperitivoja ja mahtava tuomiokirkko. Lento saapuu Milanon Bergamon kentälle.",
+   "j": "1.1. klo 22.58",
    "d": [
     {
-     "v": "1.–4.2.",
-     "p": 125,
-     "l": "https://www.aviasales.com/search/HEL0102VIE04021?t=FR18015144001801520100000155HELVIE18017547001801767600000155VIEHEL_3efb5510126f8bef0f4f34eb66c1f924_10902&search_date=28122026&expected_price_uuid=01a2bdf3-c9dd-8030-abb2-8c9381079aad&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Z8pfrlNBDkoHil2ZCx-nbQ&expected_price_source=share&expected_price_currency=eur&expected_price=125",
+     "v": "4.–10.2.",
+     "p": 81,
+     "l": "https://www.aviasales.com/search/HEL0402MIL10021?t=FR18017802001801788000000190HELBGY18022473001802262000000185BGYHEL_f82ba00781ed5bad7edc95995d63d2c5_7132&search_date=01012027&expected_price_uuid=01a2d2c2-745b-8030-af45-b9ee13df992f&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=ipxVJgTK8aGiXVoApohhUA&expected_price_source=share&expected_price_currency=eur&expected_price=81",
      "h": [
-      "2027-02-01",
-      "2027-02-04"
+      "2027-02-04",
+      "2027-02-10"
      ],
      "s": "Suora lento"
     },
     {
-     "v": "1.–4.5.",
-     "p": 158,
-     "l": "https://www.aviasales.com/search/HEL0105VIE04051?t=FR18091656001809171000000150HELVIE18094518001809464700000155VIEHEL_461f76c9ed1fb00c28a7914286e38489_13851&search_date=28122026&expected_price_uuid=01a2bdf8-cc1a-8030-acf5-a236dbd29538&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=FF8uk87uN0T4U663ZtxOQw&expected_price_source=share&expected_price_currency=eur&expected_price=158",
+     "v": "8.–18.2.",
+     "p": 92,
+     "l": "https://www.aviasales.com/search/HEL0802MIL18021?t=FR18020898001802097600000190HELBGY18029736001802988300000185BGYHEL_d1ea883681087623ec4f6b9f31bc10b9_8066&search_date=27122026&expected_price_uuid=01a2b76c-79db-8040-6b7b-06f5c1c834c8&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=6uh-7uFXgvuFmT2g2fN0IQ&expected_price_source=share&expected_price_currency=eur&expected_price=92",
      "h": [
-      "2027-05-01",
-      "2027-05-04"
+      "2027-02-08",
+      "2027-02-18"
      ],
      "s": "Suora lento"
     },
     {
-     "v": "15.–20.2.",
-     "p": 167,
-     "l": "https://www.aviasales.com/search/HEL1502VIE20021?t=FR18027240001802729700000155HELVIE18031038001803124200000280VIEMUCHEL_c8125244c8fe94cfcd801d2f685fc4f8_14539&search_date=29122026&expected_price_uuid=01a2c2cc-7991-8030-261f-a4bdc7a8a6d9&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=DAmYHx73X9WGFVAjuF4-Bg&expected_price_source=share&expected_price_currency=eur&expected_price=167",
+     "v": "8.–17.2.",
+     "p": 94,
+     "l": "https://www.aviasales.com/search/HEL0802MIL17021?t=FR18020898001802097600000190HELBGY18028521001802866800000185BGYHEL_639579f6f21bf3a1f1e689fbb52e77d6_8233&search_date=29122026&expected_price_uuid=01a2c2c6-272f-8040-2790-500b2a74bf90&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=NwtQVLEIH5eEJp-lTLVn0Q&expected_price_source=share&expected_price_currency=eur&expected_price=94",
      "h": [
-      "2027-02-15",
-      "2027-02-20"
+      "2027-02-08",
+      "2027-02-17"
      ],
-     "s": "1 vaihto"
+     "s": "Suora lento"
     },
     {
-     "v": "16.–25.2.",
-     "p": 195,
-     "l": "https://www.aviasales.com/search/HEL1602VIE25021?t=BT18027558001802766300000235HELRIXVIE18035838001803602400000250VIERIXHEL_c6c0362c80ec582894f78b005354a483_17117&search_date=26122026&expected_price_uuid=01a2b118-c3a1-8031-6fbf-638c3fc0724a&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=mvKwfj2v5ZIjOkfSsJ39Bg&expected_price_source=share&expected_price_currency=eur&expected_price=195",
+     "v": "25.–27.1.",
+     "p": 130,
+     "l": "https://www.aviasales.com/search/HEL2501MIL27011?t=FR18008952001800913500000365HELARNBGY18010377001801052400000185BGYHEL_3ea103133235941e1cf6d887fdba0b3d_11495&search_date=01012027&expected_price_uuid=01a2d20f-028e-8030-608c-1e1d33d04ad5&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=DJJVLQAmPycGC_CPd_YUDQ&expected_price_source=share&expected_price_currency=eur&expected_price=130",
      "h": [
-      "2027-02-16",
-      "2027-02-25"
+      "2027-01-25",
+      "2027-01-27"
      ],
      "s": "1 vaihto"
     }
    ]
   },
   {
-   "to": "Larnacaan",
-   "a": "STO",
+   "to": "Antalyaan",
+   "a": "TLL",
    "t": "ranta",
-   "p": 95,
-   "s": "1 vaihto",
-   "y": "Wizz Air",
-   "k": "Kyproksen rantoja ja rento rantakatu.",
-   "j": "31.12. klo 19.09",
+   "p": 100,
+   "s": "Suora lento",
+   "y": "Pegasus",
+   "k": "Vanha satama, vesiputouksia ja Taurusvuorten maisemat.",
+   "j": "1.1. klo 22.58",
    "d": [
     {
-     "v": "19.2.–1.3.",
-     "p": 95,
-     "l": "https://www.aviasales.com/search/STO1902LCA01031?t=W618030690001803115500000715ARNBUDLCA18039417001803978900000680LCAGDNARN_9290550f2b314a6feabc7ad5bc9964cc_8350&search_date=31122026&expected_price_uuid=01a2cc1e-8753-8031-68d8-aca6f4c1df22&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=A1uJdd7IYipYn0h9rDAIxA&expected_price_source=share&expected_price_currency=eur&expected_price=95",
+     "v": "16.–20.1.",
+     "p": 100,
+     "l": "https://www.aviasales.com/search/TLL1601AYT20011?t=PC18001059001800123300000230TLLAYT18004380001800448800000240AYTTLL_61bbee0f2af37a8abd1ce830ba2619e0_8815&search_date=01012027&expected_price_uuid=01a2d245-484b-8040-a90d-f8caefd6acab&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Hy6bMf04JPZcYP-BakCjpA&expected_price_source=share&expected_price_currency=eur&expected_price=100",
      "h": [
-      "2027-02-20",
-      "2027-03-01"
+      "2027-01-16",
+      "2027-01-20"
      ],
-     "s": "1 vaihto"
+     "s": "Suora lento"
     },
     {
-     "v": "21.8.–7.9.",
-     "p": 119,
-     "l": "https://www.aviasales.com/search/STO2108LCA07091?t=D818188280001818847500000265ARNLCA18203481001820361000000275LCAARN_cb7322b18651838a3c3fdd5b7b663dd5_10414&search_date=27122026&expected_price_uuid=01a2b84e-471e-8040-6b62-35ed86d84e21&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=7TBTDjS0UTu1vBqNooPi0w&expected_price_source=share&expected_price_currency=eur&expected_price=119",
+     "v": "9.–16.1.",
+     "p": 106,
+     "l": "https://www.aviasales.com/search/TLL0901AYT16011?t=PC17995011001799518500000230TLLAYT18000924001800103200000240AYTTLL_aae6dad30706f7cbda86155752f292dd_9414&search_date=01012027&expected_price_uuid=01a2d2f0-145c-8040-21c4-a7cd27b81795&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=ZeihrY18ddLTfP1AJOoccA&expected_price_source=share&expected_price_currency=eur&expected_price=106",
      "h": [
-      "2027-08-21",
-      "2027-09-07"
+      "2027-01-09",
+      "2027-01-16"
+     ],
+     "s": "Suora lento"
+    },
+    {
+     "v": "13.–20.1.",
+     "p": 115,
+     "l": "https://www.aviasales.com/search/TLL1301AYT20011?t=PC17998470001799864400000230TLLAYT18004380001800448800000240AYTTLL_0f77c389a76504c13d5227da3932a2d7_10175&search_date=31122026&expected_price_uuid=01a2ce2a-8b75-8040-a9b9-cb5bf989c5ae&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=5U9qfh5rYdVqD-3hOJYHQw&expected_price_source=share&expected_price_currency=eur&expected_price=115",
+     "h": [
+      "2027-01-13",
+      "2027-01-20"
+     ],
+     "s": "Suora lento"
+    },
+    {
+     "v": "17.–24.2.",
+     "p": 136,
+     "l": "https://www.aviasales.com/search/TLL1702AYT24021?t=PC18028710001802888400000230TLLAYT18034620001803472800000240AYTTLL_b0d6f8aee61e2f40750ebd0b89ddf9e7_12067&search_date=01012027&expected_price_uuid=01a2d050-7d70-8031-2554-0ee32e07fa18&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=5U9qfh5rYdVqD-3hOJYHQw&expected_price_source=share&expected_price_currency=eur&expected_price=136",
+     "h": [
+      "2027-02-17",
+      "2027-02-24"
      ],
      "s": "Suora lento"
     }
    ]
   },
   {
-   "to": "Buenos Airesiin",
+   "to": "Washingtoniin",
    "a": "HEL",
    "t": "kauko",
-   "p": 834,
+   "p": 518,
    "s": "1 vaihto",
-   "y": "Finnair",
-   "k": "Tangoa, pihviravintoloita ja leveitä bulevardeja.",
+   "y": "Icelandair",
+   "k": "Ilmaisia museoita, muistomerkkejä ja Valkoinen talo.",
    "j": "1.1. klo 00.16",
    "d": [
     {
-     "v": "1.–13.3.",
-     "p": 834,
-     "l": "https://www.aviasales.com/search/HEL0103BUE13031?t=AA18039198001803984000001370HELJFKEZE18049727401805118900002136EZEJFKHEL_38f2247eec9f0e74a9d6d2ba8dc97f4e_72652&search_date=29122026&expected_price_uuid=01a2c3b3-7795-8030-6e4e-57899672e4f5&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=yY6LSN_i3fTjg2etg3DkfQ&expected_price_source=share&expected_price_currency=eur&expected_price=834",
+     "v": "11.–26.2.",
+     "p": 518,
+     "l": "https://www.aviasales.com/search/HEL1102WAS26021?t=FI18023544001802370600000690HELKEFIAD18036708001803733200000620IADKEFHEL_ab7d45c2969fa5fc5a8ffa2c1df2e613_45115&search_date=29122026&expected_price_uuid=01a2c399-aac7-8031-2037-3f684aed7609&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=7hPbkupyWWDp3lh0QvlXXg&expected_price_source=share&expected_price_currency=eur&expected_price=518",
      "h": [
-      "2027-03-02",
-      "2027-03-13"
+      "2027-02-11",
+      "2027-02-26"
+     ],
+     "s": "1 vaihto"
+    },
+    {
+     "v": "24.1.–21.2.",
+     "p": 534,
+     "l": "https://www.aviasales.com/search/HEL2401WAS21021?t=FI18007992001800815400000690HELKEFIAD18032388001803301200000620IADKEFHEL_81ba78edebfb9512f4c2f2f062acd500_46729&search_date=26122026&expected_price_uuid=01a2b3fd-8941-8030-608c-f8f96f3e2b63&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=B6eA8c7xd3_CAvzUEuGQgA&expected_price_source=share&expected_price_currency=eur&expected_price=534",
+     "h": [
+      "2027-01-24",
+      "2027-02-21"
      ],
      "s": "1 vaihto"
     }
@@ -1990,42 +1936,52 @@
    ]
   },
   {
-   "to": "Sharm el-Sheikhiin",
+   "to": "Wieniin",
    "a": "HEL",
-   "t": "ranta",
-   "p": 167,
-   "s": "1 vaihto",
-   "y": "Pegasus",
-   "k": "Punaisenmeren koralliriuttoja ja talviaurinkoa.",
-   "j": "31.12. klo 22.50",
+   "t": "kaupunki",
+   "p": 125,
+   "s": "Suora lento",
+   "y": "Ryanair",
+   "k": "Kahvilakulttuuria, palatseja ja klassista musiikkia.",
+   "j": "1.1. klo 19.03",
    "d": [
     {
-     "v": "2.–10.2.",
+     "v": "1.–4.2.",
+     "p": 125,
+     "l": "https://www.aviasales.com/search/HEL0102VIE04021?t=FR18015144001801520100000155HELVIE18017547001801767600000155VIEHEL_3efb5510126f8bef0f4f34eb66c1f924_10902&search_date=28122026&expected_price_uuid=01a2bdf3-c9dd-8030-abb2-8c9381079aad&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Z8pfrlNBDkoHil2ZCx-nbQ&expected_price_source=share&expected_price_currency=eur&expected_price=125",
+     "h": [
+      "2027-02-01",
+      "2027-02-04"
+     ],
+     "s": "Suora lento"
+    },
+    {
+     "v": "1.–4.5.",
+     "p": 158,
+     "l": "https://www.aviasales.com/search/HEL0105VIE04051?t=FR18091656001809171000000150HELVIE18094518001809464700000155VIEHEL_461f76c9ed1fb00c28a7914286e38489_13851&search_date=28122026&expected_price_uuid=01a2bdf8-cc1a-8030-acf5-a236dbd29538&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=FF8uk87uN0T4U663ZtxOQw&expected_price_source=share&expected_price_currency=eur&expected_price=158",
+     "h": [
+      "2027-05-01",
+      "2027-05-04"
+     ],
+     "s": "Suora lento"
+    },
+    {
+     "v": "15.–20.2.",
      "p": 167,
-     "l": "https://www.aviasales.com/search/HEL0202SSH10021?t=PC18015780001801623300000755HELSAWSSH18022341001802265900000530SSHSAWHEL_d3d0cc57d3fbca1db4cabac079491b7e_14669&search_date=25122026&expected_price_uuid=01a2ae6d-ec26-8030-6617-7c6f3f4df6c4&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=wHhk64QAp-_etlymFYWN5w&expected_price_source=share&expected_price_currency=eur&expected_price=167",
+     "l": "https://www.aviasales.com/search/HEL1502VIE20021?t=FR18027240001802729700000155HELVIE18031038001803124200000280VIEMUCHEL_c8125244c8fe94cfcd801d2f685fc4f8_14539&search_date=29122026&expected_price_uuid=01a2c2cc-7991-8030-261f-a4bdc7a8a6d9&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=DAmYHx73X9WGFVAjuF4-Bg&expected_price_source=share&expected_price_currency=eur&expected_price=167",
      "h": [
-      "2027-02-02",
-      "2027-02-10"
+      "2027-02-15",
+      "2027-02-20"
      ],
      "s": "1 vaihto"
     },
     {
-     "v": "4.–13.2.",
-     "p": 191,
-     "l": "https://www.aviasales.com/search/HEL0402SSH13021?t=PC18017661001801796700000510HELSAWSSH18024921001802526300000570SSHSAWHEL_a9db78f411a390dbb1d6b86111c5fb56_16613&search_date=30122026&expected_price_uuid=01a2c653-ae2c-8031-6688-7eccc97dcdc8&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=8qXuwDANQe5hGyIed4n7yA&expected_price_source=share&expected_price_currency=eur&expected_price=191",
+     "v": "16.–25.2.",
+     "p": 195,
+     "l": "https://www.aviasales.com/search/HEL1602VIE25021?t=BT18027558001802766300000235HELRIXVIE18035838001803602400000250VIERIXHEL_c6c0362c80ec582894f78b005354a483_17117&search_date=26122026&expected_price_uuid=01a2b118-c3a1-8031-6fbf-638c3fc0724a&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=mvKwfj2v5ZIjOkfSsJ39Bg&expected_price_source=share&expected_price_currency=eur&expected_price=195",
      "h": [
-      "2027-02-04",
-      "2027-02-13"
-     ],
-     "s": "1 vaihto"
-    },
-    {
-     "v": "3.–13.2.",
-     "p": 197,
-     "l": "https://www.aviasales.com/search/HEL0302SSH13021?t=PC18016659001801697400000525HELSAWSSH18024921001802526300000570SSHSAWHEL_bd325d328bba1edc292f10184f1afbb1_17302&search_date=25122026&expected_price_uuid=01a2ae72-5b49-8031-262d-87386c1adf02&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=cwnqBk0gRyUGD4tx0jAR8g&expected_price_source=share&expected_price_currency=eur&expected_price=197",
-     "h": [
-      "2027-02-03",
-      "2027-02-13"
+      "2027-02-16",
+      "2027-02-25"
      ],
      "s": "1 vaihto"
     }
@@ -2050,6 +2006,60 @@
       "2027-02-25"
      ],
      "s": "1 vaihto"
+    }
+   ]
+  },
+  {
+   "to": "Buenos Airesiin",
+   "a": "HEL",
+   "t": "kauko",
+   "p": 834,
+   "s": "1 vaihto",
+   "y": "Finnair",
+   "k": "Tangoa, pihviravintoloita ja leveitä bulevardeja.",
+   "j": "1.1. klo 00.16",
+   "d": [
+    {
+     "v": "1.–13.3.",
+     "p": 834,
+     "l": "https://www.aviasales.com/search/HEL0103BUE13031?t=AA18039198001803984000001370HELJFKEZE18049727401805118900002136EZEJFKHEL_38f2247eec9f0e74a9d6d2ba8dc97f4e_72652&search_date=29122026&expected_price_uuid=01a2c3b3-7795-8030-6e4e-57899672e4f5&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=yY6LSN_i3fTjg2etg3DkfQ&expected_price_source=share&expected_price_currency=eur&expected_price=834",
+     "h": [
+      "2027-03-02",
+      "2027-03-13"
+     ],
+     "s": "1 vaihto"
+    }
+   ]
+  },
+  {
+   "to": "Larnacaan",
+   "a": "STO",
+   "t": "ranta",
+   "p": 100,
+   "s": "1 vaihto",
+   "y": "Wizz Air",
+   "k": "Kyproksen rantoja ja rento rantakatu.",
+   "j": "1.1. klo 22.58",
+   "d": [
+    {
+     "v": "19.2.–1.3.",
+     "p": 100,
+     "l": "https://www.aviasales.com/search/STO1902LCA01031?t=W618030690001803115500000715ARNBUDLCA18039417001803978900000680LCAGDNARN_9290550f2b314a6feabc7ad5bc9964cc_8815&search_date=01012027&expected_price_uuid=01a2d24e-41ee-8040-6c1f-2f9f30d7aa1e&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=A1uJdd7IYipYn0h9rDAIxA&expected_price_source=share&expected_price_currency=eur&expected_price=100",
+     "h": [
+      "2027-02-20",
+      "2027-03-01"
+     ],
+     "s": "1 vaihto"
+    },
+    {
+     "v": "21.8.–7.9.",
+     "p": 119,
+     "l": "https://www.aviasales.com/search/STO2108LCA07091?t=D818188280001818847500000265ARNLCA18203481001820361000000275LCAARN_cb7322b18651838a3c3fdd5b7b663dd5_10414&search_date=27122026&expected_price_uuid=01a2b84e-471e-8040-6b62-35ed86d84e21&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=7TBTDjS0UTu1vBqNooPi0w&expected_price_source=share&expected_price_currency=eur&expected_price=119",
+     "h": [
+      "2027-08-21",
+      "2027-09-07"
+     ],
+     "s": "Suora lento"
     }
    ]
   },
@@ -2130,6 +2140,80 @@
    ]
   },
   {
+   "to": "Budapestiin",
+   "a": "TLL",
+   "t": "kaupunki",
+   "p": 47,
+   "s": "Suora lento",
+   "y": "Wizz Air",
+   "k": "Kylpylöitä, raunioravintoloita ja Tonavan maisemat.",
+   "j": "1.1. klo 22.58",
+   "d": [
+    {
+     "v": "14.–16.1.",
+     "p": 47,
+     "l": "https://www.aviasales.com/search/TLL1401BUD16011?t=W617999622001799967300000145TLLBUD18000795001800091800000145BUDTLL_6dd7d91463ce9fcdb741dc5682f4c61b_4194&search_date=01012027&expected_price_uuid=01a2d2b7-d34d-8040-2e05-49ec58521354&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=pbBmbfGGB2F1l0_aDkAyHg&expected_price_source=share&expected_price_currency=eur&expected_price=47",
+     "h": [
+      "2027-01-14",
+      "2027-01-16"
+     ],
+     "s": "Suora lento"
+    },
+    {
+     "v": "9.–16.2.",
+     "p": 49,
+     "l": "https://www.aviasales.com/search/TLL0902BUD16021?t=W618022086001802213700000145TLLBUD18027990001802811300000145BUDTLL_86b7d63f1e67325f1ea5a064c533c066_4365&search_date=31122026&expected_price_uuid=01a2cdf1-9076-8040-2520-a843a234e4c4&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=krzI4KSHpCRgKPFTk2_lTQ&expected_price_source=share&expected_price_currency=eur&expected_price=49",
+     "h": [
+      "2027-02-09",
+      "2027-02-16"
+     ],
+     "s": "Suora lento"
+    },
+    {
+     "v": "12.–16.1.",
+     "p": 52,
+     "l": "https://www.aviasales.com/search/TLL1201BUD16011?t=W617997894001799794500000145TLLBUD18000795001800091800000145BUDTLL_299af4a04bf587dc77b4962866e6f7cb_4622&search_date=31122026&expected_price_uuid=01a2cc77-d18e-8040-a904-6952bd3ff672&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=p0_u7C3SU-PsKiaxuqXG0g&expected_price_source=share&expected_price_currency=eur&expected_price=52",
+     "h": [
+      "2027-01-12",
+      "2027-01-16"
+     ],
+     "s": "Suora lento"
+    },
+    {
+     "v": "14.–21.1.",
+     "p": 72,
+     "l": "https://www.aviasales.com/search/TLL1401BUD21011?t=W617999622001799967300000145TLLBUD18005526001800564900000145BUDTLL_e802ea95b02b0efa4b7a6f77d6ce0afe_6333&search_date=01012027&expected_price_uuid=01a2d2c5-a1ff-8040-6c25-67f22981aced&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=krzI4KSHpCRgKPFTk2_lTQ&expected_price_source=share&expected_price_currency=eur&expected_price=72",
+     "h": [
+      "2027-01-14",
+      "2027-01-21"
+     ],
+     "s": "Suora lento"
+    }
+   ]
+  },
+  {
+   "to": "Dubaihin",
+   "a": "HEL",
+   "t": "kauko",
+   "p": 428,
+   "s": "1 vaihto",
+   "y": "Turkish Airlines",
+   "k": "Aavikkoa, rantoja ja maailman korkein rakennus.",
+   "j": "1.1. klo 15.22",
+   "d": [
+    {
+     "v": "1.–8.3.",
+     "p": 428,
+     "l": "https://www.aviasales.com/search/HEL0103DXB08031?t=TK18039021001803994200001415HELISTDXB18044742001804529400001040DXBISTHEL_8ae525779ca5ef26d77e55280b7d6fdb_37829&search_date=01012027&expected_price_uuid=01a2d0a2-cd94-8030-69e9-7dfbe350515b&static_fare_key=TY%7CP0%7CH1%7CL1_1_20%7CCH0%7CR0%7CTBC1&itinerary_key=FU3LLBaFRDmcLhSyNV1irA&expected_price_source=share&expected_price_currency=eur&expected_price=428",
+     "h": [
+      "2027-03-02",
+      "2027-03-08"
+     ],
+     "s": "1 vaihto"
+    }
+   ]
+  },
+  {
    "to": "Gran Canarialle",
    "a": "STO",
    "t": "ranta",
@@ -2168,164 +2252,6 @@
       "2027-09-16"
      ],
      "s": "Suora lento"
-    }
-   ]
-  },
-  {
-   "to": "Dubaihin",
-   "a": "HEL",
-   "t": "kauko",
-   "p": 428,
-   "s": "1 vaihto",
-   "y": "Turkish Airlines",
-   "k": "Aavikkoa, rantoja ja maailman korkein rakennus.",
-   "j": "1.1. klo 15.22",
-   "d": [
-    {
-     "v": "1.–8.3.",
-     "p": 428,
-     "l": "https://www.aviasales.com/search/HEL0103DXB08031?t=TK18039021001803994200001415HELISTDXB18044742001804529400001040DXBISTHEL_8ae525779ca5ef26d77e55280b7d6fdb_37829&search_date=01012027&expected_price_uuid=01a2d0a2-cd94-8030-69e9-7dfbe350515b&static_fare_key=TY%7CP0%7CH1%7CL1_1_20%7CCH0%7CR0%7CTBC1&itinerary_key=FU3LLBaFRDmcLhSyNV1irA&expected_price_source=share&expected_price_currency=eur&expected_price=428",
-     "h": [
-      "2027-03-02",
-      "2027-03-08"
-     ],
-     "s": "1 vaihto"
-    }
-   ]
-  },
-  {
-   "to": "Nizzaan",
-   "a": "STO",
-   "t": "ranta",
-   "p": 103,
-   "s": "Suora lento",
-   "y": "Norwegian",
-   "k": "Rantabulevardi, vanhakaupunki ja Rivieran kylät.",
-   "j": "1.1. klo 19.03",
-   "d": [
-    {
-     "v": "19.–23.1.",
-     "p": 103,
-     "l": "https://www.aviasales.com/search/STO1901NCE23011?t=D818003432001800354000000180ARNNCE18007008001800711300000175NCEARN_c4f2350a98854ec9edf99d656d3cf6f2_9134&search_date=01012027&expected_price_uuid=01a2d18d-84e0-8040-6575-b21baad72b67&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=h9V_QdaIf02fn_tphvagyg&expected_price_source=share&expected_price_currency=eur&expected_price=103",
-     "h": [
-      "2027-01-19",
-      "2027-01-23"
-     ],
-     "s": "Suora lento"
-    },
-    {
-     "v": "16.–23.1.",
-     "p": 105,
-     "l": "https://www.aviasales.com/search/STO1601NCE23011?t=D818000828001800093600000180ARNNCE18007008001800711300000175NCEARN_d7b2d8f4fd41c11c9d25961d0e180b0e_9276&search_date=01012027&expected_price_uuid=01a2d108-8a03-8030-2110-64a44a08ca1a&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=84665f_vvQT0V4vGNeUVgw&expected_price_source=share&expected_price_currency=eur&expected_price=105",
-     "h": [
-      "2027-01-16",
-      "2027-01-23"
-     ],
-     "s": "Suora lento"
-    },
-    {
-     "v": "2.–11.2.",
-     "p": 108,
-     "l": "https://www.aviasales.com/search/STO0202NCE11021?t=FR18015528001801563600000180ARNNCE18023541001802389500000590NCEFCOARN_dcb8d68caabdd13ee948cada927b7496_9448&search_date=27122026&expected_price_uuid=01a2b811-2962-8040-6676-862d80230b51&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=zhZJcIPquVSMdHmmqjwlGw&expected_price_source=share&expected_price_currency=eur&expected_price=108",
-     "h": [
-      "2027-02-02",
-      "2027-02-11"
-     ],
-     "s": "1 vaihto"
-    },
-    {
-     "v": "5.–17.4.",
-     "p": 114,
-     "l": "https://www.aviasales.com/search/STO0504NCE17041?t=D818069075001806918300000180ARNNCE18079602001807970700000175NCEARN_bccf026a6b290706c06f5d383df63565_10003&search_date=25122026&expected_price_uuid=01a2af7d-ab68-8040-6ba1-e03eff0af2fe&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=Hc_0ZVwg7hMNfNNrZ1u4Zw&expected_price_source=share&expected_price_currency=eur&expected_price=114",
-     "h": [
-      "2027-04-05",
-      "2027-04-17"
-     ],
-     "s": "Suora lento"
-    }
-   ]
-  },
-  {
-   "to": "Dubrovnikiin",
-   "a": "HEL",
-   "t": "ranta",
-   "p": 173,
-   "s": "Suora lento",
-   "y": "Ryanair",
-   "k": "Muurien ympäröimä vanhakaupunki ja kirkas Adrianmeri.",
-   "j": "1.1. klo 00.16",
-   "d": [
-    {
-     "v": "1.–22.7.",
-     "p": 173,
-     "l": "https://www.aviasales.com/search/HEL0107DBV22071?t=FR18144474001814454900000185HELDBV18162450001816259700000185DBVHEL_4eaac5c3337739c6aabcc284b5faf95d_15231&search_date=25122026&expected_price_uuid=01a2ae7d-9768-8031-2250-8a75fa045b9c&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=3-VEeVe0UNSWlMgF4UMq0w&expected_price_source=share&expected_price_currency=eur&expected_price=173",
-     "h": [
-      "2027-07-01",
-      "2027-07-22"
-     ],
-     "s": "Suora lento"
-    },
-    {
-     "v": "30.3.–4.4.",
-     "p": 247,
-     "l": "https://www.aviasales.com/search/HEL3003DBV04041?t=LH18063864001806401400000310HELMUCDBV18068535001806886200000485DBVFRAHEL_0eb8d5303eb1e91d65736d32c87d7e66_21588&search_date=27122026&expected_price_uuid=01a2b688-8712-8030-e7a3-3eaad84e0430&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=itIJX86heQZXnin5r0a8Aw&expected_price_source=share&expected_price_currency=eur&expected_price=247",
-     "h": [
-      "2027-03-30",
-      "2027-04-04"
-     ],
-     "s": "1 vaihto"
-    }
-   ]
-  },
-  {
-   "to": "Kapkaupunkiin",
-   "a": "STO",
-   "t": "kauko",
-   "p": 596,
-   "s": "1 vaihto",
-   "y": "Turkish Airlines",
-   "k": "Pöytävuori, viinitiloja ja kahden valtameren maisemat.",
-   "j": "30.12. klo 13.52",
-   "d": [
-    {
-     "v": "2.–24.2.",
-     "p": 596,
-     "l": "https://www.aviasales.com/search/STO0202CPT24021?t=TK18015921001801656300001010ARNISTCPT18034305001803489300001040CPTISTARN_3f9b5ea73f57ceccca1f57e37edd1e61_52165&search_date=27122026&expected_price_uuid=01a2b513-e15f-8040-2c92-2c58bbf44167&static_fare_key=TY%7CP0%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=DKlfNkkITEaWl5UOMghuZQ&expected_price_source=share&expected_price_currency=eur&expected_price=596",
-     "h": [
-      "2027-02-03",
-      "2027-02-24"
-     ],
-     "s": "1 vaihto"
-    },
-    {
-     "v": "12.–25.1.",
-     "p": 599,
-     "l": "https://www.aviasales.com/search/STO1201CPT25011?t=AF17997342001799821500001395ARNCDGCPT18008658001800920100000965CPTCDGARN_4922a6005c8900f343dece455dc2bd50_52574&search_date=25122026&expected_price_uuid=01a2ae3e-80f0-8040-67c3-327d2bf93af7&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=2yU0rGLKTHJECe80bRDDyw&expected_price_source=share&expected_price_currency=eur&expected_price=599",
-     "h": [
-      "2027-01-13",
-      "2027-01-25"
-     ],
-     "s": "1 vaihto"
-    },
-    {
-     "v": "14.4.–12.5.",
-     "p": 601,
-     "l": "https://www.aviasales.com/search/STO1404CPT12051?t=KL18076842001807737900000895ARNAMSCPT18101637001810237200001225CPTAMSARN_c4c3d6fe57c8543a0a16214194eec282_52801&search_date=25122026&expected_price_uuid=01a2af4c-5fb7-8040-67dd-64f18bd6d95f&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=V1xO8LJK_skb2YJJ9R7faw&expected_price_source=share&expected_price_currency=eur&expected_price=601",
-     "h": [
-      "2027-04-14",
-      "2027-05-12"
-     ],
-     "s": "1 vaihto"
-    },
-    {
-     "v": "9.–27.4.",
-     "p": 604,
-     "l": "https://www.aviasales.com/search/STO0904CPT27041?t=AF18072501001807307400000955ARNCDGCPT18088701001808954700001410CPTCDGARN_ac6c1afbe1489a2130c06d76abe0a974_52868&search_date=26122026&expected_price_uuid=01a2b405-64ca-8040-a474-22a604d88f45&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Z9XPtoI4Pbi7XLG2ZtY9Hg&expected_price_source=share&expected_price_currency=eur&expected_price=604",
-     "h": [
-      "2027-04-09",
-      "2027-04-27"
-     ],
-     "s": "1 vaihto"
     }
    ]
   },
@@ -2382,6 +2308,184 @@
    ]
   },
   {
+   "to": "Nizzaan",
+   "a": "STO",
+   "t": "ranta",
+   "p": 103,
+   "s": "Suora lento",
+   "y": "Norwegian",
+   "k": "Rantabulevardi, vanhakaupunki ja Rivieran kylät.",
+   "j": "1.1. klo 19.03",
+   "d": [
+    {
+     "v": "19.–23.1.",
+     "p": 103,
+     "l": "https://www.aviasales.com/search/STO1901NCE23011?t=D818003432001800354000000180ARNNCE18007008001800711300000175NCEARN_c4f2350a98854ec9edf99d656d3cf6f2_9134&search_date=01012027&expected_price_uuid=01a2d18d-84e0-8040-6575-b21baad72b67&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=h9V_QdaIf02fn_tphvagyg&expected_price_source=share&expected_price_currency=eur&expected_price=103",
+     "h": [
+      "2027-01-19",
+      "2027-01-23"
+     ],
+     "s": "Suora lento"
+    },
+    {
+     "v": "16.–23.1.",
+     "p": 105,
+     "l": "https://www.aviasales.com/search/STO1601NCE23011?t=D818000828001800093600000180ARNNCE18007008001800711300000175NCEARN_d7b2d8f4fd41c11c9d25961d0e180b0e_9276&search_date=01012027&expected_price_uuid=01a2d108-8a03-8030-2110-64a44a08ca1a&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=84665f_vvQT0V4vGNeUVgw&expected_price_source=share&expected_price_currency=eur&expected_price=105",
+     "h": [
+      "2027-01-16",
+      "2027-01-23"
+     ],
+     "s": "Suora lento"
+    },
+    {
+     "v": "2.–11.2.",
+     "p": 108,
+     "l": "https://www.aviasales.com/search/STO0202NCE11021?t=FR18015528001801563600000180ARNNCE18023541001802389500000590NCEFCOARN_dcb8d68caabdd13ee948cada927b7496_9448&search_date=27122026&expected_price_uuid=01a2b811-2962-8040-6676-862d80230b51&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=zhZJcIPquVSMdHmmqjwlGw&expected_price_source=share&expected_price_currency=eur&expected_price=108",
+     "h": [
+      "2027-02-02",
+      "2027-02-11"
+     ],
+     "s": "1 vaihto"
+    },
+    {
+     "v": "5.–17.4.",
+     "p": 114,
+     "l": "https://www.aviasales.com/search/STO0504NCE17041?t=D818069075001806918300000180ARNNCE18079602001807970700000175NCEARN_bccf026a6b290706c06f5d383df63565_10003&search_date=25122026&expected_price_uuid=01a2af7d-ab68-8040-6ba1-e03eff0af2fe&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=Hc_0ZVwg7hMNfNNrZ1u4Zw&expected_price_source=share&expected_price_currency=eur&expected_price=114",
+     "h": [
+      "2027-04-05",
+      "2027-04-17"
+     ],
+     "s": "Suora lento"
+    }
+   ]
+  },
+  {
+   "to": "Bangkokiin",
+   "a": "HEL",
+   "t": "kauko",
+   "p": 716,
+   "s": "1 vaihto",
+   "y": "Juneyao Air",
+   "k": "Katuruokaa, kultaisia temppeleitä ja lämpöä.",
+   "j": "30.12. klo 23.05",
+   "d": [
+    {
+     "v": "3.–11.6.",
+     "p": 716,
+     "l": "https://www.aviasales.com/search/HEL0306BKK11061?t=HO18120408001812109800000910HELPVGBKK18127191001812808800001735BKKPVGHEL_5b3076b1d9a51d56805ead34f1601fba_62708&search_date=26122026&expected_price_uuid=01a2b317-a3ae-8030-eb1c-a78177aeed42&static_fare_key=TY%7CP0%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=m7raNc3FAjowVNNwoZuP6w&expected_price_source=share&expected_price_currency=eur&expected_price=716",
+     "h": [
+      "2027-06-04",
+      "2027-06-11"
+     ],
+     "s": "1 vaihto"
+    },
+    {
+     "v": "30.1.–10.2.",
+     "p": 764,
+     "l": "https://www.aviasales.com/search/HEL3001BKK10021?t=QR18012990001801421400001740HELDOHBKK18022473001802330400001685BKKDOHHEL_78195a306219382222fdfb6d6d03bd27_66885&search_date=26122026&expected_price_uuid=01a2b26d-8e73-8031-6508-6841b366c68d&static_fare_key=TY%7CP1%7CH1%7CL1_1_25%7CCH0%7CR0%7CTBC1&itinerary_key=IUF8ygMzSLAiDZn79rsj_A&expected_price_source=share&expected_price_currency=eur&expected_price=764",
+     "h": [
+      "2027-01-31",
+      "2027-02-10"
+     ],
+     "s": "1 vaihto"
+    },
+    {
+     "v": "30.1.–11.2.",
+     "p": 764,
+     "l": "https://www.aviasales.com/search/HEL3001BKK11021?t=QR18012990001801421400001740HELDOHBKK18023337001802439300002060BKKDOHHEL_31fc2a13f8c9a7107191d9bc2a50402b_66885&search_date=26122026&expected_price_uuid=01a2b26d-8e73-8030-ec15-e58ab8a7c08a&static_fare_key=TY%7CP1%7CH1%7CL1_1_25%7CCH0%7CR0%7CTBC1&itinerary_key=w6GH1pa3sh9zFfKQEnAfcg&expected_price_source=share&expected_price_currency=eur&expected_price=764",
+     "h": [
+      "2027-01-31",
+      "2027-02-11"
+     ],
+     "s": "1 vaihto"
+    }
+   ]
+  },
+  {
+   "to": "Kapkaupunkiin",
+   "a": "STO",
+   "t": "kauko",
+   "p": 596,
+   "s": "1 vaihto",
+   "y": "Turkish Airlines",
+   "k": "Pöytävuori, viinitiloja ja kahden valtameren maisemat.",
+   "j": "30.12. klo 13.52",
+   "d": [
+    {
+     "v": "2.–24.2.",
+     "p": 596,
+     "l": "https://www.aviasales.com/search/STO0202CPT24021?t=TK18015921001801656300001010ARNISTCPT18034305001803489300001040CPTISTARN_3f9b5ea73f57ceccca1f57e37edd1e61_52165&search_date=27122026&expected_price_uuid=01a2b513-e15f-8040-2c92-2c58bbf44167&static_fare_key=TY%7CP0%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=DKlfNkkITEaWl5UOMghuZQ&expected_price_source=share&expected_price_currency=eur&expected_price=596",
+     "h": [
+      "2027-02-03",
+      "2027-02-24"
+     ],
+     "s": "1 vaihto"
+    },
+    {
+     "v": "14.4.–12.5.",
+     "p": 601,
+     "l": "https://www.aviasales.com/search/STO1404CPT12051?t=KL18076842001807737900000895ARNAMSCPT18101637001810237200001225CPTAMSARN_c4c3d6fe57c8543a0a16214194eec282_52801&search_date=25122026&expected_price_uuid=01a2af4c-5fb7-8040-67dd-64f18bd6d95f&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=V1xO8LJK_skb2YJJ9R7faw&expected_price_source=share&expected_price_currency=eur&expected_price=601",
+     "h": [
+      "2027-04-14",
+      "2027-05-12"
+     ],
+     "s": "1 vaihto"
+    },
+    {
+     "v": "9.–27.4.",
+     "p": 604,
+     "l": "https://www.aviasales.com/search/STO0904CPT27041?t=AF18072501001807307400000955ARNCDGCPT18088701001808954700001410CPTCDGARN_ac6c1afbe1489a2130c06d76abe0a974_52868&search_date=26122026&expected_price_uuid=01a2b405-64ca-8040-a474-22a604d88f45&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Z9XPtoI4Pbi7XLG2ZtY9Hg&expected_price_source=share&expected_price_currency=eur&expected_price=604",
+     "h": [
+      "2027-04-09",
+      "2027-04-27"
+     ],
+     "s": "1 vaihto"
+    },
+    {
+     "v": "5.4.–2.5.",
+     "p": 606,
+     "l": "https://www.aviasales.com/search/STO0504CPT02051?t=AF18069066001806960300000895ARNAMSCPT18093021001809386700001410CPTCDGARN_d671fd1e9642505cf581eb6e722ec44a_53094&search_date=26122026&expected_price_uuid=01a2afbf-9ff2-8040-29cb-a6ae80b0d423&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=1RjkzrIvVtIHmRR2L4OzHg&expected_price_source=share&expected_price_currency=eur&expected_price=606",
+     "h": [
+      "2027-04-05",
+      "2027-05-02"
+     ],
+     "s": "1 vaihto"
+    }
+   ]
+  },
+  {
+   "to": "Phuketiin",
+   "a": "HEL",
+   "t": "kauko",
+   "p": 755,
+   "s": "1 vaihto",
+   "y": "Juneyao Air",
+   "k": "Saarihyppelyä, rantoja ja thaimaalaista ruokaa.",
+   "j": "1.1. klo 22.58",
+   "d": [
+    {
+     "v": "10.–22.3.",
+     "p": 755,
+     "l": "https://www.aviasales.com/search/HEL1003HKT22031?t=HO18046968001804776900001035HELPVGHKT18057324001805806500001535HKTPVGHEL_14c3c0c6d73bac23dfd3227b36864be0_66823&search_date=01012027&expected_price_uuid=01a2d2ba-418d-8030-2ceb-74a4b242617a&static_fare_key=TY%7CP0%7CH1%7CL1_1_20%7CCH0%7CR0%7CTBC1&itinerary_key=hPvJDNmorpIPGQyNNkmkag&expected_price_source=share&expected_price_currency=eur&expected_price=755",
+     "h": [
+      "2027-03-11",
+      "2027-03-22"
+     ],
+     "s": "1 vaihto"
+    },
+    {
+     "v": "21.1.–12.2.",
+     "p": 767,
+     "l": "https://www.aviasales.com/search/HEL2101HKT12021?t=HO18005496001800629700001035HELPVGHKT18024687001802523300001210HKTPVGHEL_70e311107a0e5cc7400712d4351359cc_66873&search_date=29122026&expected_price_uuid=01a2c2dc-8b2c-8030-66fd-709c30b01142&static_fare_key=TY%7CP0%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=sJuUF0Onav9Sczk-eadWow&expected_price_source=share&expected_price_currency=eur&expected_price=767",
+     "h": [
+      "2027-01-22",
+      "2027-02-12"
+     ],
+     "s": "1 vaihto"
+    }
+   ]
+  },
+  {
    "to": "Phuketiin",
    "a": "STO",
    "t": "kauko",
@@ -2434,54 +2538,44 @@
    ]
   },
   {
-   "to": "Milanoon",
+   "to": "Teneriffalle",
    "a": "HEL",
-   "t": "kaupunki",
-   "p": 92,
-   "s": "Suora lento",
+   "t": "ranta",
+   "p": 188,
+   "s": "1 vaihto",
    "y": "Ryanair",
-   "k": "Muotia, aperitivoja ja mahtava tuomiokirkko. Lento saapuu Milanon Bergamon kentälle.",
-   "j": "1.1. klo 19.03",
+   "k": "Teiden tulivuori, vaellusreittejä ja rantoja läpi talven.",
+   "j": "30.12. klo 23.05",
    "d": [
     {
-     "v": "8.–18.2.",
-     "p": 92,
-     "l": "https://www.aviasales.com/search/HEL0802MIL18021?t=FR18020898001802097600000190HELBGY18029736001802988300000185BGYHEL_d1ea883681087623ec4f6b9f31bc10b9_8066&search_date=27122026&expected_price_uuid=01a2b76c-79db-8040-6b7b-06f5c1c834c8&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=6uh-7uFXgvuFmT2g2fN0IQ&expected_price_source=share&expected_price_currency=eur&expected_price=92",
+     "v": "25.1.–3.2.",
+     "p": 188,
+     "l": "https://www.aviasales.com/search/HEL2501TCI03021?t=FR18009087001800959700000970HELSTNTFS18016425001801689000000655TFSSTNHEL_458ef4572b8d3521bd436bbfcef9a19c_16623&search_date=30122026&expected_price_uuid=01a2c7a4-dc3c-8031-28aa-ddf228467df6&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=xfHbqgCk7Md782bMPABQ2w&expected_price_source=share&expected_price_currency=eur&expected_price=188",
      "h": [
-      "2027-02-08",
-      "2027-02-18"
-     ],
-     "s": "Suora lento"
-    },
-    {
-     "v": "8.–17.2.",
-     "p": 94,
-     "l": "https://www.aviasales.com/search/HEL0802MIL17021?t=FR18020898001802097600000190HELBGY18028521001802866800000185BGYHEL_639579f6f21bf3a1f1e689fbb52e77d6_8233&search_date=29122026&expected_price_uuid=01a2c2c6-272f-8040-2790-500b2a74bf90&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=NwtQVLEIH5eEJp-lTLVn0Q&expected_price_source=share&expected_price_currency=eur&expected_price=94",
-     "h": [
-      "2027-02-08",
-      "2027-02-17"
-     ],
-     "s": "Suora lento"
-    },
-    {
-     "v": "25.–27.1.",
-     "p": 130,
-     "l": "https://www.aviasales.com/search/HEL2501MIL27011?t=FR18008952001800913500000365HELARNBGY18010377001801052400000185BGYHEL_3ea103133235941e1cf6d887fdba0b3d_11495&search_date=01012027&expected_price_uuid=01a2d20f-028e-8030-608c-1e1d33d04ad5&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=DJJVLQAmPycGC_CPd_YUDQ&expected_price_source=share&expected_price_currency=eur&expected_price=130",
-     "h": [
-      "2027-01-25",
-      "2027-01-27"
+      "2027-01-26",
+      "2027-02-03"
      ],
      "s": "1 vaihto"
     },
     {
-     "v": "27.3.–1.4.",
-     "p": 134,
-     "l": "https://www.aviasales.com/search/HEL2703MIL01041?t=FR18061437001806151500000190HELBGY18066105001806624600000175BGYHEL_81107a2d32f877c75b6330a88583038d_11856&search_date=01012027&expected_price_uuid=01a2d1be-6b2a-8030-efb6-8c7b95464f69&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=hEQqzGZ1vzpAIYv-_OOzXA&expected_price_source=share&expected_price_currency=eur&expected_price=134",
+     "v": "9.–14.2.",
+     "p": 211,
+     "l": "https://www.aviasales.com/search/HEL0902TCI14021?t=FR18022086001802255400000900HELSTNTFS18026277001802693100000970TFSBGYHEL_1c589b2ca5fb2ed1a5847418d94815e2_18455&search_date=26122026&expected_price_uuid=01a2b44f-c85a-8030-68e7-fc1ed82cb5fe&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=RMn5r78NXL3srpZg-l-f7A&expected_price_source=share&expected_price_currency=eur&expected_price=211",
      "h": [
-      "2027-03-27",
-      "2027-04-01"
+      "2027-02-10",
+      "2027-02-14"
      ],
-     "s": "Suora lento"
+     "s": "1 vaihto"
+    },
+    {
+     "v": "1.–15.3.",
+     "p": 211,
+     "l": "https://www.aviasales.com/search/HEL0103TCI15031?t=FR18039327001803983700000970HELSTNTFS18051402001805212200001080TFSBGYHEL_2fbc7d1fdff8b80be62b5c3f8dd0bcac_18439&search_date=26122026&expected_price_uuid=01a2b3ea-aff2-8030-2ce8-4f8d276bf07d&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=KzvZ9COsNuXt7KLNn3IqTQ&expected_price_source=share&expected_price_currency=eur&expected_price=211",
+     "h": [
+      "2027-03-02",
+      "2027-03-15"
+     ],
+     "s": "1 vaihto"
     }
    ]
   },
@@ -2538,136 +2632,22 @@
    ]
   },
   {
-   "to": "Bangkokiin",
-   "a": "HEL",
-   "t": "kauko",
-   "p": 716,
-   "s": "1 vaihto",
-   "y": "Juneyao Air",
-   "k": "Katuruokaa, kultaisia temppeleitä ja lämpöä.",
-   "j": "30.12. klo 23.05",
-   "d": [
-    {
-     "v": "3.–11.6.",
-     "p": 716,
-     "l": "https://www.aviasales.com/search/HEL0306BKK11061?t=HO18120408001812109800000910HELPVGBKK18127191001812808800001735BKKPVGHEL_5b3076b1d9a51d56805ead34f1601fba_62708&search_date=26122026&expected_price_uuid=01a2b317-a3ae-8030-eb1c-a78177aeed42&static_fare_key=TY%7CP0%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=m7raNc3FAjowVNNwoZuP6w&expected_price_source=share&expected_price_currency=eur&expected_price=716",
-     "h": [
-      "2027-06-04",
-      "2027-06-11"
-     ],
-     "s": "1 vaihto"
-    },
-    {
-     "v": "30.1.–10.2.",
-     "p": 764,
-     "l": "https://www.aviasales.com/search/HEL3001BKK10021?t=QR18012990001801421400001740HELDOHBKK18022473001802330400001685BKKDOHHEL_78195a306219382222fdfb6d6d03bd27_66885&search_date=26122026&expected_price_uuid=01a2b26d-8e73-8031-6508-6841b366c68d&static_fare_key=TY%7CP1%7CH1%7CL1_1_25%7CCH0%7CR0%7CTBC1&itinerary_key=IUF8ygMzSLAiDZn79rsj_A&expected_price_source=share&expected_price_currency=eur&expected_price=764",
-     "h": [
-      "2027-01-31",
-      "2027-02-10"
-     ],
-     "s": "1 vaihto"
-    },
-    {
-     "v": "30.1.–11.2.",
-     "p": 764,
-     "l": "https://www.aviasales.com/search/HEL3001BKK11021?t=QR18012990001801421400001740HELDOHBKK18023337001802439300002060BKKDOHHEL_31fc2a13f8c9a7107191d9bc2a50402b_66885&search_date=26122026&expected_price_uuid=01a2b26d-8e73-8030-ec15-e58ab8a7c08a&static_fare_key=TY%7CP1%7CH1%7CL1_1_25%7CCH0%7CR0%7CTBC1&itinerary_key=w6GH1pa3sh9zFfKQEnAfcg&expected_price_source=share&expected_price_currency=eur&expected_price=764",
-     "h": [
-      "2027-01-31",
-      "2027-02-11"
-     ],
-     "s": "1 vaihto"
-    }
-   ]
-  },
-  {
-   "to": "Budapestiin",
-   "a": "TLL",
-   "t": "kaupunki",
-   "p": 49,
-   "s": "Suora lento",
-   "y": "Wizz Air",
-   "k": "Kylpylöitä, raunioravintoloita ja Tonavan maisemat.",
-   "j": "1.1. klo 00.16",
-   "d": [
-    {
-     "v": "9.–16.2.",
-     "p": 49,
-     "l": "https://www.aviasales.com/search/TLL0902BUD16021?t=W618022086001802213700000145TLLBUD18027990001802811300000145BUDTLL_86b7d63f1e67325f1ea5a064c533c066_4365&search_date=31122026&expected_price_uuid=01a2cdf1-9076-8040-2520-a843a234e4c4&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=krzI4KSHpCRgKPFTk2_lTQ&expected_price_source=share&expected_price_currency=eur&expected_price=49",
-     "h": [
-      "2027-02-09",
-      "2027-02-16"
-     ],
-     "s": "Suora lento"
-    },
-    {
-     "v": "14.–16.1.",
-     "p": 52,
-     "l": "https://www.aviasales.com/search/TLL1401BUD16011?t=W617999622001799967300000145TLLBUD18000795001800091800000145BUDTLL_6dd7d91463ce9fcdb741dc5682f4c61b_4531&search_date=30122026&expected_price_uuid=01a2c448-02a1-8030-a2fe-de521d6d12bd&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=pbBmbfGGB2F1l0_aDkAyHg&expected_price_source=share&expected_price_currency=eur&expected_price=52",
-     "h": [
-      "2027-01-14",
-      "2027-01-16"
-     ],
-     "s": "Suora lento"
-    },
-    {
-     "v": "12.–16.1.",
-     "p": 52,
-     "l": "https://www.aviasales.com/search/TLL1201BUD16011?t=W617997894001799794500000145TLLBUD18000795001800091800000145BUDTLL_299af4a04bf587dc77b4962866e6f7cb_4622&search_date=31122026&expected_price_uuid=01a2cc77-d18e-8040-a904-6952bd3ff672&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=p0_u7C3SU-PsKiaxuqXG0g&expected_price_source=share&expected_price_currency=eur&expected_price=52",
-     "h": [
-      "2027-01-12",
-      "2027-01-16"
-     ],
-     "s": "Suora lento"
-    },
-    {
-     "v": "14.–21.1.",
-     "p": 56,
-     "l": "https://www.aviasales.com/search/TLL1401BUD21011?t=W617999622001799967300000145TLLBUD18005526001800564900000145BUDTLL_e802ea95b02b0efa4b7a6f77d6ce0afe_4921&search_date=29122026&expected_price_uuid=01a2c1e6-1066-8030-a806-9f987b15a0c3&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=krzI4KSHpCRgKPFTk2_lTQ&expected_price_source=share&expected_price_currency=eur&expected_price=56",
-     "h": [
-      "2027-01-14",
-      "2027-01-21"
-     ],
-     "s": "Suora lento"
-    }
-   ]
-  },
-  {
-   "to": "Teneriffalle",
+   "to": "Sharm el-Sheikhiin",
    "a": "HEL",
    "t": "ranta",
-   "p": 188,
+   "p": 191,
    "s": "1 vaihto",
-   "y": "Ryanair",
-   "k": "Teiden tulivuori, vaellusreittejä ja rantoja läpi talven.",
-   "j": "30.12. klo 23.05",
+   "y": "Pegasus",
+   "k": "Punaisenmeren koralliriuttoja ja talviaurinkoa.",
+   "j": "1.1. klo 22.58",
    "d": [
     {
-     "v": "25.1.–3.2.",
-     "p": 188,
-     "l": "https://www.aviasales.com/search/HEL2501TCI03021?t=FR18009087001800959700000970HELSTNTFS18016425001801689000000655TFSSTNHEL_458ef4572b8d3521bd436bbfcef9a19c_16623&search_date=30122026&expected_price_uuid=01a2c7a4-dc3c-8031-28aa-ddf228467df6&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=xfHbqgCk7Md782bMPABQ2w&expected_price_source=share&expected_price_currency=eur&expected_price=188",
+     "v": "4.–13.2.",
+     "p": 191,
+     "l": "https://www.aviasales.com/search/HEL0402SSH13021?t=PC18017661001801796700000510HELSAWSSH18024921001802526300000570SSHSAWHEL_a9db78f411a390dbb1d6b86111c5fb56_16613&search_date=30122026&expected_price_uuid=01a2c653-ae2c-8031-6688-7eccc97dcdc8&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=8qXuwDANQe5hGyIed4n7yA&expected_price_source=share&expected_price_currency=eur&expected_price=191",
      "h": [
-      "2027-01-26",
-      "2027-02-03"
-     ],
-     "s": "1 vaihto"
-    },
-    {
-     "v": "9.–14.2.",
-     "p": 211,
-     "l": "https://www.aviasales.com/search/HEL0902TCI14021?t=FR18022086001802255400000900HELSTNTFS18026277001802693100000970TFSBGYHEL_1c589b2ca5fb2ed1a5847418d94815e2_18455&search_date=26122026&expected_price_uuid=01a2b44f-c85a-8030-68e7-fc1ed82cb5fe&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=RMn5r78NXL3srpZg-l-f7A&expected_price_source=share&expected_price_currency=eur&expected_price=211",
-     "h": [
-      "2027-02-10",
-      "2027-02-14"
-     ],
-     "s": "1 vaihto"
-    },
-    {
-     "v": "1.–15.3.",
-     "p": 211,
-     "l": "https://www.aviasales.com/search/HEL0103TCI15031?t=FR18039327001803983700000970HELSTNTFS18051402001805212200001080TFSBGYHEL_2fbc7d1fdff8b80be62b5c3f8dd0bcac_18439&search_date=26122026&expected_price_uuid=01a2b3ea-aff2-8030-2ce8-4f8d276bf07d&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=KzvZ9COsNuXt7KLNn3IqTQ&expected_price_source=share&expected_price_currency=eur&expected_price=211",
-     "h": [
-      "2027-03-02",
-      "2027-03-15"
+      "2027-02-04",
+      "2027-02-13"
      ],
      "s": "1 vaihto"
     }
@@ -2726,80 +2706,6 @@
    ]
   },
   {
-   "to": "Phuketiin",
-   "a": "HEL",
-   "t": "kauko",
-   "p": 767,
-   "s": "1 vaihto",
-   "y": "Juneyao Air",
-   "k": "Saarihyppelyä, rantoja ja thaimaalaista ruokaa.",
-   "j": "30.12. klo 23.05",
-   "d": [
-    {
-     "v": "21.1.–12.2.",
-     "p": 767,
-     "l": "https://www.aviasales.com/search/HEL2101HKT12021?t=HO18005496001800629700001035HELPVGHKT18024687001802523300001210HKTPVGHEL_70e311107a0e5cc7400712d4351359cc_66873&search_date=29122026&expected_price_uuid=01a2c2dc-8b2c-8030-66fd-709c30b01142&static_fare_key=TY%7CP0%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=sJuUF0Onav9Sczk-eadWow&expected_price_source=share&expected_price_currency=eur&expected_price=767",
-     "h": [
-      "2027-01-22",
-      "2027-02-12"
-     ],
-     "s": "1 vaihto"
-    }
-   ]
-  },
-  {
-   "to": "Vilnaan",
-   "a": "TLL",
-   "t": "kaupunki",
-   "p": 33,
-   "s": "Suora lento",
-   "y": "Wizz Air",
-   "k": "Barokkikirkkoja ja rento Užupisin taiteilijakortteli.",
-   "j": "1.1. klo 19.03",
-   "d": [
-    {
-     "v": "27.2.–6.3.",
-     "p": 33,
-     "l": "https://www.aviasales.com/search/TLL2702VNO06031?t=W618037416001803746100000075TLLVNO18043395001804344300000080VNOTLL_781c85297e084a3eed50e64078b736ba_2894&search_date=31122026&expected_price_uuid=01a2ca39-b507-8030-67e8-11ef3f0514e8&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=4-NQbV6wYVeuaDT5W50WwQ&expected_price_source=share&expected_price_currency=eur&expected_price=33",
-     "h": [
-      "2027-02-27",
-      "2027-03-06"
-     ],
-     "s": "Suora lento"
-    },
-    {
-     "v": "22.–30.1.",
-     "p": 34,
-     "l": "https://www.aviasales.com/search/TLL2201VNO30011?t=W618006054001800609900000075TLLVNO18013155001801320300000080VNOTLL_289b72649c93e0d71eb037472dfe0910_2928&search_date=29122026&expected_price_uuid=01a2c3f3-aad9-8040-6ee2-fc4345050e79&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=CLsNHVEJa1fTtKMPERsfIw&expected_price_source=share&expected_price_currency=eur&expected_price=34",
-     "h": [
-      "2027-01-22",
-      "2027-01-30"
-     ],
-     "s": "Suora lento"
-    },
-    {
-     "v": "29.1.–1.2.",
-     "p": 34,
-     "l": "https://www.aviasales.com/search/TLL2901VNO01021?t=W618012102001801214700000075TLLVNO18014625001801467300000080VNOTLL_61ba4e2084f624a6fb8c2bfb65b9bf61_3029&search_date=01012027&expected_price_uuid=01a2d1d2-0c3c-8030-e974-766ddd508751&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=0GxoXERJx9ec3cBv678NJA&expected_price_source=share&expected_price_currency=eur&expected_price=34",
-     "h": [
-      "2027-01-29",
-      "2027-02-01"
-     ],
-     "s": "Suora lento"
-    },
-    {
-     "v": "4.–8.2.",
-     "p": 34,
-     "l": "https://www.aviasales.com/search/TLL0402VNO08021?t=W618017484001801752900000075TLLVNO18020673001802072100000080VNOTLL_c2d15019d7ccccf6b6fbe826982c7bc0_2996&search_date=01012027&expected_price_uuid=01a2d232-98c4-8040-afcc-4c385edf486e&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=gOCjkBNQb5olMot7XozJHw&expected_price_source=share&expected_price_currency=eur&expected_price=34",
-     "h": [
-      "2027-02-04",
-      "2027-02-08"
-     ],
-     "s": "Suora lento"
-    }
-   ]
-  },
-  {
    "to": "Osloon",
    "a": "HEL",
    "t": "kaupunki",
@@ -2846,6 +2752,110 @@
      "h": [
       "2027-03-11",
       "2027-03-17"
+     ],
+     "s": "Suora lento"
+    }
+   ]
+  },
+  {
+   "to": "Vilnaan",
+   "a": "TLL",
+   "t": "kaupunki",
+   "p": 33,
+   "s": "Suora lento",
+   "y": "Wizz Air",
+   "k": "Barokkikirkkoja ja rento Užupisin taiteilijakortteli.",
+   "j": "1.1. klo 19.03",
+   "d": [
+    {
+     "v": "27.2.–6.3.",
+     "p": 33,
+     "l": "https://www.aviasales.com/search/TLL2702VNO06031?t=W618037416001803746100000075TLLVNO18043395001804344300000080VNOTLL_781c85297e084a3eed50e64078b736ba_2894&search_date=31122026&expected_price_uuid=01a2ca39-b507-8030-67e8-11ef3f0514e8&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=4-NQbV6wYVeuaDT5W50WwQ&expected_price_source=share&expected_price_currency=eur&expected_price=33",
+     "h": [
+      "2027-02-27",
+      "2027-03-06"
+     ],
+     "s": "Suora lento"
+    },
+    {
+     "v": "29.1.–1.2.",
+     "p": 34,
+     "l": "https://www.aviasales.com/search/TLL2901VNO01021?t=W618012102001801214700000075TLLVNO18014625001801467300000080VNOTLL_61ba4e2084f624a6fb8c2bfb65b9bf61_3029&search_date=01012027&expected_price_uuid=01a2d1d2-0c3c-8030-e974-766ddd508751&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=0GxoXERJx9ec3cBv678NJA&expected_price_source=share&expected_price_currency=eur&expected_price=34",
+     "h": [
+      "2027-01-29",
+      "2027-02-01"
+     ],
+     "s": "Suora lento"
+    },
+    {
+     "v": "4.–8.2.",
+     "p": 34,
+     "l": "https://www.aviasales.com/search/TLL0402VNO08021?t=W618017484001801752900000075TLLVNO18020673001802072100000080VNOTLL_c2d15019d7ccccf6b6fbe826982c7bc0_2996&search_date=01012027&expected_price_uuid=01a2d232-98c4-8040-afcc-4c385edf486e&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=gOCjkBNQb5olMot7XozJHw&expected_price_source=share&expected_price_currency=eur&expected_price=34",
+     "h": [
+      "2027-02-04",
+      "2027-02-08"
+     ],
+     "s": "Suora lento"
+    },
+    {
+     "v": "19.–21.2.",
+     "p": 34,
+     "l": "https://www.aviasales.com/search/TLL1902VNO21021?t=W618030246001803029100000075TLLVNO18032103001803215100000080VNOTLL_45a1dc94c6ec194d1506092d58c90deb_3026&search_date=01012027&expected_price_uuid=01a2d2bd-b413-8030-2ff5-6676149831fb&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=XQ-5vezwFZoAN3Fd4hs8dg&expected_price_source=share&expected_price_currency=eur&expected_price=34",
+     "h": [
+      "2027-02-19",
+      "2027-02-21"
+     ],
+     "s": "Suora lento"
+    }
+   ]
+  },
+  {
+   "to": "Istanbuliin",
+   "a": "HEL",
+   "t": "kaupunki",
+   "p": 153,
+   "s": "Suora lento",
+   "y": "Pegasus",
+   "k": "Basaareja, moskeijoita ja lauttoja kahden maanosan välillä.",
+   "j": "31.12. klo 22.50",
+   "d": [
+    {
+     "v": "24.1.–2.2.",
+     "p": 153,
+     "l": "https://www.aviasales.com/search/HEL2401IST02021?t=PC18008028001800820200000230HELSAW18015645001801574100000220SAWHEL_17b375f517516c4f080aff62faa00eec_13299&search_date=30122026&expected_price_uuid=01a2c49f-1563-8030-699b-44e0c329219b&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=1BYENg4Q-UVvKaCe9Hq8Cg&expected_price_source=share&expected_price_currency=eur&expected_price=153",
+     "h": [
+      "2027-01-24",
+      "2027-02-02"
+     ],
+     "s": "Suora lento"
+    },
+    {
+     "v": "28.1.–2.2.",
+     "p": 168,
+     "l": "https://www.aviasales.com/search/HEL2801IST02021?t=PC18011613001801178700000230HELSAW18015645001801574100000220SAWHEL_d3e185c85375c57cd88bee4ab2d8eb11_14578&search_date=30122026&expected_price_uuid=01a2c5c3-6436-8040-addc-e30a7cd80c4d&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=M9oSEcEkMRH80TtwT7frSA&expected_price_source=share&expected_price_currency=eur&expected_price=168",
+     "h": [
+      "2027-01-28",
+      "2027-02-02"
+     ],
+     "s": "Suora lento"
+    },
+    {
+     "v": "27.1.–2.2.",
+     "p": 173,
+     "l": "https://www.aviasales.com/search/HEL2701IST02021?t=LH18010335001801073400000605HELFRAIST18015951001801617900000440ISTFRAHEL_07d086f1dc11e7626e159ff94830f461_15046&search_date=30122026&expected_price_uuid=01a2c69f-89a8-8031-2f27-f0b7bb495011&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=MRc4Rs3EGjq9-g2Uh9hG3g&expected_price_source=share&expected_price_currency=eur&expected_price=173",
+     "h": [
+      "2027-01-27",
+      "2027-02-02"
+     ],
+     "s": "1 vaihto"
+    },
+    {
+     "v": "26.–29.4.",
+     "p": 182,
+     "l": "https://www.aviasales.com/search/HEL2604IST29041?t=PC18087543001808767200000215HELSAW18089964001809009600000220SAWHEL_bc7af8d3034a7abcbce2a9cd08fc5859_15954&search_date=26122026&expected_price_uuid=01a2b475-afa2-8030-a05a-f390688ca678&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=pQEw86A-upQUvfaxreVsuA&expected_price_source=share&expected_price_currency=eur&expected_price=182",
+     "h": [
+      "2027-04-26",
+      "2027-04-29"
      ],
      "s": "Suora lento"
     }
@@ -2904,24 +2914,34 @@
    ]
   },
   {
-   "to": "Pristinaan",
+   "to": "Pariisiin",
    "a": "HEL",
    "t": "kaupunki",
-   "p": 152,
-   "s": "Suora lento",
-   "y": "Norwegian",
-   "k": "Kahvilakulttuuria ja edullisia ravintoloita Kosovon pääkaupungissa.",
-   "j": "1.1. klo 00.16",
+   "p": 198,
+   "s": "1 vaihto",
+   "y": "Finnair",
+   "k": "Leipomoita, bulevardeja ja museoita koko viikonlopuksi.",
+   "j": "1.1. klo 19.03",
    "d": [
     {
-     "v": "17.–27.2.",
-     "p": 152,
-     "l": "https://www.aviasales.com/search/HEL1702PRN27021?t=D818028527001802861400000205HELPRN18037635001803779100000200PRNHEL_be2de1836eee5eeca32c74174122ddc4_13327&search_date=25122026&expected_price_uuid=01a2ae73-22cb-8030-ef51-1bca606706f9&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=iervX3vOpDhRjRmT3B6sWg&expected_price_source=share&expected_price_currency=eur&expected_price=152",
+     "v": "9.–15.4.",
+     "p": 198,
+     "l": "https://www.aviasales.com/search/HEL0904PAR15041?t=AY18072561001807263600000185HELCDG18077847001807820700000540CDGARNHEL_3f126c19e950a4c7191e784902727c1e_17303&search_date=28122026&expected_price_uuid=01a2bda1-4505-8030-a871-db36dbd4cd93&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=uI6h9XGXwvyt7xdse4RL2g&expected_price_source=share&expected_price_currency=eur&expected_price=198",
      "h": [
-      "2027-02-17",
-      "2027-02-27"
+      "2027-04-09",
+      "2027-04-15"
      ],
-     "s": "Suora lento"
+     "s": "1 vaihto"
+    },
+    {
+     "v": "9.–11.4.",
+     "p": 198,
+     "l": "https://www.aviasales.com/search/HEL0904PAR11041?t=AY18072561001807263600000185HELCDG18074391001807461900000320CDGARNHEL_6c30b91de60c6979f3bbd296a413eebf_17492&search_date=28122026&expected_price_uuid=01a2bc8a-015a-8030-2ee4-328cdc5e1072&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=BS-eCX4BR3Tw1xifgDt_gQ&expected_price_source=share&expected_price_currency=eur&expected_price=198",
+     "h": [
+      "2027-04-09",
+      "2027-04-11"
+     ],
+     "s": "1 vaihto"
     }
    ]
   },
@@ -2948,54 +2968,34 @@
    ]
   },
   {
-   "to": "Istanbuliin",
+   "to": "Ateenaan",
    "a": "HEL",
    "t": "kaupunki",
-   "p": 153,
-   "s": "Suora lento",
-   "y": "Pegasus",
-   "k": "Basaareja, moskeijoita ja lauttoja kahden maanosan välillä.",
+   "p": 159,
+   "s": "1 vaihto",
+   "y": "KLM",
+   "k": "Akropolis, tavernoja ja lautat saarille.",
    "j": "31.12. klo 22.50",
    "d": [
     {
-     "v": "24.1.–2.2.",
-     "p": 153,
-     "l": "https://www.aviasales.com/search/HEL2401IST02021?t=PC18008028001800820200000230HELSAW18015645001801574100000220SAWHEL_17b375f517516c4f080aff62faa00eec_13299&search_date=30122026&expected_price_uuid=01a2c49f-1563-8030-699b-44e0c329219b&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=1BYENg4Q-UVvKaCe9Hq8Cg&expected_price_source=share&expected_price_currency=eur&expected_price=153",
+     "v": "26.1.–2.2.",
+     "p": 159,
+     "l": "https://www.aviasales.com/search/HEL2601ATH02021?t=KL18009876001801012800000420HELAMSATH18015891001801614000000415ATHAMSHEL_9e8fccfc2fa8c6022ad5f30cdd0c9c69_13953&search_date=30122026&expected_price_uuid=01a2c8f9-aea8-8040-2c85-2a5c8b90fbf4&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=d4-iH7kpzMLKn9IMm-Y10Q&expected_price_source=share&expected_price_currency=eur&expected_price=159",
      "h": [
-      "2027-01-24",
-      "2027-02-02"
-     ],
-     "s": "Suora lento"
-    },
-    {
-     "v": "28.1.–2.2.",
-     "p": 168,
-     "l": "https://www.aviasales.com/search/HEL2801IST02021?t=PC18011613001801178700000230HELSAW18015645001801574100000220SAWHEL_d3e185c85375c57cd88bee4ab2d8eb11_14578&search_date=30122026&expected_price_uuid=01a2c5c3-6436-8040-addc-e30a7cd80c4d&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=M9oSEcEkMRH80TtwT7frSA&expected_price_source=share&expected_price_currency=eur&expected_price=168",
-     "h": [
-      "2027-01-28",
-      "2027-02-02"
-     ],
-     "s": "Suora lento"
-    },
-    {
-     "v": "27.1.–2.2.",
-     "p": 173,
-     "l": "https://www.aviasales.com/search/HEL2701IST02021?t=LH18010335001801073400000605HELFRAIST18015951001801617900000440ISTFRAHEL_07d086f1dc11e7626e159ff94830f461_15046&search_date=30122026&expected_price_uuid=01a2c69f-89a8-8031-2f27-f0b7bb495011&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=MRc4Rs3EGjq9-g2Uh9hG3g&expected_price_source=share&expected_price_currency=eur&expected_price=173",
-     "h": [
-      "2027-01-27",
+      "2027-01-26",
       "2027-02-02"
      ],
      "s": "1 vaihto"
     },
     {
-     "v": "26.–29.4.",
-     "p": 182,
-     "l": "https://www.aviasales.com/search/HEL2604IST29041?t=PC18087543001808767200000215HELSAW18089964001809009600000220SAWHEL_bc7af8d3034a7abcbce2a9cd08fc5859_15954&search_date=26122026&expected_price_uuid=01a2b475-afa2-8030-a05a-f390688ca678&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=pQEw86A-upQUvfaxreVsuA&expected_price_source=share&expected_price_currency=eur&expected_price=182",
+     "v": "5.–15.7.",
+     "p": 190,
+     "l": "https://www.aviasales.com/search/HEL0507ATH15071?t=JU18148248001814844000000320HELBEGATH18156255001815645300000330ATHBEGHEL_89ef3ea05eead93925693fc6e35ae4f6_16667&search_date=31122026&expected_price_uuid=01a2cac4-6ccd-8031-6c10-7421317505ba&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=gyJT5HqibuZZske3JARqpg&expected_price_source=share&expected_price_currency=eur&expected_price=190",
      "h": [
-      "2027-04-26",
-      "2027-04-29"
+      "2027-07-05",
+      "2027-07-15"
      ],
-     "s": "Suora lento"
+     "s": "1 vaihto"
     }
    ]
   },
@@ -3052,32 +3052,42 @@
    ]
   },
   {
-   "to": "Pariisiin",
+   "to": "Bukarestiin",
    "a": "HEL",
    "t": "kaupunki",
-   "p": 198,
-   "s": "1 vaihto",
-   "y": "Finnair",
-   "k": "Leipomoita, bulevardeja ja museoita koko viikonlopuksi.",
-   "j": "1.1. klo 19.03",
+   "p": 142,
+   "s": "Suora lento",
+   "y": "Norwegian",
+   "k": "Belle époque -taloja, puistoja ja jättimäinen parlamenttitalo.",
+   "j": "30.12. klo 13.50",
    "d": [
     {
-     "v": "9.–15.4.",
-     "p": 198,
-     "l": "https://www.aviasales.com/search/HEL0904PAR15041?t=AY18072561001807263600000185HELCDG18077847001807820700000540CDGARNHEL_3f126c19e950a4c7191e784902727c1e_17303&search_date=28122026&expected_price_uuid=01a2bda1-4505-8030-a871-db36dbd4cd93&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=uI6h9XGXwvyt7xdse4RL2g&expected_price_source=share&expected_price_currency=eur&expected_price=198",
+     "v": "18.–25.3.",
+     "p": 142,
+     "l": "https://www.aviasales.com/search/HEL1803BUH25031?t=D818053940001805403600000160HELOTP18060108001806020400000160OTPHEL_cb66120ee3423a4bd7a52bfc17ea2053_12458&search_date=28122026&expected_price_uuid=01a2bd36-f52a-8031-2f30-bbadbdf78287&static_fare_key=TY%7CP1_JW%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=SIfTQybZ81MrtBj4d0O1rQ&expected_price_source=share&expected_price_currency=eur&expected_price=142",
      "h": [
-      "2027-04-09",
-      "2027-04-15"
+      "2027-03-18",
+      "2027-03-25"
+     ],
+     "s": "Suora lento"
+    },
+    {
+     "v": "19.–22.7.",
+     "p": 172,
+     "l": "https://www.aviasales.com/search/HEL1907BUH22071?t=JU18160182001816027800000160HELOTP18162306001816250100000325OTPBEGHEL_19ed18dfbad33ddbbdbf1b145393f240_15202&search_date=01012027&expected_price_uuid=01a2d06f-ecc8-8040-291c-2c6df0fd356b&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=cYs3Evl5vt14ybbc11koVA&expected_price_source=share&expected_price_currency=eur&expected_price=172",
+     "h": [
+      "2027-07-19",
+      "2027-07-22"
      ],
      "s": "1 vaihto"
     },
     {
-     "v": "9.–11.4.",
-     "p": 198,
-     "l": "https://www.aviasales.com/search/HEL0904PAR11041?t=AY18072561001807263600000185HELCDG18074391001807461900000320CDGARNHEL_6c30b91de60c6979f3bbd296a413eebf_17492&search_date=28122026&expected_price_uuid=01a2bc8a-015a-8030-2ee4-328cdc5e1072&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=BS-eCX4BR3Tw1xifgDt_gQ&expected_price_source=share&expected_price_currency=eur&expected_price=198",
+     "v": "17.–20.8.",
+     "p": 195,
+     "l": "https://www.aviasales.com/search/HEL1708BUH20081?t=W418185172001818548400000520HELARNBBU18187950001818804600000160OTPHEL_652cb7d02786862df1bd73e60e760a43_17251&search_date=01012027&expected_price_uuid=01a2d2e7-dccd-8040-65e4-ecb46076a128&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=f_oKHzzmLHquFH7P8e174g&expected_price_source=share&expected_price_currency=eur&expected_price=195",
      "h": [
-      "2027-04-09",
-      "2027-04-11"
+      "2027-08-17",
+      "2027-08-20"
      ],
      "s": "1 vaihto"
     }
@@ -3136,34 +3146,54 @@
    ]
   },
   {
-   "to": "Ateenaan",
+   "to": "Belgradiin",
    "a": "HEL",
    "t": "kaupunki",
-   "p": 159,
-   "s": "1 vaihto",
-   "y": "KLM",
-   "k": "Akropolis, tavernoja ja lautat saarille.",
-   "j": "31.12. klo 22.50",
+   "p": 157,
+   "s": "Suora lento",
+   "y": "Air Serbia",
+   "k": "Linnoitus kahden joen kohdassa ja eloisia iltoja.",
+   "j": "1.1. klo 00.16",
    "d": [
     {
-     "v": "26.1.–2.2.",
-     "p": 159,
-     "l": "https://www.aviasales.com/search/HEL2601ATH02021?t=KL18009876001801012800000420HELAMSATH18015891001801614000000415ATHAMSHEL_9e8fccfc2fa8c6022ad5f30cdd0c9c69_13953&search_date=30122026&expected_price_uuid=01a2c8f9-aea8-8040-2c85-2a5c8b90fbf4&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=d4-iH7kpzMLKn9IMm-Y10Q&expected_price_source=share&expected_price_currency=eur&expected_price=159",
+     "v": "13.–16.9.",
+     "p": 157,
+     "l": "https://www.aviasales.com/search/HEL1309BEG16091?t=JU18208728001820878800000160HELBEG18210750001821088500000165BEGHEL_9a9e217e28ea10659ca11cc0d581e178_13863&search_date=01012027&expected_price_uuid=01a2d2f1-8b67-8040-63cc-59c73add19bf&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=O9-YXp6l-PNEQ5ma7z9RDw&expected_price_source=share&expected_price_currency=eur&expected_price=157",
      "h": [
-      "2027-01-26",
-      "2027-02-02"
+      "2027-09-13",
+      "2027-09-16"
      ],
-     "s": "1 vaihto"
+     "s": "Suora lento"
     },
     {
-     "v": "5.–15.7.",
-     "p": 190,
-     "l": "https://www.aviasales.com/search/HEL0507ATH15071?t=JU18148248001814844000000320HELBEGATH18156255001815645300000330ATHBEGHEL_89ef3ea05eead93925693fc6e35ae4f6_16667&search_date=31122026&expected_price_uuid=01a2cac4-6ccd-8031-6c10-7421317505ba&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=gyJT5HqibuZZske3JARqpg&expected_price_source=share&expected_price_currency=eur&expected_price=190",
+     "v": "16.–19.9.",
+     "p": 157,
+     "l": "https://www.aviasales.com/search/HEL1609BEG19091?t=JU18210912001821097200000160HELBEG18213747001821388200000165BEGHEL_20f39201eab898e1ad8d2ac733c4b5ff_13765&search_date=27122026&expected_price_uuid=01a2b764-6d61-8030-aecf-83a6287b26b2&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=bLD5MmqfgoQuIp8vECk53A&expected_price_source=share&expected_price_currency=eur&expected_price=157",
      "h": [
-      "2027-07-05",
-      "2027-07-15"
+      "2027-09-16",
+      "2027-09-19"
      ],
-     "s": "1 vaihto"
+     "s": "Suora lento"
+    },
+    {
+     "v": "3.–6.6.",
+     "p": 170,
+     "l": "https://www.aviasales.com/search/HEL0306BEG06061?t=JU18120192001812025200000160HELBEG18123027001812316200000165BEGHEL_05456144716d4e8e90e83110721a29f6_15046&search_date=31122026&expected_price_uuid=01a2ccfb-9696-8030-ece3-7a19433c851d&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=bLD5MmqfgoQuIp8vECk53A&expected_price_source=share&expected_price_currency=eur&expected_price=170",
+     "h": [
+      "2027-06-03",
+      "2027-06-06"
+     ],
+     "s": "Suora lento"
+    },
+    {
+     "v": "31.5.–7.6.",
+     "p": 171,
+     "l": "https://www.aviasales.com/search/HEL3105BEG07061?t=JU18118008001811806800000160HELBEG18123891001812402600000165BEGHEL_5bab5fc4ca6b37fd9f3b71e39c8b3a12_15050&search_date=28122026&expected_price_uuid=01a2bc90-a0bb-8030-e60a-0aef6453bd39&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=u96S24FAqSdAeGxV2IMSZA&expected_price_source=share&expected_price_currency=eur&expected_price=171",
+     "h": [
+      "2027-05-31",
+      "2027-06-07"
+     ],
+     "s": "Suora lento"
     }
    ]
   },
@@ -3214,164 +3244,6 @@
      "h": [
       "2027-03-14",
       "2027-03-22"
-     ],
-     "s": "1 vaihto"
-    }
-   ]
-  },
-  {
-   "to": "Bukarestiin",
-   "a": "HEL",
-   "t": "kaupunki",
-   "p": 142,
-   "s": "Suora lento",
-   "y": "Norwegian",
-   "k": "Belle époque -taloja, puistoja ja jättimäinen parlamenttitalo.",
-   "j": "30.12. klo 13.50",
-   "d": [
-    {
-     "v": "18.–25.3.",
-     "p": 142,
-     "l": "https://www.aviasales.com/search/HEL1803BUH25031?t=D818053940001805403600000160HELOTP18060108001806020400000160OTPHEL_cb66120ee3423a4bd7a52bfc17ea2053_12458&search_date=28122026&expected_price_uuid=01a2bd36-f52a-8031-2f30-bbadbdf78287&static_fare_key=TY%7CP1_JW%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=SIfTQybZ81MrtBj4d0O1rQ&expected_price_source=share&expected_price_currency=eur&expected_price=142",
-     "h": [
-      "2027-03-18",
-      "2027-03-25"
-     ],
-     "s": "Suora lento"
-    },
-    {
-     "v": "19.–22.7.",
-     "p": 172,
-     "l": "https://www.aviasales.com/search/HEL1907BUH22071?t=JU18160182001816027800000160HELOTP18162306001816250100000325OTPBEGHEL_19ed18dfbad33ddbbdbf1b145393f240_15202&search_date=01012027&expected_price_uuid=01a2d06f-ecc8-8040-291c-2c6df0fd356b&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=cYs3Evl5vt14ybbc11koVA&expected_price_source=share&expected_price_currency=eur&expected_price=172",
-     "h": [
-      "2027-07-19",
-      "2027-07-22"
-     ],
-     "s": "1 vaihto"
-    }
-   ]
-  },
-  {
-   "to": "New Yorkiin",
-   "a": "STO",
-   "t": "kauko",
-   "p": 408,
-   "s": "1 vaihto",
-   "y": "Icelandair",
-   "k": "Museoita, puistoja ja kortteleita, jotka tunnistaa elokuvista.",
-   "j": "31.12. klo 22.50",
-   "d": [
-    {
-     "v": "26.1.–8.2.",
-     "p": 408,
-     "l": "https://www.aviasales.com/search/STO2601NYC08021?t=FI18009675001800987900000700ARNKEFEWR18021147001802173500000620JFKKEFARN_9606a9fcbcb4cebaf4e168a1b5e047f4_35869&search_date=25122026&expected_price_uuid=01a2ae5d-61c9-8040-2f79-0dc456a8e695&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=NQWyTnw8Jj8UMGO3iB3eDg&expected_price_source=share&expected_price_currency=eur&expected_price=408",
-     "h": [
-      "2027-01-26",
-      "2027-02-08"
-     ],
-     "s": "1 vaihto"
-    },
-    {
-     "v": "27.1.–8.2.",
-     "p": 408,
-     "l": "https://www.aviasales.com/search/STO2701NYC08021?t=FI18010539001801074300000700ARNKEFEWR18021147001802173500000620JFKKEFARN_667fc8faaa97e384559bf25baf72b61d_35869&search_date=25122026&expected_price_uuid=01a2ae5d-6a97-8040-2350-496b6a795808&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=0Rtq5kVaPlcIJHBqaKbkIQ&expected_price_source=share&expected_price_currency=eur&expected_price=408",
-     "h": [
-      "2027-01-27",
-      "2027-02-08"
-     ],
-     "s": "1 vaihto"
-    },
-    {
-     "v": "13.4.–11.5.",
-     "p": 415,
-     "l": "https://www.aviasales.com/search/STO1304NYC11051?t=FI18076239001807643700000690ARNKEFEWR18100674001810138200000820JFKKEFARN_9314dfa24ba22093c682eeaada10dcab_36359&search_date=26122026&expected_price_uuid=01a2afb7-9072-8040-26bb-c7a134f44bf3&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=alesacmtOjGK6F9Ek45piQ&expected_price_source=share&expected_price_currency=eur&expected_price=415",
-     "h": [
-      "2027-04-13",
-      "2027-05-11"
-     ],
-     "s": "1 vaihto"
-    },
-    {
-     "v": "22.4.–20.5.",
-     "p": 415,
-     "l": "https://www.aviasales.com/search/STO2204NYC20051?t=FI18084015001808421300000690ARNKEFEWR18108450001810915800000820JFKKEFARN_02462212d111ee14ec4e08ac94d22aef_36359&search_date=26122026&expected_price_uuid=01a2b100-d344-8040-2587-71558a6b8215&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=alesacmtOjGK6F9Ek45piQ&expected_price_source=share&expected_price_currency=eur&expected_price=415",
-     "h": [
-      "2027-04-22",
-      "2027-05-20"
-     ],
-     "s": "1 vaihto"
-    }
-   ]
-  },
-  {
-   "to": "Belgradiin",
-   "a": "HEL",
-   "t": "kaupunki",
-   "p": 157,
-   "s": "Suora lento",
-   "y": "Air Serbia",
-   "k": "Linnoitus kahden joen kohdassa ja eloisia iltoja.",
-   "j": "1.1. klo 00.16",
-   "d": [
-    {
-     "v": "16.–19.9.",
-     "p": 157,
-     "l": "https://www.aviasales.com/search/HEL1609BEG19091?t=JU18210912001821097200000160HELBEG18213747001821388200000165BEGHEL_20f39201eab898e1ad8d2ac733c4b5ff_13765&search_date=27122026&expected_price_uuid=01a2b764-6d61-8030-aecf-83a6287b26b2&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=bLD5MmqfgoQuIp8vECk53A&expected_price_source=share&expected_price_currency=eur&expected_price=157",
-     "h": [
-      "2027-09-16",
-      "2027-09-19"
-     ],
-     "s": "Suora lento"
-    },
-    {
-     "v": "3.–6.6.",
-     "p": 170,
-     "l": "https://www.aviasales.com/search/HEL0306BEG06061?t=JU18120192001812025200000160HELBEG18123027001812316200000165BEGHEL_05456144716d4e8e90e83110721a29f6_15046&search_date=31122026&expected_price_uuid=01a2ccfb-9696-8030-ece3-7a19433c851d&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=bLD5MmqfgoQuIp8vECk53A&expected_price_source=share&expected_price_currency=eur&expected_price=170",
-     "h": [
-      "2027-06-03",
-      "2027-06-06"
-     ],
-     "s": "Suora lento"
-    },
-    {
-     "v": "31.5.–7.6.",
-     "p": 171,
-     "l": "https://www.aviasales.com/search/HEL3105BEG07061?t=JU18118008001811806800000160HELBEG18123891001812402600000165BEGHEL_5bab5fc4ca6b37fd9f3b71e39c8b3a12_15050&search_date=28122026&expected_price_uuid=01a2bc90-a0bb-8030-e60a-0aef6453bd39&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=u96S24FAqSdAeGxV2IMSZA&expected_price_source=share&expected_price_currency=eur&expected_price=171",
-     "h": [
-      "2027-05-31",
-      "2027-06-07"
-     ],
-     "s": "Suora lento"
-    },
-    {
-     "v": "7.–14.6.",
-     "p": 184,
-     "l": "https://www.aviasales.com/search/HEL0706BEG14061?t=DY18123765001812398100000420HELOSLBEG18129939001813007400000165BEGHEL_deee9fd3bf37f87c7d52ca5507c340d3_16092&search_date=31122026&expected_price_uuid=01a2cb76-d950-8031-2949-377a97edc547&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=ZzivWVYjNQgqA7ktETe-cw&expected_price_source=share&expected_price_currency=eur&expected_price=184",
-     "h": [
-      "2027-06-07",
-      "2027-06-14"
-     ],
-     "s": "1 vaihto"
-    }
-   ]
-  },
-  {
-   "to": "Marrakechiin",
-   "a": "TLL",
-   "t": "kaupunki",
-   "p": 120,
-   "s": "1 vaihto",
-   "y": "Wizz Air",
-   "k": "Medinan kujia, mausteita ja vuoret taustalla.",
-   "j": "1.1. klo 15.22",
-   "d": [
-    {
-     "v": "23.1.–2.2.",
-     "p": 120,
-     "l": "https://www.aviasales.com/search/TLL2301RAK02021?t=W618006993001800732900000680TLLBUDRAK18016038001801651500000675RAKFCOTLL_5b2e997e1cb9ac73346170b92e697b93_10612&search_date=01012027&expected_price_uuid=01a2d12b-dcac-8030-a89c-591eec068793&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=FVZqownkuLRMs1DomumFFA&expected_price_source=share&expected_price_currency=eur&expected_price=120",
-     "h": [
-      "2027-01-23",
-      "2027-02-02"
      ],
      "s": "1 vaihto"
     }
@@ -3440,22 +3312,22 @@
    ]
   },
   {
-   "to": "Chicagoon",
-   "a": "STO",
-   "t": "kauko",
-   "p": 448,
+   "to": "Marrakechiin",
+   "a": "TLL",
+   "t": "kaupunki",
+   "p": 120,
    "s": "1 vaihto",
-   "y": "British Airways",
-   "k": "Arkkitehtuuria, bluesia ja Michiganjärven ranta.",
-   "j": "30.12. klo 13.52",
+   "y": "Wizz Air",
+   "k": "Medinan kujia, mausteita ja vuoret taustalla.",
+   "j": "1.1. klo 15.22",
    "d": [
     {
-     "v": "2.–19.2.",
-     "p": 448,
-     "l": "https://www.aviasales.com/search/STO0202CHI19021?t=AA18015534001801575900000795ARNLHRORD18030588001803132300000805ORDMADARN_b81cac350d8194fcd8d33999bb76bebf_39203&search_date=28122026&expected_price_uuid=01a2be8c-bd1d-8040-6564-e3d29cd455aa&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=sTPkT_E72RcbKsHbSTPkpQ&expected_price_source=share&expected_price_currency=eur&expected_price=448",
+     "v": "23.1.–2.2.",
+     "p": 120,
+     "l": "https://www.aviasales.com/search/TLL2301RAK02021?t=W618006993001800732900000680TLLBUDRAK18016038001801651500000675RAKFCOTLL_5b2e997e1cb9ac73346170b92e697b93_10645&search_date=01012027&expected_price_uuid=01a2d2c3-8a86-8031-2813-090d491c44ba&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=FVZqownkuLRMs1DomumFFA&expected_price_source=share&expected_price_currency=eur&expected_price=120",
      "h": [
-      "2027-02-02",
-      "2027-02-19"
+      "2027-01-23",
+      "2027-02-02"
      ],
      "s": "1 vaihto"
     }
@@ -3494,22 +3366,22 @@
    ]
   },
   {
-   "to": "Hongkongiin",
+   "to": "Chicagoon",
    "a": "STO",
    "t": "kauko",
-   "p": 518,
+   "p": 448,
    "s": "1 vaihto",
-   "y": "Air China",
-   "k": "Pilvenpiirtäjiä, dim sumia ja vaelluspolkuja.",
-   "j": "1.1. klo 19.03",
+   "y": "British Airways",
+   "k": "Arkkitehtuuria, bluesia ja Michiganjärven ranta.",
+   "j": "30.12. klo 13.52",
    "d": [
     {
-     "v": "28.2.–10.3.",
-     "p": 518,
-     "l": "https://www.aviasales.com/search/STO2802HKG10031?t=CA18038382001803927600001070ARNPEKHKG18046674001804695600000890HKGPEKARN_09105f891dbff252e82233bf59c0055a_45870&search_date=01012027&expected_price_uuid=01a2d1af-1f6f-8040-2574-acd07b87f327&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH1%7CR0%7CTBC1&itinerary_key=jfCrLWDXLBqBEZCX-1f-xw&expected_price_source=share&expected_price_currency=eur&expected_price=518",
+     "v": "2.–19.2.",
+     "p": 448,
+     "l": "https://www.aviasales.com/search/STO0202CHI19021?t=AA18015534001801575900000795ARNLHRORD18030588001803132300000805ORDMADARN_b81cac350d8194fcd8d33999bb76bebf_39203&search_date=28122026&expected_price_uuid=01a2be8c-bd1d-8040-6564-e3d29cd455aa&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=sTPkT_E72RcbKsHbSTPkpQ&expected_price_source=share&expected_price_currency=eur&expected_price=448",
      "h": [
-      "2027-03-01",
-      "2027-03-10"
+      "2027-02-02",
+      "2027-02-19"
      ],
      "s": "1 vaihto"
     }
@@ -3544,6 +3416,124 @@
       "2027-08-29"
      ],
      "s": "Suora lento"
+    }
+   ]
+  },
+  {
+   "to": "Hongkongiin",
+   "a": "STO",
+   "t": "kauko",
+   "p": 518,
+   "s": "1 vaihto",
+   "y": "Air China",
+   "k": "Pilvenpiirtäjiä, dim sumia ja vaelluspolkuja.",
+   "j": "1.1. klo 19.03",
+   "d": [
+    {
+     "v": "28.2.–10.3.",
+     "p": 518,
+     "l": "https://www.aviasales.com/search/STO2802HKG10031?t=CA18038382001803927600001070ARNPEKHKG18046674001804695600000890HKGPEKARN_09105f891dbff252e82233bf59c0055a_45870&search_date=01012027&expected_price_uuid=01a2d1af-1f6f-8040-2574-acd07b87f327&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH1%7CR0%7CTBC1&itinerary_key=jfCrLWDXLBqBEZCX-1f-xw&expected_price_source=share&expected_price_currency=eur&expected_price=518",
+     "h": [
+      "2027-03-01",
+      "2027-03-10"
+     ],
+     "s": "1 vaihto"
+    }
+   ]
+  },
+  {
+   "to": "Göteborgiin",
+   "a": "HEL",
+   "t": "kaupunki",
+   "p": 122,
+   "s": "1 vaihto",
+   "y": "SAS",
+   "k": "Saaristoa, mereneläviä ja leppoisia kahvilakortteleita.",
+   "j": "1.1. klo 00.16",
+   "d": [
+    {
+     "v": "19.–23.2.",
+     "p": 122,
+     "l": "https://www.aviasales.com/search/HEL1902GOT23021?t=FR18030204001803051300000575HELARNGOT18033873001803416100000420GOTSTNHEL_6660c520028d50214154ef487ace330d_10706&search_date=31122026&expected_price_uuid=01a2cbef-2083-8030-ac96-90d3e3a6b207&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=BgzfHJMOkucDOXCJFSTu5w&expected_price_source=share&expected_price_currency=eur&expected_price=122",
+     "h": [
+      "2027-02-19",
+      "2027-02-23"
+     ],
+     "s": "1 vaihto"
+    }
+   ]
+  },
+  {
+   "to": "New Yorkiin",
+   "a": "STO",
+   "t": "kauko",
+   "p": 415,
+   "s": "1 vaihto",
+   "y": "Icelandair",
+   "k": "Museoita, puistoja ja kortteleita, jotka tunnistaa elokuvista.",
+   "j": "1.1. klo 22.58",
+   "d": [
+    {
+     "v": "13.4.–11.5.",
+     "p": 415,
+     "l": "https://www.aviasales.com/search/STO1304NYC11051?t=FI18076239001807643700000690ARNKEFEWR18100674001810138200000820JFKKEFARN_9314dfa24ba22093c682eeaada10dcab_36359&search_date=26122026&expected_price_uuid=01a2afb7-9072-8040-26bb-c7a134f44bf3&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=alesacmtOjGK6F9Ek45piQ&expected_price_source=share&expected_price_currency=eur&expected_price=415",
+     "h": [
+      "2027-04-13",
+      "2027-05-11"
+     ],
+     "s": "1 vaihto"
+    },
+    {
+     "v": "22.4.–20.5.",
+     "p": 415,
+     "l": "https://www.aviasales.com/search/STO2204NYC20051?t=FI18084015001808421300000690ARNKEFEWR18108450001810915800000820JFKKEFARN_02462212d111ee14ec4e08ac94d22aef_36359&search_date=26122026&expected_price_uuid=01a2b100-d344-8040-2587-71558a6b8215&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=alesacmtOjGK6F9Ek45piQ&expected_price_source=share&expected_price_currency=eur&expected_price=415",
+     "h": [
+      "2027-04-22",
+      "2027-05-20"
+     ],
+     "s": "1 vaihto"
+    },
+    {
+     "v": "26.4.–24.5.",
+     "p": 415,
+     "l": "https://www.aviasales.com/search/STO2604NYC24051?t=FI18087471001808777100000860ARNKEFJFK18111903001811249100000620EWRKEFARN_b62619852c1f7f32171dba5a8ab70fae_36359&search_date=26122026&expected_price_uuid=01a2b13d-ec5f-8040-6b71-7d437f61a457&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=flNcQC7B0WNgunOGFb8epg&expected_price_source=share&expected_price_currency=eur&expected_price=415",
+     "h": [
+      "2027-04-26",
+      "2027-05-24"
+     ],
+     "s": "1 vaihto"
+    },
+    {
+     "v": "20.4.–1.5.",
+     "p": 417,
+     "l": "https://www.aviasales.com/search/STO2004NYC01051?t=FI18082287001808258700000860ARNKEFJFK18092031001809261900000620EWRKEFARN_15695342563243bbe00ba3304eb7716b_36596&search_date=25122026&expected_price_uuid=01a2af43-27ad-8040-2f46-7face9675252&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=bd78nLZ4fo6nbCC_k75evQ&expected_price_source=share&expected_price_currency=eur&expected_price=417",
+     "h": [
+      "2027-04-20",
+      "2027-05-01"
+     ],
+     "s": "1 vaihto"
+    }
+   ]
+  },
+  {
+   "to": "Kreetan Heraklioniin",
+   "a": "HEL",
+   "t": "ranta",
+   "p": 231,
+   "s": "1 vaihto",
+   "y": "KLM",
+   "k": "Knossoksen palatsi ja pohjoisrannikon hiekkarannat.",
+   "j": "1.1. klo 07.20",
+   "d": [
+    {
+     "v": "12.–21.6.",
+     "p": 231,
+     "l": "https://www.aviasales.com/search/HEL1206HER21061?t=KL18127836001812831300000795HELAMSHER18135741001813623900000830HERAMSHEL_105dd8685c91a2a7ac9ea891e91437ad_20325&search_date=31122026&expected_price_uuid=01a2cc1e-4fde-8030-e664-7280a3f79931&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=IjPXiPJhwpXwaoTzt8EaVA&expected_price_source=share&expected_price_currency=eur&expected_price=231",
+     "h": [
+      "2027-06-12",
+      "2027-06-21"
+     ],
+     "s": "1 vaihto"
     }
    ]
   },
@@ -3590,22 +3580,22 @@
    ]
   },
   {
-   "to": "Göteborgiin",
+   "to": "Dubrovnikiin",
    "a": "HEL",
-   "t": "kaupunki",
-   "p": 122,
+   "t": "ranta",
+   "p": 247,
    "s": "1 vaihto",
-   "y": "SAS",
-   "k": "Saaristoa, mereneläviä ja leppoisia kahvilakortteleita.",
-   "j": "1.1. klo 00.16",
+   "y": "VL",
+   "k": "Muurien ympäröimä vanhakaupunki ja kirkas Adrianmeri.",
+   "j": "1.1. klo 22.58",
    "d": [
     {
-     "v": "19.–23.2.",
-     "p": 122,
-     "l": "https://www.aviasales.com/search/HEL1902GOT23021?t=FR18030204001803051300000575HELARNGOT18033873001803416100000420GOTSTNHEL_6660c520028d50214154ef487ace330d_10706&search_date=31122026&expected_price_uuid=01a2cbef-2083-8030-ac96-90d3e3a6b207&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=BgzfHJMOkucDOXCJFSTu5w&expected_price_source=share&expected_price_currency=eur&expected_price=122",
+     "v": "30.3.–4.4.",
+     "p": 247,
+     "l": "https://www.aviasales.com/search/HEL3003DBV04041?t=LH18063864001806401400000310HELMUCDBV18068535001806886200000485DBVFRAHEL_0eb8d5303eb1e91d65736d32c87d7e66_21588&search_date=27122026&expected_price_uuid=01a2b688-8712-8030-e7a3-3eaad84e0430&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=itIJX86heQZXnin5r0a8Aw&expected_price_source=share&expected_price_currency=eur&expected_price=247",
      "h": [
-      "2027-02-19",
-      "2027-02-23"
+      "2027-03-30",
+      "2027-04-04"
      ],
      "s": "1 vaihto"
     }
@@ -3642,16 +3632,6 @@
      "s": "1 vaihto"
     },
     {
-     "v": "20.5.–5.6.",
-     "p": 615,
-     "l": "https://www.aviasales.com/search/STO2005TYO05061?t=CA18108402001810929600001070ARNPEKHND18122040001812313200002240HNDPEKARN_cb629c10c52327371dc87c3cdff843b0_53790&search_date=27122026&expected_price_uuid=01a2b57e-5181-8030-ed9c-0a7cd61809f8&static_fare_key=TY%7CP1%7CH1%7CL1_2_0%7CCH1%7CR0%7CTBC1&itinerary_key=62xDNzgBE0l0pYKCERxI-g&expected_price_source=share&expected_price_currency=eur&expected_price=615",
-     "h": [
-      "2027-05-21",
-      "2027-06-05"
-     ],
-     "s": "1 vaihto"
-    },
-    {
      "v": "26.4.–8.5.",
      "p": 621,
      "l": "https://www.aviasales.com/search/STO2604TYO08051?t=CA18087666001808861400001160ARNPEKHND18097848001809883200002060HNDPEKARN_502f7e1988eb4ac866aab61c1677de49_53926&search_date=30122026&expected_price_uuid=01a2c6a5-4620-8030-2789-a57f9c2ec7e2&static_fare_key=TY%7CP0%7CH1%7CL1_2_0%7CCH1%7CR0%7CTBC1&itinerary_key=xNJSqG5irrzehhV3uByZrw&expected_price_source=share&expected_price_currency=eur&expected_price=621",
@@ -3660,78 +3640,14 @@
       "2027-05-08"
      ],
      "s": "1 vaihto"
-    }
-   ]
-  },
-  {
-   "to": "Kreetan Heraklioniin",
-   "a": "HEL",
-   "t": "ranta",
-   "p": 231,
-   "s": "1 vaihto",
-   "y": "KLM",
-   "k": "Knossoksen palatsi ja pohjoisrannikon hiekkarannat.",
-   "j": "1.1. klo 07.20",
-   "d": [
-    {
-     "v": "12.–21.6.",
-     "p": 231,
-     "l": "https://www.aviasales.com/search/HEL1206HER21061?t=KL18127836001812831300000795HELAMSHER18135741001813623900000830HERAMSHEL_105dd8685c91a2a7ac9ea891e91437ad_20325&search_date=31122026&expected_price_uuid=01a2cc1e-4fde-8030-e664-7280a3f79931&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=IjPXiPJhwpXwaoTzt8EaVA&expected_price_source=share&expected_price_currency=eur&expected_price=231",
-     "h": [
-      "2027-06-12",
-      "2027-06-21"
-     ],
-     "s": "1 vaihto"
-    }
-   ]
-  },
-  {
-   "to": "Singaporeen",
-   "a": "STO",
-   "t": "kauko",
-   "p": 547,
-   "s": "1 vaihto",
-   "y": "Air China",
-   "k": "Ruokakojuja, puutarhoja ja pilvenpiirtäjiä.",
-   "j": "30.12. klo 13.52",
-   "d": [
-    {
-     "v": "28.2.–27.3.",
-     "p": 547,
-     "l": "https://www.aviasales.com/search/STO2802SIN27031?t=CA18038382001803938100001245ARNPEKSIN18061392001806175800001030SINPEKARN_8761a52b6b61cf49cd9194787490274f_47888&search_date=26122026&expected_price_uuid=01a2b3fc-6df0-8040-61de-59881bad619e&static_fare_key=TY%7CP0%7CH1%7CL1_2_0%7CCH1%7CR0%7CTBC1&itinerary_key=wfAwZ327bl0ZcZVd1xwrcg&expected_price_source=share&expected_price_currency=eur&expected_price=547",
-     "h": [
-      "2027-03-01",
-      "2027-03-27"
-     ],
-     "s": "1 vaihto"
     },
     {
-     "v": "3.–19.3.",
-     "p": 550,
-     "l": "https://www.aviasales.com/search/STO0303SIN19031?t=CA18040974001804197300001245ARNPEKSIN18055005001805559600001405SINPEKARN_8c922f7779bfdb98525c8df8a3e2966f_48101&search_date=27122026&expected_price_uuid=01a2b5f9-669a-8040-65e3-24e6baa6402a&static_fare_key=TY%7CP0%7CH1%7CL1_2_0%7CCH1%7CR0%7CTBC1&itinerary_key=bfLbGfZYtgNgrgnu3yJimg&expected_price_source=share&expected_price_currency=eur&expected_price=550",
+     "v": "20.5.–5.6.",
+     "p": 648,
+     "l": "https://www.aviasales.com/search/STO2005TYO05061?t=CA18108402001810935000001160ARNPEKHND18122040001812302400002060HNDPEKARN_a13dedc19f8c62da39e7a505ba923f8f_57304&search_date=01012027&expected_price_uuid=01a2d23e-a214-8040-a2d6-323328d171c7&static_fare_key=TY%7CP0%7CH1%7CL1_2_0%7CCH1%7CR0%7CTBC1&itinerary_key=wwq_ZE_TMt0Gt00pGXeD_A&expected_price_source=share&expected_price_currency=eur&expected_price=648",
      "h": [
-      "2027-03-04",
-      "2027-03-19"
-     ],
-     "s": "1 vaihto"
-    },
-    {
-     "v": "5.–27.3.",
-     "p": 550,
-     "l": "https://www.aviasales.com/search/STO0503SIN27031?t=CA18042702001804370100001245ARNPEKSIN18061392001806175800001030SINPEKARN_b1fa94725fbdff5e473c398d2b740f4c_48101&search_date=27122026&expected_price_uuid=01a2b5bc-2aaf-8040-2fde-62cac4de2897&static_fare_key=TY%7CP0%7CH1%7CL1_2_0%7CCH1%7CR0%7CTBC1&itinerary_key=ahSZP7I_C2JHltK8BDO0Gg&expected_price_source=share&expected_price_currency=eur&expected_price=550",
-     "h": [
-      "2027-03-06",
-      "2027-03-27"
-     ],
-     "s": "1 vaihto"
-    },
-    {
-     "v": "6.–22.4.",
-     "p": 553,
-     "l": "https://www.aviasales.com/search/STO0604SIN22041?t=CA18070386001807134900001245ARNPEKSIN18084363001808500800001435SINPEKARN_1ad6df0834265e1890f388fe8afb7edb_48491&search_date=28122026&expected_price_uuid=01a2bcd3-c909-8040-abd1-a7d60f6d54e2&static_fare_key=TY%7CP0%7CH1%7CL1_2_0%7CCH1%7CR0%7CTBC1&itinerary_key=qhWF3WdollTNHSvrhlqoAw&expected_price_source=share&expected_price_currency=eur&expected_price=553",
-     "h": [
-      "2027-04-07",
-      "2027-04-22"
+      "2027-05-21",
+      "2027-06-05"
      ],
      "s": "1 vaihto"
     }
@@ -3790,52 +3706,52 @@
    ]
   },
   {
-   "to": "Pariisiin",
-   "a": "TLL",
-   "t": "kaupunki",
-   "p": 139,
+   "to": "Singaporeen",
+   "a": "STO",
+   "t": "kauko",
+   "p": 547,
    "s": "1 vaihto",
-   "y": "AL",
-   "k": "Leipomoita, bulevardeja ja museoita koko viikonlopuksi.",
-   "j": "30.12. klo 13.50",
+   "y": "Air China",
+   "k": "Ruokakojuja, puutarhoja ja pilvenpiirtäjiä.",
+   "j": "30.12. klo 13.52",
    "d": [
     {
-     "v": "15.–21.2.",
-     "p": 139,
-     "l": "https://www.aviasales.com/search/TLL1502PAR21021?t=FR18026922001802712000000390TLLMXPBVA18032502001803295500000695BVAMXPTLL_7d1fd007aab58a70c438d0e7a93b00dd_12187&search_date=28122026&expected_price_uuid=01a2bbbf-bbdc-8031-6a99-85526bf40dd8&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=bM9c6UMke0YAmICFCasQVA&expected_price_source=share&expected_price_currency=eur&expected_price=139",
+     "v": "28.2.–27.3.",
+     "p": 547,
+     "l": "https://www.aviasales.com/search/STO2802SIN27031?t=CA18038382001803938100001245ARNPEKSIN18061392001806175800001030SINPEKARN_8761a52b6b61cf49cd9194787490274f_47888&search_date=26122026&expected_price_uuid=01a2b3fc-6df0-8040-61de-59881bad619e&static_fare_key=TY%7CP0%7CH1%7CL1_2_0%7CCH1%7CR0%7CTBC1&itinerary_key=wfAwZ327bl0ZcZVd1xwrcg&expected_price_source=share&expected_price_currency=eur&expected_price=547",
      "h": [
-      "2027-02-15",
-      "2027-02-21"
+      "2027-03-01",
+      "2027-03-27"
      ],
      "s": "1 vaihto"
     },
     {
-     "v": "18.–28.1.",
-     "p": 159,
-     "l": "https://www.aviasales.com/search/TLL1801PAR28011?t=FR18002598001800293400000620TLLVNOBVA18011307001801174200000665BVAKRKTLL_851b161da803d152fde926880b27ef51_13907&search_date=28122026&expected_price_uuid=01a2be74-451e-8040-65dc-0b70b425c54b&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=ZSQe2uDhYV9KyXZnn_YTww&expected_price_source=share&expected_price_currency=eur&expected_price=159",
+     "v": "3.–19.3.",
+     "p": 550,
+     "l": "https://www.aviasales.com/search/STO0303SIN19031?t=CA18040974001804197300001245ARNPEKSIN18055005001805559600001405SINPEKARN_8c922f7779bfdb98525c8df8a3e2966f_48101&search_date=27122026&expected_price_uuid=01a2b5f9-669a-8040-65e3-24e6baa6402a&static_fare_key=TY%7CP0%7CH1%7CL1_2_0%7CCH1%7CR0%7CTBC1&itinerary_key=bfLbGfZYtgNgrgnu3yJimg&expected_price_source=share&expected_price_currency=eur&expected_price=550",
      "h": [
-      "2027-01-18",
-      "2027-01-28"
+      "2027-03-04",
+      "2027-03-19"
      ],
      "s": "1 vaihto"
     },
     {
-     "v": "12.–15.3.",
-     "p": 186,
-     "l": "https://www.aviasales.com/search/TLL1203PAR15031?t=LO18048405001804877100000670TLLWAWCDG18050940001805117100000325CDGWAWTLL_e270b6c336d334cb33a940110913f57f_16248&search_date=28122026&expected_price_uuid=01a2bdd3-6c4d-8031-259a-8d58c07d3fbc&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=gEvaNgSqElx9j2xlTqp3KQ&expected_price_source=share&expected_price_currency=eur&expected_price=186",
+     "v": "5.–27.3.",
+     "p": 550,
+     "l": "https://www.aviasales.com/search/STO0503SIN27031?t=CA18042702001804370100001245ARNPEKSIN18061392001806175800001030SINPEKARN_b1fa94725fbdff5e473c398d2b740f4c_48101&search_date=27122026&expected_price_uuid=01a2b5bc-2aaf-8040-2fde-62cac4de2897&static_fare_key=TY%7CP0%7CH1%7CL1_2_0%7CCH1%7CR0%7CTBC1&itinerary_key=ahSZP7I_C2JHltK8BDO0Gg&expected_price_source=share&expected_price_currency=eur&expected_price=550",
      "h": [
-      "2027-03-12",
-      "2027-03-15"
+      "2027-03-06",
+      "2027-03-27"
      ],
      "s": "1 vaihto"
     },
     {
-     "v": "24.–27.4.",
-     "p": 193,
-     "l": "https://www.aviasales.com/search/TLL2404PAR27041?t=FR18086061001808640300000630TLLKRKBVA18088392001808863200000340BVAKRKTLL_82b47d323ab9dd87e465c16128edd3b3_16896&search_date=28122026&expected_price_uuid=01a2bdd0-e6c1-8031-264c-e88615e9bcfa&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=WGJmKOzAzZJEu1etNZhPUQ&expected_price_source=share&expected_price_currency=eur&expected_price=193",
+     "v": "6.–22.4.",
+     "p": 553,
+     "l": "https://www.aviasales.com/search/STO0604SIN22041?t=CA18070386001807134900001245ARNPEKSIN18084363001808500800001435SINPEKARN_1ad6df0834265e1890f388fe8afb7edb_48491&search_date=28122026&expected_price_uuid=01a2bcd3-c909-8040-abd1-a7d60f6d54e2&static_fare_key=TY%7CP0%7CH1%7CL1_2_0%7CCH1%7CR0%7CTBC1&itinerary_key=qhWF3WdollTNHSvrhlqoAw&expected_price_source=share&expected_price_currency=eur&expected_price=553",
      "h": [
-      "2027-04-25",
-      "2027-04-27"
+      "2027-04-07",
+      "2027-04-22"
      ],
      "s": "1 vaihto"
     }
@@ -3892,16 +3808,6 @@
      "s": "1 vaihto"
     },
     {
-     "v": "5.–11.7.",
-     "p": 182,
-     "l": "https://www.aviasales.com/search/HEL0507BER11071?t=AY18147714001814774700000115HELBER18153363001815346800000115BERHEL_b7150ded9a63a6eee6ae70bb12e24c7c_15985&search_date=25122026&expected_price_uuid=01a2ae73-254d-8030-22d7-51fc6d389b9d&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=C14YbAKn7H8--ICHNfS3Tg&expected_price_source=share&expected_price_currency=eur&expected_price=182",
-     "h": [
-      "2027-07-05",
-      "2027-07-11"
-     ],
-     "s": "Suora lento"
-    },
-    {
      "v": "19.–21.1.",
      "p": 183,
      "l": "https://www.aviasales.com/search/HEL1901BER21011?t=AY18003420001800345600000120HELBER18005211001800531600000115BERHEL_0e84472072a5955f2a2436dfb41b3023_16043&search_date=27122026&expected_price_uuid=01a2b911-89b4-8040-a9df-7d35c911d57b&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=XWfmJVnCAH6R8V4ab7px9g&expected_price_source=share&expected_price_currency=eur&expected_price=183",
@@ -3910,6 +3816,90 @@
       "2027-01-21"
      ],
      "s": "Suora lento"
+    },
+    {
+     "v": "26.–29.3.",
+     "p": 188,
+     "l": "https://www.aviasales.com/search/HEL2603BER29031?t=EW18060774001806081000000120HELBER18063018001806312600000120BERHEL_fd10d3e4795d25eef5f6bd4407552cbf_16462&search_date=26122026&expected_price_uuid=01a2b395-44c5-8031-2790-1513e11bc76b&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=ysrJCzHh_p4whQ8H7GS9hg&expected_price_source=share&expected_price_currency=eur&expected_price=188",
+     "h": [
+      "2027-03-26",
+      "2027-03-29"
+     ],
+     "s": "Suora lento"
+    }
+   ]
+  },
+  {
+   "to": "Pariisiin",
+   "a": "TLL",
+   "t": "kaupunki",
+   "p": 139,
+   "s": "1 vaihto",
+   "y": "AL",
+   "k": "Leipomoita, bulevardeja ja museoita koko viikonlopuksi.",
+   "j": "30.12. klo 13.50",
+   "d": [
+    {
+     "v": "15.–21.2.",
+     "p": 139,
+     "l": "https://www.aviasales.com/search/TLL1502PAR21021?t=FR18026922001802712000000390TLLMXPBVA18032502001803295500000695BVAMXPTLL_7d1fd007aab58a70c438d0e7a93b00dd_12187&search_date=28122026&expected_price_uuid=01a2bbbf-bbdc-8031-6a99-85526bf40dd8&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=bM9c6UMke0YAmICFCasQVA&expected_price_source=share&expected_price_currency=eur&expected_price=139",
+     "h": [
+      "2027-02-15",
+      "2027-02-21"
+     ],
+     "s": "1 vaihto"
+    },
+    {
+     "v": "18.–28.1.",
+     "p": 159,
+     "l": "https://www.aviasales.com/search/TLL1801PAR28011?t=FR18002598001800293400000620TLLVNOBVA18011307001801174200000665BVAKRKTLL_851b161da803d152fde926880b27ef51_13907&search_date=28122026&expected_price_uuid=01a2be74-451e-8040-65dc-0b70b425c54b&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=ZSQe2uDhYV9KyXZnn_YTww&expected_price_source=share&expected_price_currency=eur&expected_price=159",
+     "h": [
+      "2027-01-18",
+      "2027-01-28"
+     ],
+     "s": "1 vaihto"
+    },
+    {
+     "v": "12.–15.3.",
+     "p": 186,
+     "l": "https://www.aviasales.com/search/TLL1203PAR15031?t=LO18048405001804877100000670TLLWAWCDG18050940001805117100000325CDGWAWTLL_e270b6c336d334cb33a940110913f57f_16248&search_date=28122026&expected_price_uuid=01a2bdd3-6c4d-8031-259a-8d58c07d3fbc&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=gEvaNgSqElx9j2xlTqp3KQ&expected_price_source=share&expected_price_currency=eur&expected_price=186",
+     "h": [
+      "2027-03-12",
+      "2027-03-15"
+     ],
+     "s": "1 vaihto"
+    },
+    {
+     "v": "24.–27.4.",
+     "p": 193,
+     "l": "https://www.aviasales.com/search/TLL2404PAR27041?t=FR18086061001808640300000630TLLKRKBVA18088392001808863200000340BVAKRKTLL_82b47d323ab9dd87e465c16128edd3b3_16896&search_date=28122026&expected_price_uuid=01a2bdd0-e6c1-8031-264c-e88615e9bcfa&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=WGJmKOzAzZJEu1etNZhPUQ&expected_price_source=share&expected_price_currency=eur&expected_price=193",
+     "h": [
+      "2027-04-25",
+      "2027-04-27"
+     ],
+     "s": "1 vaihto"
+    }
+   ]
+  },
+  {
+   "to": "Edinburghiin",
+   "a": "HEL",
+   "t": "kaupunki",
+   "p": 199,
+   "s": "1 vaihto",
+   "y": "Ryanair",
+   "k": "Linna kalliolla, mukulakivikatuja ja viskiä.",
+   "j": "31.12. klo 22.50",
+   "d": [
+    {
+     "v": "17.–21.2.",
+     "p": 199,
+     "l": "https://www.aviasales.com/search/HEL1702EDI21021?t=FR18028704001802893200000500HELSTNEDI18032019001803242100000550EDISTNHEL_53a69cb0fd9622feb4e11dc9bd848a42_17439&search_date=27122026&expected_price_uuid=01a2b697-a671-8030-a2a6-1b3540cdc90b&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=DIN33CoB05rDHpEz-W5ofw&expected_price_source=share&expected_price_currency=eur&expected_price=199",
+     "h": [
+      "2027-02-17",
+      "2027-02-21"
+     ],
+     "s": "1 vaihto"
     }
    ]
   },
@@ -3946,22 +3936,32 @@
    ]
   },
   {
-   "to": "Edinburghiin",
+   "to": "Prahaan",
    "a": "HEL",
    "t": "kaupunki",
-   "p": 199,
+   "p": 154,
    "s": "1 vaihto",
-   "y": "Ryanair",
-   "k": "Linna kalliolla, mukulakivikatuja ja viskiä.",
-   "j": "31.12. klo 22.50",
+   "y": "Lufthansa",
+   "k": "Kaarlensilta, linna ja tuoppi tšekkiläistä olutta.",
+   "j": "1.1. klo 19.03",
    "d": [
     {
-     "v": "17.–21.2.",
-     "p": 199,
-     "l": "https://www.aviasales.com/search/HEL1702EDI21021?t=FR18028704001802893200000500HELSTNEDI18032019001803242100000550EDISTNHEL_53a69cb0fd9622feb4e11dc9bd848a42_17439&search_date=27122026&expected_price_uuid=01a2b697-a671-8030-a2a6-1b3540cdc90b&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=DIN33CoB05rDHpEz-W5ofw&expected_price_source=share&expected_price_currency=eur&expected_price=199",
+     "v": "30.1.–2.2.",
+     "p": 154,
+     "l": "https://www.aviasales.com/search/HEL3001PRG02021?t=LH18013374001801348800000250HELMUCPRG18015486001801569000000280PRGMUCHEL_18e25e8b91b3c7c4353dffc10e760b69_13532&search_date=30122026&expected_price_uuid=01a2c8f9-6cf8-8040-68d4-c748ef71bd51&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Gh0j2Q67O3fdvXyShr30Eg&expected_price_source=share&expected_price_currency=eur&expected_price=154",
      "h": [
-      "2027-02-17",
-      "2027-02-21"
+      "2027-01-30",
+      "2027-02-02"
+     ],
+     "s": "1 vaihto"
+    },
+    {
+     "v": "14.–17.4.",
+     "p": 175,
+     "l": "https://www.aviasales.com/search/HEL1404PRG17041?t=BT18076941001807715100000410HELRIXPRG18079530001807994400000630PRGRIXHEL_8329bde518e510812856fc5f7da7fd3c_15306&search_date=28122026&expected_price_uuid=01a2bed6-1a97-8030-28aa-93d8cc64d826&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=jcBAGntSx4noYlZfkfv6Jw&expected_price_source=share&expected_price_currency=eur&expected_price=175",
+     "h": [
+      "2027-04-14",
+      "2027-04-17"
      ],
      "s": "1 vaihto"
     }
@@ -4010,32 +4010,32 @@
    ]
   },
   {
-   "to": "Prahaan",
+   "to": "Tiranaan",
    "a": "HEL",
    "t": "kaupunki",
-   "p": 154,
+   "p": 180,
    "s": "1 vaihto",
-   "y": "Lufthansa",
-   "k": "Kaarlensilta, linna ja tuoppi tšekkiläistä olutta.",
-   "j": "1.1. klo 19.03",
+   "y": "Air Serbia",
+   "k": "Värikkäitä taloja, kahviloita ja vuoret vieressä.",
+   "j": "31.12. klo 22.50",
    "d": [
     {
-     "v": "30.1.–2.2.",
-     "p": 154,
-     "l": "https://www.aviasales.com/search/HEL3001PRG02021?t=LH18013374001801348800000250HELMUCPRG18015486001801569000000280PRGMUCHEL_18e25e8b91b3c7c4353dffc10e760b69_13532&search_date=30122026&expected_price_uuid=01a2c8f9-6cf8-8040-68d4-c748ef71bd51&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=Gh0j2Q67O3fdvXyShr30Eg&expected_price_source=share&expected_price_currency=eur&expected_price=154",
+     "v": "27.5.–7.6.",
+     "p": 180,
+     "l": "https://www.aviasales.com/search/HEL2705TIA07061?t=JU18114144001811427900000285HELBEGTIA18123810001812402600000300TIABEGHEL_5ce5d95fdbccce4f8c09d7c3d2170c74_15840&search_date=28122026&expected_price_uuid=01a2bd41-d8f1-8040-6277-a06e2b417be8&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=qL1Lffi-JV7bh7rmkj-DTg&expected_price_source=share&expected_price_currency=eur&expected_price=180",
      "h": [
-      "2027-01-30",
-      "2027-02-02"
+      "2027-05-27",
+      "2027-06-07"
      ],
      "s": "1 vaihto"
     },
     {
-     "v": "14.–17.4.",
-     "p": 175,
-     "l": "https://www.aviasales.com/search/HEL1404PRG17041?t=BT18076941001807715100000410HELRIXPRG18079530001807994400000630PRGRIXHEL_8329bde518e510812856fc5f7da7fd3c_15306&search_date=28122026&expected_price_uuid=01a2bed6-1a97-8030-28aa-93d8cc64d826&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=jcBAGntSx4noYlZfkfv6Jw&expected_price_source=share&expected_price_currency=eur&expected_price=175",
+     "v": "2.–9.8.",
+     "p": 200,
+     "l": "https://www.aviasales.com/search/HEL0208TIA09081?t=JU18172440001817259300000315HELBEGTIA18178242001817845800000300TIABEGHEL_a833f2cd4ef18dda0bdd5d45a0f940d4_17695&search_date=01012027&expected_price_uuid=01a2d237-06ac-8031-6f05-33ccd70dba94&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=f-pEDAqHj9PyTI4qHZbGKw&expected_price_source=share&expected_price_currency=eur&expected_price=200",
      "h": [
-      "2027-04-14",
-      "2027-04-17"
+      "2027-08-02",
+      "2027-08-09"
      ],
      "s": "1 vaihto"
     }
@@ -4064,22 +4064,32 @@
    ]
   },
   {
-   "to": "Tiranaan",
+   "to": "Hampuriin",
    "a": "HEL",
    "t": "kaupunki",
-   "p": 180,
+   "p": 163,
    "s": "1 vaihto",
-   "y": "Air Serbia",
-   "k": "Värikkäitä taloja, kahviloita ja vuoret vieressä.",
+   "y": "Lufthansa",
+   "k": "Satamakaupunki, tiilikortteleita ja musiikkia.",
    "j": "31.12. klo 22.50",
    "d": [
     {
-     "v": "27.5.–7.6.",
-     "p": 180,
-     "l": "https://www.aviasales.com/search/HEL2705TIA07061?t=JU18114144001811427900000285HELBEGTIA18123810001812402600000300TIABEGHEL_5ce5d95fdbccce4f8c09d7c3d2170c74_15840&search_date=28122026&expected_price_uuid=01a2bd41-d8f1-8040-6277-a06e2b417be8&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=qL1Lffi-JV7bh7rmkj-DTg&expected_price_source=share&expected_price_currency=eur&expected_price=180",
+     "v": "25.–31.1.",
+     "p": 163,
+     "l": "https://www.aviasales.com/search/HEL2501HAM31011?t=LH18008805001800894000000285HELMUCHAM18013761001801396200000275HAMMUCHEL_d49790bad33641a0c4c2387fc9a56162_14323&search_date=30122026&expected_price_uuid=01a2c8f8-adf2-8031-68ee-1a02d29cee1e&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=-y9VSrUKjTbrBu8hZ5T_xg&expected_price_source=share&expected_price_currency=eur&expected_price=163",
      "h": [
-      "2027-05-27",
-      "2027-06-07"
+      "2027-01-25",
+      "2027-01-31"
+     ],
+     "s": "1 vaihto"
+    },
+    {
+     "v": "18.–24.1.",
+     "p": 164,
+     "l": "https://www.aviasales.com/search/HEL1801HAM24011?t=LH18002757001800289200000285HELMUCHAM18007713001800791400000275HAMMUCHEL_a49d4d2bb6110182438b64a6646c5f2e_14407&search_date=31122026&expected_price_uuid=01a2cc02-5279-8031-6e15-6d8b5b1325b3&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=-y9VSrUKjTbrBu8hZ5T_xg&expected_price_source=share&expected_price_currency=eur&expected_price=164",
+     "h": [
+      "2027-01-18",
+      "2027-01-24"
      ],
      "s": "1 vaihto"
     }
@@ -4138,34 +4148,24 @@
    ]
   },
   {
-   "to": "Valenciaan",
+   "to": "Amsterdamiin",
    "a": "HEL",
-   "t": "ranta",
-   "p": 217,
-   "s": "1 vaihto",
+   "t": "kaupunki",
+   "p": 200,
+   "s": "Suora lento",
    "y": "KLM",
-   "k": "Kaupunkiranta, paellaa ja tieteen kaupunki.",
-   "j": "30.12. klo 23.05",
+   "k": "Kanavia, museoita ja kapeita kauppiastaloja.",
+   "j": "31.12. klo 22.50",
    "d": [
     {
-     "v": "11.–15.1.",
-     "p": 217,
-     "l": "https://www.aviasales.com/search/HEL1101VLC15011?t=KL17996916001799709900000365HELAMSVLC17999928001800033900000625VLCAMSHEL_be2abb9642b83a5dbea83812f24e2288_19075&search_date=27122026&expected_price_uuid=01a2b940-943f-8030-a42b-587757ad296e&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=UPcqL3fAhi0-aRjMrFrciA&expected_price_source=share&expected_price_currency=eur&expected_price=217",
+     "v": "26.–29.1.",
+     "p": 200,
+     "l": "https://www.aviasales.com/search/HEL2601AMS29011?t=KL18009723001800978000000155HELAMS18012315001801243500000140AMSHEL_31667959dd29a9143f0326e3968c70a6_17448&search_date=27122026&expected_price_uuid=01a2b7b2-fa2d-8040-600e-6efdc78d0226&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=J3cYe1ISSI3cbjhsOsMYbQ&expected_price_source=share&expected_price_currency=eur&expected_price=200",
      "h": [
-      "2027-01-11",
-      "2027-01-15"
+      "2027-01-26",
+      "2027-01-29"
      ],
-     "s": "1 vaihto"
-    },
-    {
-     "v": "20.–29.6.",
-     "p": 257,
-     "l": "https://www.aviasales.com/search/HEL2006VLC29061?t=HV18134997001813528200000535HELAMSVLC18143073001814360700000830VLCAMSHEL_5df2bea13780ee50d9f67186fa60f3f9_22758&search_date=01012027&expected_price_uuid=01a2d1fb-9401-8031-6d22-74e52617c4a0&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=h2d70EiGBX2ZIRL60NJqpw&expected_price_source=share&expected_price_currency=eur&expected_price=257",
-     "h": [
-      "2027-06-20",
-      "2027-06-29"
-     ],
-     "s": "1 vaihto"
+     "s": "Suora lento"
     }
    ]
   },
@@ -4206,114 +4206,6 @@
      "h": [
       "2027-09-28",
       "2027-10-03"
-     ],
-     "s": "1 vaihto"
-    }
-   ]
-  },
-  {
-   "to": "Hampuriin",
-   "a": "HEL",
-   "t": "kaupunki",
-   "p": 163,
-   "s": "1 vaihto",
-   "y": "Lufthansa",
-   "k": "Satamakaupunki, tiilikortteleita ja musiikkia.",
-   "j": "31.12. klo 22.50",
-   "d": [
-    {
-     "v": "25.–31.1.",
-     "p": 163,
-     "l": "https://www.aviasales.com/search/HEL2501HAM31011?t=LH18008805001800894000000285HELMUCHAM18013761001801396200000275HAMMUCHEL_d49790bad33641a0c4c2387fc9a56162_14323&search_date=30122026&expected_price_uuid=01a2c8f8-adf2-8031-68ee-1a02d29cee1e&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=-y9VSrUKjTbrBu8hZ5T_xg&expected_price_source=share&expected_price_currency=eur&expected_price=163",
-     "h": [
-      "2027-01-25",
-      "2027-01-31"
-     ],
-     "s": "1 vaihto"
-    },
-    {
-     "v": "18.–24.1.",
-     "p": 164,
-     "l": "https://www.aviasales.com/search/HEL1801HAM24011?t=LH18002757001800289200000285HELMUCHAM18007713001800791400000275HAMMUCHEL_a49d4d2bb6110182438b64a6646c5f2e_14407&search_date=31122026&expected_price_uuid=01a2cc02-5279-8031-6e15-6d8b5b1325b3&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=-y9VSrUKjTbrBu8hZ5T_xg&expected_price_source=share&expected_price_currency=eur&expected_price=164",
-     "h": [
-      "2027-01-18",
-      "2027-01-24"
-     ],
-     "s": "1 vaihto"
-    }
-   ]
-  },
-  {
-   "to": "Shanghaihin",
-   "a": "STO",
-   "t": "kauko",
-   "p": 567,
-   "s": "1 vaihto",
-   "y": "Finnair",
-   "k": "Futuristinen siluetti ja vanhoja kujia.",
-   "j": "31.12. klo 22.50",
-   "d": [
-    {
-     "v": "1.–18.6.",
-     "p": 567,
-     "l": "https://www.aviasales.com/search/STO0106SHA18061?t=AY18118716001811960700001125ARNHELPVG18133518001813387200000950PVGHELARN_331f6d7ef2e8f3d2261efe06223225ef_50179&search_date=31122026&expected_price_uuid=01a2cd52-603c-8030-eaad-8ca16c94b951&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=-9xNTcHsmMvjymk7fl49fA&expected_price_source=share&expected_price_currency=eur&expected_price=567",
-     "h": [
-      "2027-06-02",
-      "2027-06-18"
-     ],
-     "s": "1 vaihto"
-    },
-    {
-     "v": "9.–23.3.",
-     "p": 572,
-     "l": "https://www.aviasales.com/search/STO0903SHA23031?t=HO18045981001804665000000695ARNHELPVG18057912001805817900000865PVGHELARN_13db449bb246d5cbe8173da74393e3e4_49862&search_date=29122026&expected_price_uuid=01a2c1d8-7b39-8040-adf4-1150f1962a45&static_fare_key=TY%7CP0%7CH0%7CL1_1_0%7CCH0%7CR0%7CTBC1&itinerary_key=JDaFGmgMjfPPrvDl_E_XCg&expected_price_source=share&expected_price_currency=eur&expected_price=572",
-     "h": [
-      "2027-03-10",
-      "2027-03-23"
-     ],
-     "s": "1 vaihto"
-    }
-   ]
-  },
-  {
-   "to": "Amsterdamiin",
-   "a": "HEL",
-   "t": "kaupunki",
-   "p": 200,
-   "s": "Suora lento",
-   "y": "KLM",
-   "k": "Kanavia, museoita ja kapeita kauppiastaloja.",
-   "j": "31.12. klo 22.50",
-   "d": [
-    {
-     "v": "26.–29.1.",
-     "p": 200,
-     "l": "https://www.aviasales.com/search/HEL2601AMS29011?t=KL18009723001800978000000155HELAMS18012315001801243500000140AMSHEL_31667959dd29a9143f0326e3968c70a6_17448&search_date=27122026&expected_price_uuid=01a2b7b2-fa2d-8040-600e-6efdc78d0226&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=J3cYe1ISSI3cbjhsOsMYbQ&expected_price_source=share&expected_price_currency=eur&expected_price=200",
-     "h": [
-      "2027-01-26",
-      "2027-01-29"
-     ],
-     "s": "Suora lento"
-    }
-   ]
-  },
-  {
-   "to": "Pekingiin",
-   "a": "TLL",
-   "t": "kauko",
-   "p": 605,
-   "s": "1 vaihto",
-   "y": "Finnair",
-   "k": "Kielletty kaupunki, vanhat kujat ja Kiinan muuri.",
-   "j": "1.1. klo 00.16",
-   "d": [
-    {
-     "v": "20.–25.4.",
-     "p": 605,
-     "l": "https://www.aviasales.com/search/TLL2004BJS25041?t=CZ18082416001808300400000680TLLHELPKX18086652001808687700000675PKXHELTLL_0fec41764c2ca6dd7261e48bbd14e7d2_52862&search_date=27122026&expected_price_uuid=01a2b829-41f5-8030-e2ed-61a2c8135bf9&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=ayu7yOpI5Ukv3qfBM_mKLg&expected_price_source=share&expected_price_currency=eur&expected_price=605",
-     "h": [
-      "2027-04-21",
-      "2027-04-25"
      ],
      "s": "1 vaihto"
     }
@@ -4372,42 +4264,32 @@
    ]
   },
   {
-   "to": "Sharm el-Sheikhiin",
-   "a": "TLL",
-   "t": "ranta",
-   "p": 168,
+   "to": "Shanghaihin",
+   "a": "STO",
+   "t": "kauko",
+   "p": 572,
    "s": "1 vaihto",
-   "y": "Wizz Air",
-   "k": "Punaisenmeren koralliriuttoja ja talviaurinkoa.",
-   "j": "31.12. klo 22.50",
+   "y": "Finnair",
+   "k": "Futuristinen siluetti ja vanhoja kujia.",
+   "j": "1.1. klo 22.58",
    "d": [
     {
-     "v": "2.–12.2.",
-     "p": 168,
-     "l": "https://www.aviasales.com/search/TLL0202SSH12021?t=W418016038001801652400000810TLLBUDSSH18024690001802517300000805SSHMXPTLL_8239f8c36dc142d53c5591a86abc363c_14755&search_date=25122026&expected_price_uuid=01a2ae70-bf92-8031-2f9c-8d8095137892&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=QaRHyqKOKqC-Pt3HYYDSXA&expected_price_source=share&expected_price_currency=eur&expected_price=168",
+     "v": "9.–23.3.",
+     "p": 572,
+     "l": "https://www.aviasales.com/search/STO0903SHA23031?t=HO18045981001804665000000695ARNHELPVG18057912001805817900000865PVGHELARN_13db449bb246d5cbe8173da74393e3e4_49862&search_date=29122026&expected_price_uuid=01a2c1d8-7b39-8040-adf4-1150f1962a45&static_fare_key=TY%7CP0%7CH0%7CL1_1_0%7CCH0%7CR0%7CTBC1&itinerary_key=JDaFGmgMjfPPrvDl_E_XCg&expected_price_source=share&expected_price_currency=eur&expected_price=572",
      "h": [
-      "2027-02-03",
-      "2027-02-12"
+      "2027-03-10",
+      "2027-03-23"
      ],
      "s": "1 vaihto"
     },
     {
-     "v": "12.–20.1.",
-     "p": 176,
-     "l": "https://www.aviasales.com/search/TLL1201SSH20011?t=W417997894001799838000000810TLLBUDSSH18004719001800524700000880SSHVCETLL_1d4aa9af7d6b5174bd93cd91dbd71085_15419&search_date=28122026&expected_price_uuid=01a2bdd6-91ed-8031-2a31-2a2a73738498&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=tYnZgGNptnXoguVHuu30lw&expected_price_source=share&expected_price_currency=eur&expected_price=176",
+     "v": "1.–18.6.",
+     "p": 578,
+     "l": "https://www.aviasales.com/search/STO0106SHA18061?t=HO18118581001811918400000645ARNHELPVG18133077001813334100000800PVGHELARN_ea565b41fb1361dc9f1b25f780badc53_51150&search_date=01012027&expected_price_uuid=01a2d279-4c38-8031-69fe-fc376baec168&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=AGTW460Qir5YwFZN1fyTHA&expected_price_source=share&expected_price_currency=eur&expected_price=578",
      "h": [
-      "2027-01-13",
-      "2027-01-20"
-     ],
-     "s": "1 vaihto"
-    },
-    {
-     "v": "1.–11.2.",
-     "p": 188,
-     "l": "https://www.aviasales.com/search/TLL0102SSH11021?t=W418014808001801518000000620TLLFCOSSH18023841001802429100000750SSHFCOTLL_577921ef2d50ed26290bc7e5196448a0_16512&search_date=25122026&expected_price_uuid=01a2ae78-1091-8030-24e4-4b671268d450&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=mjh13yxbE9d9UgxTx_Mb2w&expected_price_source=share&expected_price_currency=eur&expected_price=188",
-     "h": [
-      "2027-02-01",
-      "2027-02-11"
+      "2027-06-02",
+      "2027-06-18"
      ],
      "s": "1 vaihto"
     }
@@ -4456,22 +4338,32 @@
    ]
   },
   {
-   "to": "Souliin",
+   "to": "Pekingiin",
    "a": "TLL",
    "t": "kauko",
-   "p": 659,
+   "p": 604,
    "s": "1 vaihto",
-   "y": "LOT",
-   "k": "Palatseja, iltatoreja ja korealaista grilliruokaa.",
-   "j": "31.12. klo 22.50",
+   "y": "Finnair",
+   "k": "Kielletty kaupunki, vanhat kujat ja Kiinan muuri.",
+   "j": "1.1. klo 22.58",
    "d": [
     {
-     "v": "4.–14.2.",
-     "p": 659,
-     "l": "https://www.aviasales.com/search/TLL0402SEL14021?t=LO18017301001801810800000925TLLWAWICN18025944001802655900001445ICNWAWTLL_c8ac835690704baa205c341529a2db3c_57956&search_date=30122026&expected_price_uuid=01a2c935-ba60-8030-6f62-454c595d06ce&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=wc3QshAeHjOw2-K5Eor0PA&expected_price_source=share&expected_price_currency=eur&expected_price=659",
+     "v": "8.–28.5.",
+     "p": 604,
+     "l": "https://www.aviasales.com/search/TLL0805BJS28051?t=CZ18097968001809855600000680TLLHELPKX18115161001811538300000670PKXHELTLL_d3f7653c9168927b4cb20c487c0adb51_53418&search_date=01012027&expected_price_uuid=01a2d242-a353-8030-2a72-60d08d01f079&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=EQKwt5IUTX8cX1HbZr1Hug&expected_price_source=share&expected_price_currency=eur&expected_price=604",
      "h": [
-      "2027-02-05",
-      "2027-02-14"
+      "2027-05-09",
+      "2027-05-28"
+     ],
+     "s": "1 vaihto"
+    },
+    {
+     "v": "20.–25.4.",
+     "p": 605,
+     "l": "https://www.aviasales.com/search/TLL2004BJS25041?t=CZ18082416001808300400000680TLLHELPKX18086652001808687700000675PKXHELTLL_0fec41764c2ca6dd7261e48bbd14e7d2_52862&search_date=27122026&expected_price_uuid=01a2b829-41f5-8030-e2ed-61a2c8135bf9&static_fare_key=TY%7CP1%7CH1%7CL1_1_23%7CCH0%7CR0%7CTBC1&itinerary_key=ayu7yOpI5Ukv3qfBM_mKLg&expected_price_source=share&expected_price_currency=eur&expected_price=605",
+     "h": [
+      "2027-04-21",
+      "2027-04-25"
      ],
      "s": "1 vaihto"
     }
@@ -4504,6 +4396,70 @@
      "h": [
       "2027-06-07",
       "2027-06-09"
+     ],
+     "s": "1 vaihto"
+    }
+   ]
+  },
+  {
+   "to": "Souliin",
+   "a": "TLL",
+   "t": "kauko",
+   "p": 659,
+   "s": "1 vaihto",
+   "y": "LOT",
+   "k": "Palatseja, iltatoreja ja korealaista grilliruokaa.",
+   "j": "31.12. klo 22.50",
+   "d": [
+    {
+     "v": "4.–14.2.",
+     "p": 659,
+     "l": "https://www.aviasales.com/search/TLL0402SEL14021?t=LO18017301001801810800000925TLLWAWICN18025944001802655900001445ICNWAWTLL_c8ac835690704baa205c341529a2db3c_57956&search_date=30122026&expected_price_uuid=01a2c935-ba60-8030-6f62-454c595d06ce&static_fare_key=TY%7CP1%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=wc3QshAeHjOw2-K5Eor0PA&expected_price_source=share&expected_price_currency=eur&expected_price=659",
+     "h": [
+      "2027-02-05",
+      "2027-02-14"
+     ],
+     "s": "1 vaihto"
+    }
+   ]
+  },
+  {
+   "to": "Krakovaan",
+   "a": "HEL",
+   "t": "kaupunki",
+   "p": 147,
+   "s": "1 vaihto",
+   "y": "Norwegian",
+   "k": "Keskiaikainen vanhakaupunki ja pierogeja pikkurahalla.",
+   "j": "1.1. klo 22.58",
+   "d": [
+    {
+     "v": "14.–19.1.",
+     "p": 147,
+     "l": "https://www.aviasales.com/search/HEL1401KRK19011?t=AY17999112001799931600000400HELARNKRK18003849001800396000000125KRKHEL_dfd563f2ee404582d82a82dfe3183af2_13006&search_date=01012027&expected_price_uuid=01a2d29a-25f6-8030-a147-f77385c5ffeb&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=bgmLfGBGpLVJLH9u4w2-Pw&expected_price_source=share&expected_price_currency=eur&expected_price=147",
+     "h": [
+      "2027-01-14",
+      "2027-01-19"
+     ],
+     "s": "1 vaihto"
+    },
+    {
+     "v": "15.–21.6.",
+     "p": 172,
+     "l": "https://www.aviasales.com/search/HEL1506KRK21061?t=AY18130794001813083000000120HELKRK18136041001813614600000115KRKHEL_5f89c174103a1d56f00a4dcf6b31c92f_15154&search_date=28122026&expected_price_uuid=01a2bd54-1f9a-8031-2bab-b47004b2319f&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=ZlqAAHCVHkjqRKQJnt10rw&expected_price_source=share&expected_price_currency=eur&expected_price=172",
+     "h": [
+      "2027-06-15",
+      "2027-06-21"
+     ],
+     "s": "Suora lento"
+    },
+    {
+     "v": "10.–14.9.",
+     "p": 183,
+     "l": "https://www.aviasales.com/search/HEL1009KRK14091?t=LH18206055001820619600000295HELMUCKRK18209022001820923200000290KRKMUCHEL_b63af0d15703446aef95fac1dcf10c74_16177&search_date=01012027&expected_price_uuid=01a2d1cf-a3e4-8040-245c-00a536555f5f&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=3HvNP5qLzVMUX8_0G0IuLA&expected_price_source=share&expected_price_currency=eur&expected_price=183",
+     "h": [
+      "2027-09-10",
+      "2027-09-14"
      ],
      "s": "1 vaihto"
     }
@@ -4552,6 +4508,50 @@
    ]
   },
   {
+   "to": "Valenciaan",
+   "a": "HEL",
+   "t": "ranta",
+   "p": 257,
+   "s": "1 vaihto",
+   "y": "KLM",
+   "k": "Kaupunkiranta, paellaa ja tieteen kaupunki.",
+   "j": "1.1. klo 22.58",
+   "d": [
+    {
+     "v": "20.–29.6.",
+     "p": 257,
+     "l": "https://www.aviasales.com/search/HEL2006VLC29061?t=HV18134997001813528200000535HELAMSVLC18143073001814360700000830VLCAMSHEL_5df2bea13780ee50d9f67186fa60f3f9_22758&search_date=01012027&expected_price_uuid=01a2d1fb-9401-8031-6d22-74e52617c4a0&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=h2d70EiGBX2ZIRL60NJqpw&expected_price_source=share&expected_price_currency=eur&expected_price=257",
+     "h": [
+      "2027-06-20",
+      "2027-06-29"
+     ],
+     "s": "1 vaihto"
+    }
+   ]
+  },
+  {
+   "to": "Valenciaan",
+   "a": "TLL",
+   "t": "ranta",
+   "p": 130,
+   "s": "1 vaihto",
+   "y": "Wizz Air",
+   "k": "Kaupunkiranta, paellaa ja tieteen kaupunki.",
+   "j": "30.12. klo 13.50",
+   "d": [
+    {
+     "v": "13.–19.1.",
+     "p": 130,
+     "l": "https://www.aviasales.com/search/TLL1301VLC19011?t=W417998392001799875500000665TLLFCOVLC18003963001800441900000700VLCFCOTLL_41c35bb32c5826687f307df45884e021_11383&search_date=26122026&expected_price_uuid=01a2b3a6-0def-8030-6839-4e9d3addd56d&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=bryq5yZZ2j9tcCEyZVv1Bg&expected_price_source=share&expected_price_currency=eur&expected_price=130",
+     "h": [
+      "2027-01-13",
+      "2027-01-19"
+     ],
+     "s": "1 vaihto"
+    }
+   ]
+  },
+  {
    "to": "Mallorcalle",
    "a": "HEL",
    "t": "ranta",
@@ -4580,60 +4580,6 @@
       "2027-07-07"
      ],
      "s": "Suora lento"
-    }
-   ]
-  },
-  {
-   "to": "Valenciaan",
-   "a": "TLL",
-   "t": "ranta",
-   "p": 130,
-   "s": "1 vaihto",
-   "y": "Wizz Air",
-   "k": "Kaupunkiranta, paellaa ja tieteen kaupunki.",
-   "j": "30.12. klo 13.50",
-   "d": [
-    {
-     "v": "13.–19.1.",
-     "p": 130,
-     "l": "https://www.aviasales.com/search/TLL1301VLC19011?t=W417998392001799875500000665TLLFCOVLC18003963001800441900000700VLCFCOTLL_41c35bb32c5826687f307df45884e021_11383&search_date=26122026&expected_price_uuid=01a2b3a6-0def-8030-6839-4e9d3addd56d&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=bryq5yZZ2j9tcCEyZVv1Bg&expected_price_source=share&expected_price_currency=eur&expected_price=130",
-     "h": [
-      "2027-01-13",
-      "2027-01-19"
-     ],
-     "s": "1 vaihto"
-    }
-   ]
-  },
-  {
-   "to": "Krakovaan",
-   "a": "HEL",
-   "t": "kaupunki",
-   "p": 172,
-   "s": "Suora lento",
-   "y": "Finnair",
-   "k": "Keskiaikainen vanhakaupunki ja pierogeja pikkurahalla.",
-   "j": "1.1. klo 19.03",
-   "d": [
-    {
-     "v": "15.–21.6.",
-     "p": 172,
-     "l": "https://www.aviasales.com/search/HEL1506KRK21061?t=AY18130794001813083000000120HELKRK18136041001813614600000115KRKHEL_5f89c174103a1d56f00a4dcf6b31c92f_15154&search_date=28122026&expected_price_uuid=01a2bd54-1f9a-8031-2bab-b47004b2319f&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=ZlqAAHCVHkjqRKQJnt10rw&expected_price_source=share&expected_price_currency=eur&expected_price=172",
-     "h": [
-      "2027-06-15",
-      "2027-06-21"
-     ],
-     "s": "Suora lento"
-    },
-    {
-     "v": "10.–14.9.",
-     "p": 183,
-     "l": "https://www.aviasales.com/search/HEL1009KRK14091?t=LH18206055001820619600000295HELMUCKRK18209022001820923200000290KRKMUCHEL_b63af0d15703446aef95fac1dcf10c74_16177&search_date=01012027&expected_price_uuid=01a2d1cf-a3e4-8040-245c-00a536555f5f&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=3HvNP5qLzVMUX8_0G0IuLA&expected_price_source=share&expected_price_currency=eur&expected_price=183",
-     "h": [
-      "2027-09-10",
-      "2027-09-14"
-     ],
-     "s": "1 vaihto"
     }
    ]
   },
@@ -4722,32 +4668,22 @@
    ]
   },
   {
-   "to": "Alicanteen",
+   "to": "Sharm el-Sheikhiin",
    "a": "TLL",
    "t": "ranta",
-   "p": 162,
+   "p": 176,
    "s": "1 vaihto",
    "y": "Wizz Air",
-   "k": "Hiekkarantaa, linnoitus ja Costa Blancan valoa.",
-   "j": "1.1. klo 11.10",
+   "k": "Punaisenmeren koralliriuttoja ja talviaurinkoa.",
+   "j": "1.1. klo 22.58",
    "d": [
     {
-     "v": "8.–17.1.",
-     "p": 162,
-     "l": "https://www.aviasales.com/search/TLL0801ALC17011?t=W617994021001799430300000530TLLWAWALC18002238001800271500000735ALCMXPTLL_45442940ba98bfa9dd4ec9c6f22a07e3_14347&search_date=01012027&expected_price_uuid=01a2d00e-94e2-8030-af3e-7e128638da13&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=vLGgUOD0p5xvJCKk8drcQw&expected_price_source=share&expected_price_currency=eur&expected_price=162",
+     "v": "12.–20.1.",
+     "p": 176,
+     "l": "https://www.aviasales.com/search/TLL1201SSH20011?t=W417997894001799838000000810TLLBUDSSH18004719001800524700000880SSHVCETLL_1d4aa9af7d6b5174bd93cd91dbd71085_15419&search_date=28122026&expected_price_uuid=01a2bdd6-91ed-8031-2a31-2a2a73738498&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=tYnZgGNptnXoguVHuu30lw&expected_price_source=share&expected_price_currency=eur&expected_price=176",
      "h": [
-      "2027-01-08",
-      "2027-01-17"
-     ],
-     "s": "1 vaihto"
-    },
-    {
-     "v": "7.–24.4.",
-     "p": 175,
-     "l": "https://www.aviasales.com/search/TLL0704ALC24041?t=W618071364001807181100000805TLLWAWALC18085662001808603700000565ALCWAWTLL_7865f8d08fb431da17ed1c8985c1c133_15317&search_date=26122026&expected_price_uuid=01a2b235-1197-8031-6374-bef3d80b5bb1&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=7LZCByZ8xVA-4FmFctvi8w&expected_price_source=share&expected_price_currency=eur&expected_price=175",
-     "h": [
-      "2027-04-08",
-      "2027-04-24"
+      "2027-01-13",
+      "2027-01-20"
      ],
      "s": "1 vaihto"
     }
@@ -4800,6 +4736,38 @@
      "h": [
       "2027-03-02",
       "2027-03-10"
+     ],
+     "s": "1 vaihto"
+    }
+   ]
+  },
+  {
+   "to": "Alicanteen",
+   "a": "TLL",
+   "t": "ranta",
+   "p": 162,
+   "s": "1 vaihto",
+   "y": "Wizz Air",
+   "k": "Hiekkarantaa, linnoitus ja Costa Blancan valoa.",
+   "j": "1.1. klo 11.10",
+   "d": [
+    {
+     "v": "8.–17.1.",
+     "p": 162,
+     "l": "https://www.aviasales.com/search/TLL0801ALC17011?t=W617994021001799430300000530TLLWAWALC18002238001800271500000735ALCMXPTLL_45442940ba98bfa9dd4ec9c6f22a07e3_14347&search_date=01012027&expected_price_uuid=01a2d00e-94e2-8030-af3e-7e128638da13&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=vLGgUOD0p5xvJCKk8drcQw&expected_price_source=share&expected_price_currency=eur&expected_price=162",
+     "h": [
+      "2027-01-08",
+      "2027-01-17"
+     ],
+     "s": "1 vaihto"
+    },
+    {
+     "v": "7.–24.4.",
+     "p": 175,
+     "l": "https://www.aviasales.com/search/TLL0704ALC24041?t=W618071364001807181100000805TLLWAWALC18085662001808603700000565ALCWAWTLL_7865f8d08fb431da17ed1c8985c1c133_15317&search_date=26122026&expected_price_uuid=01a2b235-1197-8031-6374-bef3d80b5bb1&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=7LZCByZ8xVA-4FmFctvi8w&expected_price_source=share&expected_price_currency=eur&expected_price=175",
+     "h": [
+      "2027-04-08",
+      "2027-04-24"
      ],
      "s": "1 vaihto"
     }
@@ -5052,6 +5020,58 @@
    ]
   },
   {
+   "to": "Nizzaan",
+   "a": "TLL",
+   "t": "ranta",
+   "p": 162,
+   "s": "1 vaihto",
+   "y": "Wizz Air",
+   "k": "Rantabulevardi, vanhakaupunki ja Rivieran kylät.",
+   "j": "1.1. klo 22.58",
+   "d": [
+    {
+     "v": "17.–25.2.",
+     "p": 162,
+     "l": "https://www.aviasales.com/search/TLL1702NCE25021?t=W418028632001802907300000795TLLFCONCE18035880001803633000000690NCEWAWTLL_697f42b974905d30d0933cbdd8df489e_14292&search_date=01012027&expected_price_uuid=01a2d2d7-15f2-8040-28ca-d523fa77433e&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=l9RF9APTfvCjCsE-mSQEDg&expected_price_source=share&expected_price_currency=eur&expected_price=162",
+     "h": [
+      "2027-02-17",
+      "2027-02-25"
+     ],
+     "s": "1 vaihto"
+    },
+    {
+     "v": "25.7.–6.8.",
+     "p": 223,
+     "l": "https://www.aviasales.com/search/TLL2507NCE06081?t=LO18164943001816509000000305TLLWAWNCE18175812001817646000001020NCEWAWTLL_89650add43ba25ab0c48570768b42dfb_19530&search_date=31122026&expected_price_uuid=01a2cac4-0ff5-8030-663c-f8fb090fea2e&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=Qy2Pu4jW6GpBpql5ECgD-Q&expected_price_source=share&expected_price_currency=eur&expected_price=223",
+     "h": [
+      "2027-07-25",
+      "2027-08-06"
+     ],
+     "s": "1 vaihto"
+    },
+    {
+     "v": "24.7.–7.8.",
+     "p": 236,
+     "l": "https://www.aviasales.com/search/TLL2407NCE07081?t=LO18164079001816422600000305TLLWAWNCE18176352001817660700000365NCEWAWTLL_5e1be3b598a09a1263a00215b64f66f1_20667&search_date=31122026&expected_price_uuid=01a2cb63-eaf1-8030-a6fb-d580d80fb887&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=m_F1QC5X24CVoRLIEzeYVg&expected_price_source=share&expected_price_currency=eur&expected_price=236",
+     "h": [
+      "2027-07-24",
+      "2027-08-07"
+     ],
+     "s": "1 vaihto"
+    },
+    {
+     "v": "25.7.–7.8.",
+     "p": 239,
+     "l": "https://www.aviasales.com/search/TLL2507NCE07081?t=LO18164943001816509000000305TLLWAWNCE18176352001817660700000365NCEWAWTLL_78143ad3642bd74900bebf429d67d57f_20797&search_date=30122026&expected_price_uuid=01a2c68c-d86d-8030-28bd-a485a639177c&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=o53KU85DGP8D5CwgFuYcUQ&expected_price_source=share&expected_price_currency=eur&expected_price=239",
+     "h": [
+      "2027-07-25",
+      "2027-08-07"
+     ],
+     "s": "1 vaihto"
+    }
+   ]
+  },
+  {
    "to": "Madeiralle",
    "a": "TLL",
    "t": "ranta",
@@ -5092,38 +5112,6 @@
       "2027-05-02"
      ],
      "s": "Suora lento"
-    }
-   ]
-  },
-  {
-   "to": "Malagaan",
-   "a": "TLL",
-   "t": "ranta",
-   "p": 164,
-   "s": "1 vaihto",
-   "y": "Wizz Air",
-   "k": "Aurinkorannikkoa, tapaksia ja Picasson kotikaupunki.",
-   "j": "1.1. klo 15.22",
-   "d": [
-    {
-     "v": "28.1.–3.2.",
-     "p": 164,
-     "l": "https://www.aviasales.com/search/TLL2801AGP03021?t=W618011718001801213800000760TLLBUDAGP18016749001801734300000930AGPVCETLL_8079504f5da407cc4e523c874d2a7e01_14552&search_date=01012027&expected_price_uuid=01a2d0ea-acb2-8031-2121-752a113698eb&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=-3IAl-zuB2RcCHzjvcUS3g&expected_price_source=share&expected_price_currency=eur&expected_price=164",
-     "h": [
-      "2027-01-29",
-      "2027-02-03"
-     ],
-     "s": "1 vaihto"
-    },
-    {
-     "v": "7.–13.6.",
-     "p": 230,
-     "l": "https://www.aviasales.com/search/TLL0706AGP13061?t=D818123705001812411300000740TLLOSLAGP18128673001812914700000730AGPOSLTLL_f13af1d0c37972d6879b3fe481185993_20014&search_date=29122026&expected_price_uuid=01a2c1da-9f74-8031-6cc2-584014b3dcf2&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=TiSY7noJMI3D-UgsvBKoCw&expected_price_source=share&expected_price_currency=eur&expected_price=230",
-     "h": [
-      "2027-06-07",
-      "2027-06-13"
-     ],
-     "s": "1 vaihto"
     }
    ]
   },
@@ -5176,6 +5164,38 @@
       "2027-01-25"
      ],
      "s": "Suora lento"
+    }
+   ]
+  },
+  {
+   "to": "Malagaan",
+   "a": "TLL",
+   "t": "ranta",
+   "p": 169,
+   "s": "1 vaihto",
+   "y": "Wizz Air",
+   "k": "Aurinkorannikkoa, tapaksia ja Picasson kotikaupunki.",
+   "j": "1.1. klo 22.58",
+   "d": [
+    {
+     "v": "28.1.–3.2.",
+     "p": 169,
+     "l": "https://www.aviasales.com/search/TLL2801AGP03021?t=W618011718001801213800000760TLLBUDAGP18016749001801734300000930AGPVCETLL_8079504f5da407cc4e523c874d2a7e01_14989&search_date=01012027&expected_price_uuid=01a2d276-874f-8030-2653-251dde2dea63&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=-3IAl-zuB2RcCHzjvcUS3g&expected_price_source=share&expected_price_currency=eur&expected_price=169",
+     "h": [
+      "2027-01-29",
+      "2027-02-03"
+     ],
+     "s": "1 vaihto"
+    },
+    {
+     "v": "7.–13.6.",
+     "p": 230,
+     "l": "https://www.aviasales.com/search/TLL0706AGP13061?t=D818123705001812411300000740TLLOSLAGP18128673001812914700000730AGPOSLTLL_f13af1d0c37972d6879b3fe481185993_20014&search_date=29122026&expected_price_uuid=01a2c1da-9f74-8031-6cc2-584014b3dcf2&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=TiSY7noJMI3D-UgsvBKoCw&expected_price_source=share&expected_price_currency=eur&expected_price=230",
+     "h": [
+      "2027-06-07",
+      "2027-06-13"
+     ],
+     "s": "1 vaihto"
     }
    ]
   },
@@ -5374,48 +5394,6 @@
    ]
   },
   {
-   "to": "Nizzaan",
-   "a": "TLL",
-   "t": "ranta",
-   "p": 223,
-   "s": "1 vaihto",
-   "y": "LOT",
-   "k": "Rantabulevardi, vanhakaupunki ja Rivieran kylät.",
-   "j": "31.12. klo 19.09",
-   "d": [
-    {
-     "v": "25.7.–6.8.",
-     "p": 223,
-     "l": "https://www.aviasales.com/search/TLL2507NCE06081?t=LO18164943001816509000000305TLLWAWNCE18175812001817646000001020NCEWAWTLL_89650add43ba25ab0c48570768b42dfb_19530&search_date=31122026&expected_price_uuid=01a2cac4-0ff5-8030-663c-f8fb090fea2e&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=Qy2Pu4jW6GpBpql5ECgD-Q&expected_price_source=share&expected_price_currency=eur&expected_price=223",
-     "h": [
-      "2027-07-25",
-      "2027-08-06"
-     ],
-     "s": "1 vaihto"
-    },
-    {
-     "v": "24.7.–7.8.",
-     "p": 236,
-     "l": "https://www.aviasales.com/search/TLL2407NCE07081?t=LO18164079001816422600000305TLLWAWNCE18176352001817660700000365NCEWAWTLL_5e1be3b598a09a1263a00215b64f66f1_20667&search_date=31122026&expected_price_uuid=01a2cb63-eaf1-8030-a6fb-d580d80fb887&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=m_F1QC5X24CVoRLIEzeYVg&expected_price_source=share&expected_price_currency=eur&expected_price=236",
-     "h": [
-      "2027-07-24",
-      "2027-08-07"
-     ],
-     "s": "1 vaihto"
-    },
-    {
-     "v": "25.7.–7.8.",
-     "p": 239,
-     "l": "https://www.aviasales.com/search/TLL2507NCE07081?t=LO18164943001816509000000305TLLWAWNCE18176352001817660700000365NCEWAWTLL_78143ad3642bd74900bebf429d67d57f_20797&search_date=30122026&expected_price_uuid=01a2c68c-d86d-8030-28bd-a485a639177c&static_fare_key=TY%7CP0%7CH1%7CL0%7CCH1%7CR0%7CTBC0&itinerary_key=o53KU85DGP8D5CwgFuYcUQ&expected_price_source=share&expected_price_currency=eur&expected_price=239",
-     "h": [
-      "2027-07-25",
-      "2027-08-07"
-     ],
-     "s": "1 vaihto"
-    }
-   ]
-  },
-  {
    "to": "Müncheniin",
    "a": "TLL",
    "t": "kaupunki",
@@ -5425,16 +5403,6 @@
    "k": "Oluttupia, puistoja ja Alpit päiväretken päässä.",
    "j": "31.12. klo 22.50",
    "d": [
-    {
-     "v": "22.–25.4.",
-     "p": 190,
-     "l": "https://www.aviasales.com/search/TLL2204MUC25041?t=BT18084030001808421600000370TLLRIXMUC18086442001808656200000140MUCTLL_79e1636b53dfe5b51e21d60001ebc87f_16592&search_date=28122026&expected_price_uuid=01a2ba08-7d96-8040-a9fa-17e3f443e382&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=cI7kgc0Ouq6sqBnh2dbWXg&expected_price_source=share&expected_price_currency=eur&expected_price=190",
-     "h": [
-      "2027-04-22",
-      "2027-04-25"
-     ],
-     "s": "1 vaihto"
-    },
     {
      "v": "19.–22.7.",
      "p": 190,
@@ -5556,22 +5524,22 @@
    ]
   },
   {
-   "to": "Mallorcalle",
+   "to": "Bukarestiin",
    "a": "TLL",
-   "t": "ranta",
-   "p": 210,
+   "t": "kaupunki",
+   "p": 194,
    "s": "1 vaihto",
-   "y": "Wizz Air",
-   "k": "Vuoria, poukamia ja Palman komea katedraali.",
-   "j": "31.12. klo 22.50",
+   "y": "airBaltic",
+   "k": "Belle époque -taloja, puistoja ja jättimäinen parlamenttitalo.",
+   "j": "1.1. klo 22.58",
    "d": [
     {
-     "v": "27.8.–7.9.",
-     "p": 210,
-     "l": "https://www.aviasales.com/search/TLL2708PMI07091?t=W418193590001819402800000790TLLGDNPMI18203583001820399400000625PMIFCOTLL_a5229e50ded6048621d2968492e399e3_18444&search_date=25122026&expected_price_uuid=01a2ade5-f37e-8031-2a0f-9221cd7affc5&static_fare_key=TY%7CP1%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=RyurwY9iRlem_K0qnTBIfQ&expected_price_source=share&expected_price_currency=eur&expected_price=210",
+     "v": "16.–18.8.",
+     "p": 194,
+     "l": "https://www.aviasales.com/search/TLL1608BUH18081?t=BT18183948001818426000000520TLLRIXOTP18186018001818621900000335OTPRIXTLL_57f2c8c9a7711c6a4d8394a1d3916e1b_17162&search_date=01012027&expected_price_uuid=01a2d2e5-f3d7-8040-6cf1-b8da181121d2&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=FNW7UnieRA_rRIaZHgK4eA&expected_price_source=share&expected_price_currency=eur&expected_price=194",
      "h": [
-      "2027-08-27",
-      "2027-09-07"
+      "2027-08-16",
+      "2027-08-18"
      ],
      "s": "1 vaihto"
     }
@@ -5670,6 +5638,28 @@
      "h": [
       "2027-07-31",
       "2027-08-03"
+     ],
+     "s": "1 vaihto"
+    }
+   ]
+  },
+  {
+   "to": "Bukarestiin",
+   "a": "TKU",
+   "t": "kaupunki",
+   "p": 201,
+   "s": "1 vaihto",
+   "y": "airBaltic",
+   "k": "Belle époque -taloja, puistoja ja jättimäinen parlamenttitalo.",
+   "j": "1.1. klo 22.58",
+   "d": [
+    {
+     "v": "16.–18.8.",
+     "p": 201,
+     "l": "https://www.aviasales.com/search/TKU1608BUH18081?t=BT18183942001818426000000530TKURIXOTP18186018001818636900000585OTPRIXTKU_cfc0904a0a72e64bd6d514a8e24bddf6_17782&search_date=01012027&expected_price_uuid=01a2d2e7-21ef-8040-23c9-30c03ed8c124&static_fare_key=TY%7CP0%7CH0%7CL0%7CCH0%7CR0%7CTBC0&itinerary_key=j6Y72owCkGq_-jVet94Z2A&expected_price_source=share&expected_price_currency=eur&expected_price=201",
+     "h": [
+      "2027-08-16",
+      "2027-08-18"
      ],
      "s": "1 vaihto"
     }
