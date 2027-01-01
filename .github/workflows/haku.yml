@@ -1,40 +1,20 @@
-name: Hae lennot
+name: Vertailuhaku
 on:
-  schedule:
-    - cron: "23 */4 * * *"
-  workflow_dispatch:
+  push:
+    branches: [vertailuhaku]
+    paths: [vertailuhaku.py]
 permissions:
   contents: write
-concurrency: haku
 jobs:
   hae:
     runs-on: ubuntu-latest
     timeout-minutes: 15
     steps:
       - uses: actions/checkout@v4
-      - run: python3 hae.py
+      - run: python3 vertailuhaku.py
         env:
           TRAVELPAYOUTS_TOKEN: ${{ secrets.TRAVELPAYOUTS_TOKEN }}
-      - name: Hae pakettimatkat
-        if: always()
-        continue-on-error: true
-        run: python3 paketit.py
-      - name: Piirrä some-kuvat
-        if: always()
-        continue-on-error: true
-        # Kuvat menevät omaan haaraansa, jossa on aina vain uusin versio. Näin varasto ei kasva.
-        run: |
-          pip install --quiet "pillow>=11,<14"
-          python3 kuvat.py
-          cd some
-          git init -q -b kuvat
+      - run: |
           git config user.name "github-actions[bot]"
           git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add . && git commit -q -m "Some-kuvat"
-          git push -q --force "https://x-access-token:${{ github.token }}@github.com/${{ github.repository }}.git" kuvat
-      - name: Tallenna lista
-        run: |
-          git config user.name "github-actions[bot]"
-          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
-          git add lennot.json paketit.json 2>/dev/null || git add lennot.json
-          git diff --cached --quiet || (git commit -m "Päivitä lennot" && git push)
+          git add vertailuhaku.json && git commit -m "Vertailuhaku" && git push
