@@ -3,7 +3,7 @@ import datetime as dt, json, os, time, urllib.parse, urllib.request
 from concurrent.futures import ThreadPoolExecutor
 import hae
 T = os.environ["TRAVELPAYOUTS_TOKEN"].strip(); tanaan = dt.date.today()
-L = ["HEL", "TLL", "STO", "OUL", "RVN", "LLA", "UME", "KRN", "KEM"]; K = ["BKK", "UTP", "NYC", "MIA", "HKT", "LPA", "ALC", "LON"]
+L = ["HEL", "TLL", "STO", "TMP", "TKU", "OUL"]; K = ["ROM", "MIL", "NAP", "CTA", "PMO", "VCE", "BLQ", "PSA", "BRI"]
 kk = [f"{tanaan.year + (tanaan.month - 1 + i) // 12}-{(tanaan.month - 1 + i) % 12 + 1:02}" for i in range(11)]
 def yksi(a):
     o, d, m = a
