@@ -1,16 +1,16 @@
 {
-"paivitetty": "2027-01-02T05:16+00:00",
+"paivitetty": "2027-01-02T09:05+00:00",
 "paketit": [
 {
 "to": "Lontoo",
 "maa": "Iso-Britannia",
 "t": "kaupunki",
-"p": 66,
+"p": 75,
 "v": "2027-02-02",
 "y": 1,
 "r": "aamiainen",
 "s": "suora lento",
-"h": "1.1.",
+"h": "2.1.",
 "l": "https://do.sembo.fi/t/t?a=1970764011&as=2147549337&t=2&tk=1&cupa_sku=sembo%3Afi%3Aadtraction%3Adestination%3A541038&fid=3420&epi=paketti-lontoo&url=https://www.sembo.fi/matkakohde/lontoo-englanti-iso-britannia?airport=HEL&affiliate-id=70303"
 },
 {
@@ -22,19 +22,19 @@
 "y": 1,
 "r": "ei aterioita",
 "s": "suora lento",
-"h": "1.1.",
+"h": "2.1.",
 "l": "https://do.sembo.fi/t/t?a=1970764011&as=2147549337&t=2&tk=1&cupa_sku=sembo%3Afi%3Aadtraction%3Adestination%3A529233&fid=3420&epi=paketti-tukholma&url=https://www.sembo.fi/matkakohde/tukholma-tukholma-ruotsi?airport=HEL&affiliate-id=70303"
 },
 {
 "to": "Wien",
 "maa": "Itävalta",
 "t": "kaupunki",
-"p": 148,
+"p": 138,
 "v": "2027-02-11",
 "y": 1,
 "r": "ei aterioita",
 "s": "suora lento",
-"h": "1.1.",
+"h": "2.1.",
 "l": "https://do.sembo.fi/t/t?a=1970764011&as=2147549337&t=2&tk=1&cupa_sku=sembo%3Afi%3Aadtraction%3Adestination%3A310627&fid=3420&epi=paketti-wien&url=https://www.sembo.fi/matkakohde/wien-suurkaupunki-itavalta?airport=HEL&affiliate-id=70303"
 },
 {
@@ -46,7 +46,7 @@
 "y": 4,
 "r": "ei aterioita",
 "s": "suora lento",
-"h": "1.1.",
+"h": "2.1.",
 "l": "https://do.sembo.fi/t/t?a=1970764011&as=2147549337&t=2&tk=1&cupa_sku=sembo%3Afi%3Aadtraction%3Adestination%3A436201&fid=3420&epi=paketti-milano&url=https://www.sembo.fi/matkakohde/milano-italia?airport=HEL&affiliate-id=70303"
 },
 {
@@ -58,31 +58,31 @@
 "y": 1,
 "r": "ei aterioita",
 "s": "suora lento",
-"h": "1.1.",
+"h": "2.1.",
 "l": "https://do.sembo.fi/t/t?a=1970764011&as=2147549337&t=2&tk=1&cupa_sku=sembo%3Afi%3Aadtraction%3Adestination%3A467392&fid=3420&epi=paketti-oslo&url=https://www.sembo.fi/matkakohde/oslo-suurkaupunki-norja?airport=HEL&affiliate-id=70303"
 },
 {
 "to": "Senales, Alpit",
 "maa": "Italia",
 "t": "talvi",
-"p": 202,
+"p": 206,
 "v": "2027-03-21",
 "y": 3,
 "r": "ei aterioita",
 "s": "",
-"h": "1.1.",
+"h": "2.1.",
 "l": "https://do.sembo.fi/t/t?a=1970764011&as=2147549337&t=2&tk=1&cupa_sku=sembo%3Afi%3Aadtraction%3Adestination%3A439122&fid=3420&epi=paketti-senales&url=https://www.sembo.fi/matkakohde/italian-alps-senales-italia?airport=HEL&affiliate-id=70303"
 },
 {
 "to": "Kööpenhamina",
 "maa": "Tanska",
 "t": "kaupunki",
-"p": 214,
-"v": "2027-02-14",
+"p": 216,
+"v": "2027-02-11",
 "y": 1,
 "r": "ei aterioita",
 "s": "lento vaihdolla",
-"h": "1.1.",
+"h": "2.1.",
 "l": "https://do.sembo.fi/t/t?a=1970764011&as=2147549337&t=2&tk=1&cupa_sku=sembo%3Afi%3Aadtraction%3Adestination%3A357354&fid=3420&epi=paketti-koopenhamina&url=https://www.sembo.fi/matkakohde/koopenhamina-suurkaupunki-tanska?airport=HEL&affiliate-id=70303"
 },
 {
@@ -94,8 +94,20 @@
 "y": 1,
 "r": "aamiainen",
 "s": "lento vaihdolla",
-"h": "1.1.",
+"h": "2.1.",
 "l": "https://do.sembo.fi/t/t?a=1970764011&as=2147549337&t=2&tk=1&cupa_sku=sembo%3Afi%3Aadtraction%3Adestination%3A399065&fid=3420&epi=paketti-berliini&url=https://www.sembo.fi/matkakohde/berliini-berliinin-osavaltio-saksa?airport=HEL&affiliate-id=70303"
+},
+{
+"to": "Dubrovnik",
+"maa": "Kroatia",
+"t": "ranta",
+"p": 248,
+"v": "2027-05-20",
+"y": 3,
+"r": "ei aterioita",
+"s": "suora lento",
+"h": "2.1.",
+"l": "https://do.sembo.fi/t/t?a=1970764011&as=2147549337&t=2&tk=1&cupa_sku=sembo%3Afi%3Aadtraction%3Adestination%3A349074&fid=3420&epi=paketti-dubrovnik&url=https://www.sembo.fi/matkakohde/dubrovnik-etela-kroatia-kroatia?airport=HEL&affiliate-id=70303"
 },
 {
 "to": "Salou",
@@ -106,31 +118,19 @@
 "y": 5,
 "r": "ei aterioita",
 "s": "suora lento",
-"h": "1.1.",
+"h": "2.1.",
 "l": "https://do.sembo.fi/t/t?a=1970764011&as=2147549337&t=2&tk=1&cupa_sku=sembo%3Afi%3Aadtraction%3Adestination%3A521211&fid=3420&epi=paketti-salou&url=https://www.sembo.fi/matkakohde/salou-espanja?airport=HEL&affiliate-id=70303"
-},
-{
-"to": "Dubrovnik",
-"maa": "Kroatia",
-"t": "ranta",
-"p": 252,
-"v": "2027-05-20",
-"y": 3,
-"r": "ei aterioita",
-"s": "suora lento",
-"h": "1.1.",
-"l": "https://do.sembo.fi/t/t?a=1970764011&as=2147549337&t=2&tk=1&cupa_sku=sembo%3Afi%3Aadtraction%3Adestination%3A349074&fid=3420&epi=paketti-dubrovnik&url=https://www.sembo.fi/matkakohde/dubrovnik-etela-kroatia-kroatia?airport=HEL&affiliate-id=70303"
 },
 {
 "to": "Ateena",
 "maa": "Kreikka",
 "t": "kaupunki",
-"p": 257,
-"v": "2027-04-04",
+"p": 254,
+"v": "2027-04-27",
 "y": 4,
 "r": "ei aterioita",
-"s": "lento vaihdolla",
-"h": "1.1.",
+"s": "suora lento",
+"h": "2.1.",
 "l": "https://do.sembo.fi/t/t?a=1970764011&as=2147549337&t=2&tk=1&cupa_sku=sembo%3Afi%3Aadtraction%3Adestination%3A419542&fid=3420&epi=paketti-ateena&url=https://www.sembo.fi/matkakohde/ateena-kreikka?airport=HEL&affiliate-id=70303"
 },
 {
@@ -142,7 +142,7 @@
 "y": 3,
 "r": "aamiainen",
 "s": "lento vaihdolla",
-"h": "1.1.",
+"h": "2.1.",
 "l": "https://do.sembo.fi/t/t?a=1970764011&as=2147549337&t=2&tk=1&cupa_sku=sembo%3Afi%3Aadtraction%3Adestination%3A515569&fid=3420&epi=paketti-barcelona&url=https://www.sembo.fi/matkakohde/barcelona-suurkaupungit-espanja?airport=HEL&affiliate-id=70303"
 },
 {
@@ -154,7 +154,7 @@
 "y": 3,
 "r": "ei aterioita",
 "s": "suora lento",
-"h": "1.1.",
+"h": "2.1.",
 "l": "https://do.sembo.fi/t/t?a=1970764011&as=2147549337&t=2&tk=1&cupa_sku=sembo%3Afi%3Aadtraction%3Adestination%3A363489&fid=3420&epi=paketti-antibes&url=https://www.sembo.fi/matkakohde/antibes-ranska?airport=HEL&affiliate-id=70303"
 },
 {
@@ -166,7 +166,7 @@
 "y": 3,
 "r": "ei aterioita",
 "s": "lento vaihdolla",
-"h": "1.1.",
+"h": "2.1.",
 "l": "https://do.sembo.fi/t/t?a=1970764011&as=2147549337&t=2&tk=1&cupa_sku=sembo%3Afi%3Aadtraction%3Adestination%3A521543&fid=3420&epi=paketti-playa-de-palma&url=https://www.sembo.fi/matkakohde/playa-de-palma-arenal-can-pastilla-mallorca-espanja?airport=HEL&affiliate-id=70303"
 },
 {
@@ -178,43 +178,43 @@
 "y": 3,
 "r": "ei aterioita",
 "s": "suora lento",
-"h": "1.1.",
+"h": "2.1.",
 "l": "https://do.sembo.fi/t/t?a=1970764011&as=2147549337&t=2&tk=1&cupa_sku=sembo%3Afi%3Aadtraction%3Adestination%3A361605&fid=3420&epi=paketti-cannes&url=https://www.sembo.fi/matkakohde/cannes-ranska?airport=HEL&affiliate-id=70303"
-},
-{
-"to": "Split",
-"maa": "Kroatia",
-"t": "ranta",
-"p": 271,
-"v": "2027-05-02",
-"y": 3,
-"r": "ei aterioita",
-"s": "suora lento",
-"h": "1.1.",
-"l": "https://do.sembo.fi/t/t?a=1970764011&as=2147549337&t=2&tk=1&cupa_sku=sembo%3Afi%3Aadtraction%3Adestination%3A349253&fid=3420&epi=paketti-split&url=https://www.sembo.fi/matkakohde/split-kroatia?airport=HEL&affiliate-id=70303"
 },
 {
 "to": "Krakova",
 "maa": "Puola",
 "t": "kaupunki",
-"p": 275,
+"p": 266,
 "v": "2027-03-30",
 "y": 3,
 "r": "ei aterioita",
 "s": "lento vaihdolla",
-"h": "1.1.",
+"h": "2.1.",
 "l": "https://do.sembo.fi/t/t?a=1970764011&as=2147549337&t=2&tk=1&cupa_sku=sembo%3Afi%3Aadtraction%3Adestination%3A473925&fid=3420&epi=paketti-krakova&url=https://www.sembo.fi/matkakohde/krakova-puola?airport=HEL&affiliate-id=70303"
+},
+{
+"to": "Split",
+"maa": "Kroatia",
+"t": "ranta",
+"p": 281,
+"v": "2027-05-30",
+"y": 3,
+"r": "ei aterioita",
+"s": "suora lento",
+"h": "2.1.",
+"l": "https://do.sembo.fi/t/t?a=1970764011&as=2147549337&t=2&tk=1&cupa_sku=sembo%3Afi%3Aadtraction%3Adestination%3A349253&fid=3420&epi=paketti-split&url=https://www.sembo.fi/matkakohde/split-kroatia?airport=HEL&affiliate-id=70303"
 },
 {
 "to": "Edinburgh",
 "maa": "Iso-Britannia",
 "t": "kaupunki",
-"p": 305,
+"p": 306,
 "v": "2027-02-18",
 "y": 2,
 "r": "ei aterioita",
 "s": "lento vaihdolla",
-"h": "1.1.",
+"h": "2.1.",
 "l": "https://do.sembo.fi/t/t?a=1970764011&as=2147549337&t=2&tk=1&cupa_sku=sembo%3Afi%3Aadtraction%3Adestination%3A540586&fid=3420&epi=paketti-edinburgh&url=https://www.sembo.fi/matkakohde/edinburgh-skotlanti-iso-britannia?airport=HEL&affiliate-id=70303"
 },
 {
@@ -226,7 +226,7 @@
 "y": 7,
 "r": "ei aterioita",
 "s": "suora lento",
-"h": "1.1.",
+"h": "2.1.",
 "l": "https://do.sembo.fi/t/t?a=1970764011&as=2147549337&t=2&tk=1&cupa_sku=sembo%3Afi%3Aadtraction%3Adestination%3A461129&fid=3420&epi=paketti-marrakech&url=https://www.sembo.fi/matkakohde/marrakech-marokko?airport=HEL&affiliate-id=70303"
 },
 {
@@ -238,7 +238,7 @@
 "y": 3,
 "r": "ei aterioita",
 "s": "lento vaihdolla",
-"h": "1.1.",
+"h": "2.1.",
 "l": "https://do.sembo.fi/t/t?a=1970764011&as=2147549337&t=2&tk=1&cupa_sku=sembo%3Afi%3Aadtraction%3Adestination%3A538565&fid=3420&epi=paketti-istanbul&url=https://www.sembo.fi/matkakohde/istanbul-turkki?airport=HEL&affiliate-id=70303"
 },
 {
@@ -250,20 +250,8 @@
 "y": 3,
 "r": "ei aterioita",
 "s": "lento vaihdolla",
-"h": "1.1.",
+"h": "2.1.",
 "l": "https://do.sembo.fi/t/t?a=1970764011&as=2147549337&t=2&tk=1&cupa_sku=sembo%3Afi%3Aadtraction%3Adestination%3A436484&fid=3420&epi=paketti-rooma&url=https://www.sembo.fi/matkakohde/rooma-suuret-kaupungit-italia?airport=HEL&affiliate-id=70303"
-},
-{
-"to": "Gdańsk",
-"maa": "Puola",
-"t": "kaupunki",
-"p": 334,
-"v": "2027-02-23",
-"y": 2,
-"r": "ei aterioita",
-"s": "lento vaihdolla",
-"h": "1.1.",
-"l": "https://do.sembo.fi/t/t?a=1970764011&as=2147549337&t=2&tk=1&cupa_sku=sembo%3Afi%3Aadtraction%3Adestination%3A473362&fid=3420&epi=paketti-gdansk&url=https://www.sembo.fi/matkakohde/gdansk-pomorskie-puola?airport=HEL&affiliate-id=70303"
 },
 {
 "to": "Zadar",
@@ -274,44 +262,44 @@
 "y": 3,
 "r": "ei aterioita",
 "s": "lento vaihdolla",
-"h": "1.1.",
+"h": "2.1.",
 "l": "https://do.sembo.fi/t/t?a=1970764011&as=2147549337&t=2&tk=1&cupa_sku=sembo%3Afi%3Aadtraction%3Adestination%3A348672&fid=3420&epi=paketti-zadar&url=https://www.sembo.fi/matkakohde/zadar-etela-kroatia-kroatia?airport=HEL&affiliate-id=70303"
 },
 {
 "to": "Cinque Terre",
 "maa": "Italia",
 "t": "ranta",
-"p": 342,
+"p": 340,
 "v": "2027-05-29",
 "y": 3,
 "r": "aamiainen",
 "s": "lento vaihdolla",
-"h": "1.1.",
+"h": "2.1.",
 "l": "https://do.sembo.fi/t/t?a=1970764011&as=2147549337&t=2&tk=1&cupa_sku=sembo%3Afi%3Aadtraction%3Adestination%3A606044&fid=3420&epi=paketti-cinque-terre&url=https://www.sembo.fi/matkakohde/cinque-terre-ymparistoineen-italia?airport=HEL&affiliate-id=70303"
+},
+{
+"to": "Gdańsk",
+"maa": "Puola",
+"t": "kaupunki",
+"p": 343,
+"v": "2027-02-24",
+"y": 2,
+"r": "ei aterioita",
+"s": "lento vaihdolla",
+"h": "2.1.",
+"l": "https://do.sembo.fi/t/t?a=1970764011&as=2147549337&t=2&tk=1&cupa_sku=sembo%3Afi%3Aadtraction%3Adestination%3A473362&fid=3420&epi=paketti-gdansk&url=https://www.sembo.fi/matkakohde/gdansk-pomorskie-puola?airport=HEL&affiliate-id=70303"
 },
 {
 "to": "Sopot",
 "maa": "Puola",
 "t": "ranta",
-"p": 342,
-"v": "2027-02-23",
+"p": 352,
+"v": "2027-02-09",
 "y": 2,
 "r": "ei aterioita",
-"s": "lento vaihdolla",
-"h": "1.1.",
+"s": "suora lento",
+"h": "2.1.",
 "l": "https://do.sembo.fi/t/t?a=1970764011&as=2147549337&t=2&tk=1&cupa_sku=sembo%3Afi%3Aadtraction%3Adestination%3A473078&fid=3420&epi=paketti-sopot&url=https://www.sembo.fi/matkakohde/sopot-pomorskie-puola?airport=HEL&affiliate-id=70303"
-},
-{
-"to": "Kołobrzeg",
-"maa": "Puola",
-"t": "ranta",
-"p": 353,
-"v": "2027-03-11",
-"y": 3,
-"r": "ei aterioita",
-"s": "",
-"h": "1.1.",
-"l": "https://do.sembo.fi/t/t?a=1970764011&as=2147549337&t=2&tk=1&cupa_sku=sembo%3Afi%3Aadtraction%3Adestination%3A473082&fid=3420&epi=paketti-kolobrzeg&url=https://www.sembo.fi/matkakohde/kolobrzeg-zachodnio-pomorskie-puola?airport=HEL&affiliate-id=70303"
 },
 {
 "to": "Gran Canaria",
@@ -322,8 +310,20 @@
 "y": 3,
 "r": "ei aterioita",
 "s": "suora lento",
-"h": "1.1.",
+"h": "2.1.",
 "l": "https://do.sembo.fi/t/t?a=1970764011&as=2147549337&t=2&tk=1&cupa_sku=sembo%3Afi%3Aadtraction%3Adestination%3A515013&fid=3420&epi=paketti-gran-canaria&url=https://www.sembo.fi/matkakohde/gran-canaria-espanja?airport=HEL&affiliate-id=70303"
+},
+{
+"to": "Kołobrzeg",
+"maa": "Puola",
+"t": "ranta",
+"p": 371,
+"v": "2027-03-03",
+"y": 3,
+"r": "ei aterioita",
+"s": "",
+"h": "2.1.",
+"l": "https://do.sembo.fi/t/t?a=1970764011&as=2147549337&t=2&tk=1&cupa_sku=sembo%3Afi%3Aadtraction%3Adestination%3A473082&fid=3420&epi=paketti-kolobrzeg&url=https://www.sembo.fi/matkakohde/kolobrzeg-zachodnio-pomorskie-puola?airport=HEL&affiliate-id=70303"
 },
 {
 "to": "Fuengirola",
@@ -334,43 +334,43 @@
 "y": 7,
 "r": "ei aterioita",
 "s": "lento vaihdolla",
-"h": "1.1.",
+"h": "2.1.",
 "l": "https://do.sembo.fi/t/t?a=1970764011&as=2147549337&t=2&tk=1&cupa_sku=sembo%3Afi%3Aadtraction%3Adestination%3A518549&fid=3420&epi=paketti-fuengirola&url=https://www.sembo.fi/matkakohde/fuengirola-espanja?airport=HEL&affiliate-id=70303"
 },
 {
 "to": "Protaras",
 "maa": "Kypros",
 "t": "ranta",
-"p": 381,
+"p": 380,
 "v": "2027-03-13",
 "y": 7,
 "r": "ei aterioita",
 "s": "suora lento",
-"h": "1.1.",
+"h": "2.1.",
 "l": "https://do.sembo.fi/t/t?a=1970764011&as=2147549337&t=2&tk=1&cupa_sku=sembo%3Afi%3Aadtraction%3Adestination%3A350311&fid=3420&epi=paketti-protaras&url=https://www.sembo.fi/matkakohde/protaras-fig-tree-bay-kypros-kypros?airport=HEL&affiliate-id=70303"
 },
 {
 "to": "Korfu",
 "maa": "Kreikka",
 "t": "ranta",
-"p": 394,
+"p": 393,
 "v": "2027-05-15",
 "y": 3,
 "r": "ei aterioita",
 "s": "lento vaihdolla",
-"h": "1.1.",
+"h": "2.1.",
 "l": "https://do.sembo.fi/t/t?a=1970764011&as=2147549337&t=2&tk=1&cupa_sku=sembo%3Afi%3Aadtraction%3Adestination%3A419587&fid=3420&epi=paketti-korfu&url=https://www.sembo.fi/matkakohde/korfu-kreikka?airport=HEL&affiliate-id=70303"
 },
 {
 "to": "Arona, Teneriffa",
 "maa": "Espanja",
 "t": "ranta",
-"p": 404,
+"p": 403,
 "v": "2027-02-14",
 "y": 7,
 "r": "ei aterioita",
 "s": "suora lento",
-"h": "1.1.",
+"h": "2.1.",
 "l": "https://do.sembo.fi/t/t?a=1970764011&as=2147549337&t=2&tk=1&cupa_sku=sembo%3Afi%3Aadtraction%3Adestination%3A518552&fid=3420&epi=paketti-arona&url=https://www.sembo.fi/matkakohde/arona-espanja?airport=HEL&affiliate-id=70303"
 },
 {
@@ -382,7 +382,7 @@
 "y": 7,
 "r": "ei aterioita",
 "s": "lento vaihdolla",
-"h": "1.1.",
+"h": "2.1.",
 "l": "https://do.sembo.fi/t/t?a=1970764011&as=2147549337&t=2&tk=1&cupa_sku=sembo%3Afi%3Aadtraction%3Adestination%3A422253&fid=3420&epi=paketti-rhodos&url=https://www.sembo.fi/matkakohde/rhodes-city-rhodos-kreikka?airport=HEL&affiliate-id=70303"
 },
 {
@@ -394,7 +394,7 @@
 "y": 3,
 "r": "ei aterioita",
 "s": "lento vaihdolla",
-"h": "1.1.",
+"h": "2.1.",
 "l": "https://do.sembo.fi/t/t?a=1970764011&as=2147549337&t=2&tk=1&cupa_sku=sembo%3Afi%3Aadtraction%3Adestination%3A517231&fid=3420&epi=paketti-madrid&url=https://www.sembo.fi/matkakohde/madrid-suurkaupungit-espanja?airport=HEL&affiliate-id=70303"
 },
 {
@@ -402,12 +402,24 @@
 "maa": "Espanja",
 "t": "ranta",
 "p": 416,
-"v": "2027-02-01",
+"v": "2027-02-02",
 "y": 7,
 "r": "ei aterioita",
 "s": "lento vaihdolla",
-"h": "1.1.",
+"h": "2.1.",
 "l": "https://do.sembo.fi/t/t?a=1970764011&as=2147549337&t=2&tk=1&cupa_sku=sembo%3Afi%3Aadtraction%3Adestination%3A517152&fid=3420&epi=paketti-las-palmas&url=https://www.sembo.fi/matkakohde/las-palmas-gran-canaria-kanariansaaret?airport=HEL&affiliate-id=70303"
+},
+{
+"to": "Agadir",
+"maa": "Marokko",
+"t": "ranta",
+"p": 436,
+"v": "2027-01-15",
+"y": 7,
+"r": "ei aterioita",
+"s": "lento vaihdolla",
+"h": "2.1.",
+"l": "https://do.sembo.fi/t/t?a=1970764011&as=2147549337&t=2&tk=1&cupa_sku=sembo%3Afi%3Aadtraction%3Adestination%3A459606&fid=3420&epi=paketti-agadir&url=https://www.sembo.fi/matkakohde/agadir-marokko?airport=HEL&affiliate-id=70303"
 },
 {
 "to": "Kuşadası",
@@ -418,20 +430,8 @@
 "y": 7,
 "r": "aamiainen",
 "s": "suora lento",
-"h": "1.1.",
+"h": "2.1.",
 "l": "https://do.sembo.fi/t/t?a=1970764011&as=2147549337&t=2&tk=1&cupa_sku=sembo%3Afi%3Aadtraction%3Adestination%3A537415&fid=3420&epi=paketti-kusadasi&url=https://www.sembo.fi/matkakohde/kusadasi-turkki?airport=HEL&affiliate-id=70303"
-},
-{
-"to": "Agadir",
-"maa": "Marokko",
-"t": "ranta",
-"p": 442,
-"v": "2027-01-16",
-"y": 7,
-"r": "ei aterioita",
-"s": "lento vaihdolla",
-"h": "1.1.",
-"l": "https://do.sembo.fi/t/t?a=1970764011&as=2147549337&t=2&tk=1&cupa_sku=sembo%3Afi%3Aadtraction%3Adestination%3A459606&fid=3420&epi=paketti-agadir&url=https://www.sembo.fi/matkakohde/agadir-marokko?airport=HEL&affiliate-id=70303"
 },
 {
 "to": "Puerto de la Cruz, Teneriffa",
@@ -440,9 +440,9 @@
 "p": 448,
 "v": "2027-02-07",
 "y": 7,
-"r": "aamiainen",
+"r": "ei aterioita",
 "s": "suora lento",
-"h": "1.1.",
+"h": "2.1.",
 "l": "https://do.sembo.fi/t/t?a=1970764011&as=2147549337&t=2&tk=1&cupa_sku=sembo%3Afi%3Aadtraction%3Adestination%3A519626&fid=3420&epi=paketti-puerto-de-la-cruz&url=https://www.sembo.fi/matkakohde/puerto-de-la-cruz-espanja?airport=HEL&affiliate-id=70303"
 },
 {
@@ -454,127 +454,127 @@
 "y": 7,
 "r": "ei aterioita",
 "s": "",
-"h": "1.1.",
+"h": "2.1.",
 "l": "https://do.sembo.fi/t/t?a=1970764011&as=2147549337&t=2&tk=1&cupa_sku=sembo%3Afi%3Aadtraction%3Adestination%3A349768&fid=3420&epi=paketti-porec&url=https://www.sembo.fi/matkakohde/porec-kroatia?airport=HEL&affiliate-id=70303"
-},
-{
-"to": "Glasgow",
-"maa": "Iso-Britannia",
-"t": "kaupunki",
-"p": 547,
-"v": "2027-02-16",
-"y": 2,
-"r": "ei aterioita",
-"s": "lento vaihdolla",
-"h": "1.1.",
-"l": "https://do.sembo.fi/t/t?a=1970764011&as=2147549337&t=2&tk=1&cupa_sku=sembo%3Afi%3Aadtraction%3Adestination%3A540759&fid=3420&epi=paketti-glasgow&url=https://www.sembo.fi/matkakohde/glasgow-skotlanti-iso-britannia?airport=HEL&affiliate-id=70303"
 },
 {
 "to": "Kos",
 "maa": "Kreikka",
 "t": "ranta",
-"p": 548,
+"p": 547,
 "v": "2027-06-02",
 "y": 7,
 "r": "aamiainen",
 "s": "lento vaihdolla",
-"h": "1.1.",
+"h": "2.1.",
 "l": "https://do.sembo.fi/t/t?a=1970764011&as=2147549337&t=2&tk=1&cupa_sku=sembo%3Afi%3Aadtraction%3Adestination%3A420120&fid=3420&epi=paketti-kos&url=https://www.sembo.fi/matkakohde/kos-kos-kreikka?airport=HEL&affiliate-id=70303"
+},
+{
+"to": "Glasgow",
+"maa": "Iso-Britannia",
+"t": "kaupunki",
+"p": 578,
+"v": "2027-02-24",
+"y": 2,
+"r": "ei aterioita",
+"s": "lento vaihdolla",
+"h": "2.1.",
+"l": "https://do.sembo.fi/t/t?a=1970764011&as=2147549337&t=2&tk=1&cupa_sku=sembo%3Afi%3Aadtraction%3Adestination%3A540759&fid=3420&epi=paketti-glasgow&url=https://www.sembo.fi/matkakohde/glasgow-skotlanti-iso-britannia?airport=HEL&affiliate-id=70303"
 },
 {
 "to": "Puerto Rico, Gran Canaria",
 "maa": "Espanja",
 "t": "ranta",
-"p": 599,
-"v": "2027-01-11",
+"p": 600,
+"v": "2027-01-13",
 "y": 7,
 "r": "ei aterioita",
 "s": "lento vaihdolla",
-"h": "1.1.",
+"h": "2.1.",
 "l": "https://do.sembo.fi/t/t?a=1970764011&as=2147549337&t=2&tk=1&cupa_sku=sembo%3Afi%3Aadtraction%3Adestination%3A514979&fid=3420&epi=paketti-puerto-rico-gran-canaria&url=https://www.sembo.fi/matkakohde/puerto-rico-gran-canaria-kanariansaaret?airport=HEL&affiliate-id=70303"
 },
 {
 "to": "Funchal, Madeira",
 "maa": "Portugali",
 "t": "ranta",
-"p": 633,
-"v": "2027-02-15",
+"p": 667,
+"v": "2027-02-01",
 "y": 7,
 "r": "ei aterioita",
 "s": "lento vaihdolla",
-"h": "1.1.",
+"h": "2.1.",
 "l": "https://do.sembo.fi/t/t?a=1970764011&as=2147549337&t=2&tk=1&cupa_sku=sembo%3Afi%3Aadtraction%3Adestination%3A477481&fid=3420&epi=paketti-funchal&url=https://www.sembo.fi/matkakohde/funchal-madeira-portugali?airport=HEL&affiliate-id=70303"
+},
+{
+"to": "Pariisi",
+"maa": "Ranska",
+"t": "kaupunki",
+"p": 668,
+"v": "2027-03-13",
+"y": 2,
+"r": "ei aterioita",
+"s": "lento vaihdolla",
+"h": "2.1.",
+"l": "https://do.sembo.fi/t/t?a=1970764011&as=2147549337&t=2&tk=1&cupa_sku=sembo%3Afi%3Aadtraction%3Adestination%3A362474&fid=3420&epi=paketti-pariisi&url=https://www.sembo.fi/matkakohde/pariisi-ranska?airport=HEL&affiliate-id=70303"
 },
 {
 "to": "Las Vegas",
 "maa": "Yhdysvallat",
 "t": "kauko",
 "p": 693,
-"v": "2027-03-01",
+"v": "2027-03-08",
 "y": 3,
 "r": "ei aterioita",
 "s": "lento vaihdolla",
-"h": "1.1.",
+"h": "2.1.",
 "l": "https://do.sembo.fi/t/t?a=1970764011&as=2147549337&t=2&tk=1&cupa_sku=sembo%3Afi%3Aadtraction%3Adestination%3A552746&fid=3420&epi=paketti-las-vegas&url=https://www.sembo.fi/matkakohde/las-vegas-nevada-yhdysvallat?airport=HEL&affiliate-id=70303"
-},
-{
-"to": "Pariisi",
-"maa": "Ranska",
-"t": "kaupunki",
-"p": 698,
-"v": "2027-03-23",
-"y": 2,
-"r": "ei aterioita",
-"s": "lento vaihdolla",
-"h": "1.1.",
-"l": "https://do.sembo.fi/t/t?a=1970764011&as=2147549337&t=2&tk=1&cupa_sku=sembo%3Afi%3Aadtraction%3Adestination%3A362474&fid=3420&epi=paketti-pariisi&url=https://www.sembo.fi/matkakohde/pariisi-ranska?airport=HEL&affiliate-id=70303"
 },
 {
 "to": "Kitzbühel",
 "maa": "Itävalta",
 "t": "talvi",
-"p": 728,
+"p": 730,
 "v": "2027-03-27",
 "y": 3,
 "r": "ei aterioita",
 "s": "suora lento",
-"h": "1.1.",
+"h": "2.1.",
 "l": "https://do.sembo.fi/t/t?a=1970764011&as=2147549337&t=2&tk=1&cupa_sku=sembo%3Afi%3Aadtraction%3Adestination%3A311250&fid=3420&epi=paketti-kitzbuhel&url=https://www.sembo.fi/matkakohde/kitzbuhel-alpit-alpit-itavalta?airport=HEL&affiliate-id=70303"
 },
 {
 "to": "Orlando",
 "maa": "Yhdysvallat",
 "t": "kauko",
-"p": 745,
+"p": 744,
 "v": "2027-01-31",
 "y": 3,
 "r": "aamiainen",
 "s": "lento vaihdolla",
-"h": "1.1.",
+"h": "2.1.",
 "l": "https://do.sembo.fi/t/t?a=1970764011&as=2147549337&t=2&tk=1&cupa_sku=sembo%3Afi%3Aadtraction%3Adestination%3A553066&fid=3420&epi=paketti-orlando&url=https://www.sembo.fi/matkakohde/orlando-florida-yhdysvallat?airport=HEL&affiliate-id=70303"
 },
 {
 "to": "Zell am See",
 "maa": "Itävalta",
 "t": "talvi",
-"p": 851,
+"p": 850,
 "v": "2027-02-27",
 "y": 7,
 "r": "ei aterioita",
 "s": "lento vaihdolla",
-"h": "1.1.",
+"h": "2.1.",
 "l": "https://do.sembo.fi/t/t?a=1970764011&as=2147549337&t=2&tk=1&cupa_sku=sembo%3Afi%3Aadtraction%3Adestination%3A311532&fid=3420&epi=paketti-zell-am-see&url=https://www.sembo.fi/matkakohde/zell-am-see-alpit-alpit-itavalta?airport=HEL&affiliate-id=70303"
 },
 {
 "to": "Miami",
 "maa": "Yhdysvallat",
 "t": "kauko",
-"p": 886,
-"v": "2027-01-29",
+"p": 866,
+"v": "2027-01-24",
 "y": 3,
 "r": "ei aterioita",
 "s": "lento vaihdolla",
-"h": "1.1.",
+"h": "2.1.",
 "l": "https://do.sembo.fi/t/t?a=1970764011&as=2147549337&t=2&tk=1&cupa_sku=sembo%3Afi%3Aadtraction%3Adestination%3A552877&fid=3420&epi=paketti-miami&url=https://www.sembo.fi/matkakohde/miami-miami-beach-florida-yhdysvallat?airport=HEL&affiliate-id=70303"
 },
 {
@@ -586,19 +586,19 @@
 "y": 7,
 "r": "ei aterioita",
 "s": "lento vaihdolla",
-"h": "1.1.",
+"h": "2.1.",
 "l": "https://do.sembo.fi/t/t?a=1970764011&as=2147549337&t=2&tk=1&cupa_sku=sembo%3Afi%3Aadtraction%3Adestination%3A535977&fid=3420&epi=paketti-khao-lak&url=https://www.sembo.fi/matkakohde/khao-lak-etela-thaimaa-thaimaa?airport=HEL&affiliate-id=70303"
 },
 {
 "to": "New York",
 "maa": "Yhdysvallat",
 "t": "kauko",
-"p": 934,
+"p": 933,
 "v": "2027-03-01",
 "y": 6,
 "r": "aamiainen",
 "s": "lento vaihdolla",
-"h": "1.1.",
+"h": "2.1.",
 "l": "https://do.sembo.fi/t/t?a=1970764011&as=2147549337&t=2&tk=1&cupa_sku=sembo%3Afi%3Aadtraction%3Adestination%3A606060&fid=3420&epi=paketti-new-york&url=https://www.sembo.fi/matkakohde/new-york-city-new-york-state-yhdysvallat?airport=HEL&affiliate-id=70303"
 },
 {
@@ -610,31 +610,31 @@
 "y": 7,
 "r": "ei aterioita",
 "s": "lento vaihdolla",
-"h": "1.1.",
+"h": "2.1.",
 "l": "https://do.sembo.fi/t/t?a=1970764011&as=2147549337&t=2&tk=1&cupa_sku=sembo%3Afi%3Aadtraction%3Adestination%3A535481&fid=3420&epi=paketti-phuket&url=https://www.sembo.fi/matkakohde/phuket-etela-thaimaa-thaimaa?airport=HEL&affiliate-id=70303"
 },
 {
 "to": "Krabi",
 "maa": "Thaimaa",
 "t": "kauko",
-"p": 1094,
-"v": "2027-01-26",
+"p": 1099,
+"v": "2027-01-27",
 "y": 7,
 "r": "ei aterioita",
 "s": "lento vaihdolla",
-"h": "1.1.",
+"h": "2.1.",
 "l": "https://do.sembo.fi/t/t?a=1970764011&as=2147549337&t=2&tk=1&cupa_sku=sembo%3Afi%3Aadtraction%3Adestination%3A534420&fid=3420&epi=paketti-krabi&url=https://www.sembo.fi/matkakohde/krabi-ao-nang-etela-thaimaa-thaimaa?airport=HEL&affiliate-id=70303"
 },
 {
 "to": "Koh Samui",
 "maa": "Thaimaa",
 "t": "kauko",
-"p": 1272,
+"p": 1271,
 "v": "2027-02-24",
 "y": 4,
 "r": "ei aterioita",
 "s": "lento vaihdolla",
-"h": "1.1.",
+"h": "2.1.",
 "l": "https://do.sembo.fi/t/t?a=1970764011&as=2147549337&t=2&tk=1&cupa_sku=sembo%3Afi%3Aadtraction%3Adestination%3A535578&fid=3420&epi=paketti-koh-samui&url=https://www.sembo.fi/matkakohde/koh-samui-etelainen-golfrannikko-thaimaa?airport=HEL&affiliate-id=70303"
 }
 ]
